@@ -1,7 +1,19 @@
+---
+lang: zh
+level: 2
+tags:
+  - cn
+  - hsk2
+  - bie
+rex: 别
+---
 # 别 / bié / do not
 
 ## explanation
 Instead of saying "do not" with 不要 [bùyào](buyao), we can say "don't" a little more quickly and forcefully by using 别 (bié).
+
+## structure
+别 + Verb + (Obj.)
 
 ## related
 - [[buyao]]

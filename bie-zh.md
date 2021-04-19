@@ -1,3 +1,6 @@
+---
+related: buyao / mei / bushi / bu
+---
 # 别 bié 
 do not
 

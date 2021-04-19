@@ -16,7 +16,7 @@ Instead of saying "do not" with 不要 [bùyào](buyao), we can say "don't" a li
 别 + Verb + (Obj.)
 
 ## related
-- [[buyao]]
+- [buyao]
 - [[mei]]
 - [[bushi]]
 - [[bu]]

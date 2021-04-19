@@ -14,7 +14,6 @@ Instead of saying "do not" with 不要 [bùyào](buyao), we can say "don't" a li
 
 
 ```
-title: bie
 lang: zh
 level: 2
 rex: 别

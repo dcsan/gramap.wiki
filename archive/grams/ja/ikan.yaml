@@ -1,0 +1,23 @@
+lang: ja
+cname: ikan
+tags:
+  - ikan
+  - ja
+author: dc
+source: jgram
+concept: based-on
+ja: 如何
+en: based on
+rm: ikan
+hg: いかん
+keyex:
+  en: based on the exam results
+  ja: ''
+level: 1
+link: 'http://www.lex.chat/g/ikan?lang=ja'
+related:
+- izon
+- nimotodsuite
+sound: いかん
+kanji: 如何
+rex: いかん|如何

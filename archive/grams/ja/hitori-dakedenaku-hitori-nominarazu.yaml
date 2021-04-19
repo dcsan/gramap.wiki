@@ -1,0 +1,23 @@
+lang: ja
+cname: hitori-dakedenaku-hitori-nominarazu
+tags:
+  - hitori-dakedenaku-hitori-nominarazu
+  - ja
+author: dc
+source: jgram
+concept: not-only-a-but-also-b
+ja: 'ひとり〜だけでなく, ひとり〜のみならず'
+en: not only (A) but also (B)
+rm: 'hitori-dakedenaku,hitori-nominarazu'
+hg: 'ひとり〜だけでなく, ひとり〜のみならず'
+keyex:
+  en: >-
+    The trend in declining birth rates is not just Japan, but is similarly seen
+    in other countries too.
+  ja: ''
+level: 1
+link: 'http://www.lex.chat/g/hitori-dakedenaku-hitori-nominarazu?lang=ja'
+relatedItems: ''
+sound: 'ひとり〜だけでなく, ひとり〜のみならず'
+kanji: 'ひとり〜だけでなく, ひとり〜のみならず'
+rex: 'ひとり.*だけでなく, ひとり.*のみならず'

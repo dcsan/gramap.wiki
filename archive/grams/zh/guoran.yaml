@@ -1,0 +1,21 @@
+cname: guoran
+level: 4
+lang: zh
+brief: As expected / really / sure enough
+structure: guoran ~
+errors:
+  - explanation
+pn: guoran
+en: as expected
+tags:
+  - cn
+  - hsk4
+  - guoran
+related:
+  - dangran
+zh: 果然
+link: 'http://www.lex.chat/g/guoran?lang=zh'
+relatedItems: dangran
+sound: guoran
+kanji: 果然
+rex: 果然

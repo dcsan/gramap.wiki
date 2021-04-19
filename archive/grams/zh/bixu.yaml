@@ -1,0 +1,26 @@
+cname: bixu
+level: 2
+lang: zh
+brief: You should ~verb
+explanation: |-
+  stronger than [[yingai]]
+  should / must
+  expresses an obligation
+errors:
+  - examples
+  - structure
+pn: bìxū
+en: should
+tags:
+  - cn
+  - hsk2
+  - bixu
+related:
+  - yingai
+  - dei
+zh: 必须
+link: 'http://www.lex.chat/g/bixu?lang=zh'
+relatedItems: yingai / dei
+sound: bìxū
+kanji: 必须
+rex: 必须

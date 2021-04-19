@@ -1,0 +1,26 @@
+cname: kanqilai
+level: 2
+lang: zh
+brief: It looks like
+structure: subject +看起来 + adjective
+explanation: >-
+  You would use this for more appearance related topics, and [[kanlai]] for more
+  objective topics.
+
+  She looks tired. This is different from "it seems like" [[haoxiang]]
+pn: kanqilai
+en: it looks like
+tags:
+  - cn
+  - hsk2
+  - kanqilai
+related:
+  - haoxiang
+  - kanlai
+  - ting-shuo
+zh: 看起来
+link: 'http://www.lex.chat/g/kanqilai?lang=zh'
+relatedItems: haoxiang / kanlai / ting-shuo
+sound: kanqilai
+kanji: 看起来
+rex: 看起来

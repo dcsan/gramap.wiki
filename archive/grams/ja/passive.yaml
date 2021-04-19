@@ -1,0 +1,21 @@
+lang: ja
+cname: passive
+tags:
+  - passive
+  - ja
+author: dc
+source: jgram
+concept: passive-verb-ending
+ja: 〜れる・〜られる
+en: passive verb ending
+rm: passive
+hg: 〜れる・〜られる
+keyex:
+  en: the water was drunk by the child
+  ja: ''
+level: 3
+link: 'http://www.lex.chat/g/passive?lang=ja'
+relatedItems: ''
+sound: 〜れる・〜られる
+kanji: 〜れる・〜られる
+rex: れる・.*られる

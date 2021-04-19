@@ -1,0 +1,21 @@
+cname: li
+level: 2
+lang: zh
+brief: express distance
+structure: Place 1 + 离 + Place 2 + Adv. + 近 / 远
+explanation: >-
+  Unless you're talking about a very specific distance, you'll normally want to
+  pair 离 (lí) with the adjective 近 (jìn) for "close," or 远 (yuǎn) for "far."
+pn: lí
+en: from
+tags:
+  - cn
+  - hsk2
+  - li
+related: []
+zh: 离
+link: 'http://www.lex.chat/g/li?lang=zh'
+relatedItems: ''
+sound: lí
+kanji: 离
+rex: 离

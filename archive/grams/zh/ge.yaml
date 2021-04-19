@@ -1,0 +1,23 @@
+cname: ge
+level: 1
+lang: zh
+brief: measure word
+structure: |-
+  Number + 个 + Noun 
+  Verb + 个 + Noun
+explanation: >-
+  个 (gè) is the most commonly used measure word. It can be used in a pinch for
+  any nounand alsofor many nouns.
+pn: gè
+en: measure word
+tags:
+  - cn
+  - hsk1
+  - ge
+related: []
+zh: 个
+link: 'http://www.lex.chat/g/ge?lang=zh'
+relatedItems: ''
+sound: gè
+kanji: 个
+rex: 个

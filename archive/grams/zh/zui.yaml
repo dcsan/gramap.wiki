@@ -1,0 +1,33 @@
+cname: zui
+structure: |-
+  最 + Adj.
+  最 + Adj. (+ 了)
+lang: zh
+editing: ''
+level: 2
+related:
+  - geng
+brief: 'Makes an adjective a superlative, like biggest, smallest etc.'
+explanation: >-
+  The most common way to form a superlative (best, worst, biggest, smallest,
+  etc.) in Chinese is to use 最 (zuì) before an adjective (and a few select
+  verbs).Occasionally you'll also see a 了 (le) added after the adjective. This
+  simply adds emphasis to the "-est."
+
+  - zuihao = the best
+
+  You can also add -zui to
+
+  - zuixihuan = I like xxx the most.
+link: 'http://www.lex.chat/g/zui?lang=zh'
+pn: zuì
+en: most
+tags:
+  - cn
+  - hsk2
+  - zui
+zh: 最
+relatedItems: geng
+sound: zuì
+kanji: 最
+rex: 最

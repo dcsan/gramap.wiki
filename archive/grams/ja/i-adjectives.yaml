@@ -1,0 +1,21 @@
+lang: ja
+cname: i-adjectives
+tags:
+  - i-adjectives
+  - ja
+author: dc
+source: jgram
+concept: using-adjectives
+ja: 大きい
+en: using adjectives
+rm: i-adjectives
+hg: おおきい
+keyex:
+  en: (I-adjective) + (coupula)
+  ja: ''
+level: 4
+link: 'http://www.lex.chat/g/i-adjectives?lang=ja'
+relatedItems: ''
+sound: おおきい
+kanji: 大きい
+rex: 大きい

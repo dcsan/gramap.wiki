@@ -1,0 +1,63 @@
+cname: juede
+level: 3
+lang: zh
+brief: wo juede X
+explanation: >-
+  覺 (jué) – feel; find that; thinking; awake; aware
+
+  得 (dé) – obtain; get; gain; proper; suitable; proud; contented; allow; permit;
+  ready; finished.
+
+  to think; to feel
+
+  Usually for your opinion
+
+  feel like:
+
+  我 觉得／想 吃 甜的东西
+
+  I feel like eating something sweet 
+
+  seems like:
+
+  我 觉得 今天下雨
+
+  It seems like today it will rain
+
+  I think that:
+
+  我觉得 他很聪明
+
+  I think that he is very clever
+
+  I have a feeling:
+
+  我觉得很幸福
+
+  I felt very happy
+
+  NOT used when you are thinking about doing something, in that case use
+  [[xiang]]
+
+  我想我将要去北京
+
+  I think I will go to Beijing
+errors:
+  - structure
+pn: juéde
+en: think / feel
+tags:
+  - cn
+  - hsk3
+  - juede
+related:
+  - xiang
+  - ting-shuo
+  - haoxiang
+  - kanqilai
+zh: 觉得
+link: 'http://www.lex.chat/g/juede?lang=zh'
+relatedItems: xiang / ting-shuo / haoxiang / kanqilai
+sound: juéde
+kanji: 觉得
+rex: 觉得

@@ -1,0 +1,30 @@
+cname: yilai
+structure: |-
+  Time or Event + 以来 
+  自 / 从 / 自从 + Time or Event + 以来 
+  Time Interval + 来
+lang: zh
+editing: false
+level: 2
+related:
+  - yihou
+  - yiqian
+brief: ever since
+explanation: >-
+  （以）来 comes at the end of the clause. It sometimes comes out as 'for' in
+  English.To express "ever since", all one needs to do is put "以来" (yǐlái) after
+  a specific event or time.It expresses what has happened since the event spoken
+  until the time that the speaker talks (in other words, referring to a certain
+  time period).
+link: 'http://www.lex.chat/g/yilai?lang=zh'
+pn: yǐlái
+en: since
+tags:
+  - cn
+  - hsk2
+  - yilai
+zh: 以来
+relatedItems: yihou / yiqian
+sound: yǐlái
+kanji: 以来
+rex: 以来

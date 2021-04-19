@@ -1,0 +1,23 @@
+cname: zhen
+level: 2
+lang: zh
+brief: very adj
+structure: adj + zhen
+explanation: |-
+  hen duo = (very) much
+  zhen duo = VERY much
+  zui duo = the most
+pn: zhen
+en: very
+tags:
+  - cn
+  - hsk2
+  - zhen
+related:
+  - zui
+zh: 真
+link: 'http://www.lex.chat/g/zhen?lang=zh'
+relatedItems: zui
+sound: zhen
+kanji: 真
+rex: 真

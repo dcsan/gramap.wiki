@@ -1,0 +1,20 @@
+cname: weishenme
+level: 1
+lang: zh
+brief: why
+structure: Subj. + 为什么 + Predicate?
+explanation: question word
+pn: wèishénme
+en: why
+tags:
+  - cn
+  - hsk1
+  - weishenme
+related:
+  - ne-question
+zh: 为什么
+link: 'http://www.lex.chat/g/weishenme?lang=zh'
+relatedItems: ne-question
+sound: wèishénme
+kanji: 为什么
+rex: 为什么

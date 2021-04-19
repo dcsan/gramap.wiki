@@ -1,0 +1,21 @@
+lang: ja
+cname: ppanashi
+tags:
+  - ppanashi
+  - ja
+author: dc
+source: jgram
+concept: keep-doing
+ja: 〜っぱなし (〜っ放し)
+en: Keep -ing / To leave -
+rm: ppanashi
+hg: 〜っぱなし
+keyex:
+  en: I kept standing for 5 hours.
+  ja: ''
+level: 1
+link: 'http://www.lex.chat/g/ppanashi?lang=ja'
+relatedItems: ''
+sound: 〜っぱなし
+kanji: 〜っぱなし (〜っ放し)
+rex: っぱなし (.*っ放し)

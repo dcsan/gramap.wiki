@@ -1,0 +1,34 @@
+cname: zhengzai
+level: 2
+lang: zh
+brief: >-
+  express that an action isongoingorin progress
+
+  can't be used with an inanimate object. (sometimes OK with an object if it can
+  move itself)
+structure: Subj. + 正在 + Verb + Obj.
+explanation: >-
+  在 (zài) and 正在 (zhèngzài) can be used asauxiliary verbsto express that an
+  action isongoingorin progress. This is often the equivalent ofpresent
+  continuousin English, which is how we express that an activity is
+  happeningnow.
+
+  You can use 正在 (zhèngzài) instead of just 在 (zài) to put a little more
+  emphasis on an action that isin progressright now.
+errors:
+  - related
+pn: zhèngzài
+en: ongoing
+tags:
+  - cn
+  - hsk2
+  - zhengzai
+related:
+  - zhe-particle
+  - zhe
+zh: 正在
+link: 'http://www.lex.chat/g/zhengzai?lang=zh'
+relatedItems: zhe-particle / zhe
+sound: zhèngzài
+kanji: 正在
+rex: 正在

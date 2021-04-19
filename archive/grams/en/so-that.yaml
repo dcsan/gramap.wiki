@@ -1,0 +1,20 @@
+cname: so-that
+level: '1'
+lang: en
+brief: to describe something
+structure: so...that...
+explanation: 太...以至于...
+errors:
+  - examples
+pn: tai...yizhiyu...
+en: to describe something
+tags:
+  - en
+  - hsk1
+  - so-that
+zh: 太...以至于...
+link: 'http://www.lex.chat/g/so-that?lang=en'
+relatedItems: ''
+sound: tai...yizhiyu...
+kanji: 太...以至于...
+rex: to describe something

@@ -1,0 +1,25 @@
+cname: bushi-jiushi
+level: 2
+lang: zh
+brief: "it's not A it's B"
+structure: Subj. + 不是 + Adj.／Noun／Verb 1 + 是 + Adj.／Noun／Verb 2
+explanation: >-
+  Sometimes you want to explain that an object, concept, or event isn't one
+  thing, but in fact a different thing.
+
+  "不是⋯⋯， (就)是⋯⋯" (búshì..., (jiù)shì...) is used to clarify something about a
+  certain noun. What's being clarified can range from adjectives, verbs and even
+  noun phrases.
+pn: 'búshì..., jiùshì...'
+en: it's not A it's B
+tags:
+  - cn
+  - hsk2
+  - bushi-jiushi
+related: []
+zh: '不是...,就是...'
+link: 'http://www.lex.chat/g/bushi-jiushi?lang=zh'
+relatedItems: ''
+sound: 'búshì..., jiùshì...'
+kanji: '不是...,就是...'
+rex: '不是.*,就是.*'

@@ -1,0 +1,43 @@
+cname: hui-can
+level: 2
+lang: zh
+brief: can do / ability to X
+explanation: >-
+  The word 会 (huì) can be used to express an ability that has been learned (a
+  skill).
+
+  会 (huì) sentences arenegated with 不 (bù), which is inserted in front of 会
+  (huì).This is the simplest way to express the lack of a learned ability. So
+  while "can't" is a natural translation for "不会" (bù huì) in English, "don't
+  know how to" is equally correct (and perhaps more helpful).
+
+  [[neng]] also talks about possibility, but not as a skill
+
+  I am busy so I cannot cook today (bu-neng)
+
+  我今天很忙 所以不能做饭
+
+  I cannot cook (unable = bu-hui)
+
+  我不会做饭
+
+  Due to atone change rulefor "不" (bù), the phrase "不会" (bù huì) is actually
+  read as "bú huì".
+errors:
+  - structure
+pn: hui
+en: can
+tags:
+  - cn
+  - hsk2
+  - hui-can
+related:
+  - hui-will
+  - neng
+  - keyi
+zh: 会
+link: 'http://www.lex.chat/g/hui-can?lang=zh'
+relatedItems: hui-will / neng / keyi
+sound: hui
+kanji: 会
+rex: 会

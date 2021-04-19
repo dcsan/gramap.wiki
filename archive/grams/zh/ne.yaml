@@ -1,0 +1,42 @@
+cname: ne
+level: 4
+lang: zh
+brief: >-
+  It`s used tosoften the tone of statements, ormake commands feel more like
+  suggestions.
+structure: |-
+  Option 1 + 呢 + 还是 + Option 2 + 呢？
+  ⋯⋯Interrogative Pronoun⋯⋯ + 呢？
+  Subj. + Verb 1 + 不 + Verb 1 + (Verb 2) + 呢？
+explanation: >-
+  We have seen before that 吧 can be used tosoften the tone of statements, ormake
+  commands feel more like suggestions. 呢 works in same way, but it is used to
+  make questions more indirect and uncertain in tone.
+
+  呢 can be used successively in questions using 还是.
+
+  In the previous example, the speaker has a tone of conjecture, a bit like
+  saying "I wonder" in English. Again, as in the first example, the question is
+  not directly asked at the listener. Adding 呢 to 怎么会 as in the last example
+  sentence can sound a bit feminine; overusing 呢 can have this result.
+
+  If a "verb 不 verb" question is posed without 呢, it can appear as though the
+  speaker is a bit impatient, or is ordering the listener to do something. This
+  of course depends on the tone of voice used. Adding 呢 can give a tone of
+  uncertainty, and is more polite.
+errors:
+  - examples
+pn: nē
+en: Softening the tone of questions
+tags:
+  - cn
+  - hsk4
+  - ne
+related:
+  - haishi-or
+zh: 呢
+link: 'http://www.lex.chat/g/ne?lang=zh'
+relatedItems: haishi-or
+sound: nē
+kanji: 呢
+rex: 呢

@@ -1,0 +1,23 @@
+cname: guo-le
+level: 2
+lang: zh
+brief: Done already
+explanation: >-
+  Different from [[guo]] which is if an action has *ever* been done, this is for
+  more casual expression if an action has been done, for example today.
+errors:
+  - structure
+pn: guo le
+en: already
+tags:
+  - cn
+  - hsk2
+  - guo-le
+related:
+  - guo
+zh: 过了
+link: 'http://www.lex.chat/g/guo-le?lang=zh'
+relatedItems: guo
+sound: guo le
+kanji: 过了
+rex: 过了

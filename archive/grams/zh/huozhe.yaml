@@ -1,0 +1,23 @@
+cname: huozhe
+level: 2
+lang: zh
+brief: either
+structure: Possibility 1 + 或者 + Possibility 2
+explanation: >-
+  In English, "or" can be used to connect words when offering/considering
+  choices (chicken or beef?). It can also be used as an "either or" statement
+  (it doesn't matter if you're tall or short), in Chinese, this is what 或者
+  (huòzhě) is used for.
+pn: huòzhě
+en: either
+tags:
+  - cn
+  - hsk2
+  - huozhe
+related: []
+zh: 或者
+link: 'http://www.lex.chat/g/huozhe?lang=zh'
+relatedItems: ''
+sound: huòzhě
+kanji: 或者
+rex: 或者

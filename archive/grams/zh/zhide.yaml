@@ -1,0 +1,25 @@
+cname: zhide
+level: 4
+lang: zh
+brief: to be worth
+structure: |-
+  值得 + Verb / [Verb Phrase]
+  ([Verb Phrase]) + 值得
+explanation: >-
+  值得 (zhíde) means "to be worth" doing something, and is often placed before a
+  verb or a verb phrase. Note that it is used to describe whether an action is
+  worth it and cannot be used to state that something is worth a certain
+  monetary value. For that 值 must be used on its own.
+pn: zhíde
+en: to be worth
+tags:
+  - cn
+  - hsk4
+  - zhide
+related: []
+zh: 值得
+link: 'http://www.lex.chat/g/zhide?lang=zh'
+relatedItems: ''
+sound: zhíde
+kanji: 值得
+rex: 值得

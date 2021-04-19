@@ -1,0 +1,23 @@
+cname: dou-both
+level: 1
+lang: zh
+brief: both
+structure: 'Subj. + 都 + [Verb Phrase]'
+explanation: >-
+  Chinese doesn't normally use a special word for "both" like English does. It
+  just uses 都 (dōu) as if it were any other number greater than one. Chinese
+  also doesn't have a special pattern like "neither / nor" for the negative
+  case. Just use 都 (dōu) and make the sentence negative.
+pn: dōu
+en: both
+tags:
+  - cn
+  - hsk1
+  - dou-both
+related: []
+zh: 都
+link: 'http://www.lex.chat/g/dou-both?lang=zh'
+relatedItems: ''
+sound: dōu
+kanji: 都
+rex: 都

@@ -1,0 +1,28 @@
+cname: jianzhi
+level: 4
+lang: zh
+brief: simply/completely
+structure: |-
+  Subj. + 简直 + Verb
+  Subj. + (Obj.) + Verb + 得 + 简直 + Adj.
+  Subj. + 简直 + Adj.
+explanation: >-
+  简直 (jiǎnzhí) is similar to "simply" or "completely" in English, and can be
+  used to modify adjectives or verbs, adding a tone of amazement on the part of
+  the speaker.
+
+  简直 is often used with "就是在 + verb" or "是在 + verb" structure. In English we
+  might say: "He's simply lying to you".
+pn: jiǎnzhí
+en: simply
+tags:
+  - cn
+  - hsk4
+  - jianzhi
+related: []
+zh: 简直
+link: 'http://www.lex.chat/g/jianzhi?lang=zh'
+relatedItems: ''
+sound: jiǎnzhí
+kanji: 简直
+rex: 简直

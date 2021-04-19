@@ -1,0 +1,23 @@
+lang: ja
+cname: amarino-ni
+tags:
+  - amarino-ni
+  - ja
+author: dc
+source: jgram
+concept: because-of-too-much-2
+ja: あまりの〜に
+en: because of too much
+rm: amarino - ni
+hg: あまりの〜に
+keyex:
+  en: >-
+    Because of its deliciousness, I (inadvertently) ended up overeating (the
+    food).
+  ja: ''
+level: 2
+link: 'http://www.lex.chat/g/amarino-ni?lang=ja'
+relatedItems: ''
+sound: あまりの〜に
+kanji: あまりの〜に
+rex: あまりの.*に

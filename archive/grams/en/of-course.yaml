@@ -1,0 +1,20 @@
+cname: of-course
+level: '1'
+lang: en
+brief: 对某事的肯定
+structure: of course
+explanation: are you sure about that?of course
+errors:
+  - lang
+pn: dang ran
+en: sure
+tags:
+  - cn
+  - hsk1
+  - of-course
+zh: 当然
+link: 'http://www.lex.chat/g/of-course?lang=en'
+relatedItems: ''
+sound: dang ran
+kanji: 当然
+rex: sure

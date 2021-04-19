@@ -1,0 +1,22 @@
+cname: ji-ye
+level: 3
+lang: zh
+brief: neither A nor B
+structure: Ji (A) ye (B)
+explanation: |-
+  Neither of two options
+  Usually ji + ye go together
+  You could also say 和 for and but then leave out the 既 ji
+pn: ji...ye
+en: n/either A n/or B
+tags:
+  - cn
+  - hsk3
+  - ji-ye
+related: []
+zh: 既…也
+link: 'http://www.lex.chat/g/ji-ye?lang=zh'
+relatedItems: ''
+sound: ji...ye
+kanji: 既…也
+rex: 既.*也

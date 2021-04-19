@@ -1,0 +1,21 @@
+cname: jihua
+level: 3
+lang: zh
+brief: plan to / intend to
+structure: jihua + action
+errors:
+  - explanation
+pn: jihua
+en: plan to
+tags:
+  - cn
+  - hsk3
+  - jihua
+related:
+  - dasuan
+zh: 计划
+link: 'http://www.lex.chat/g/jihua?lang=zh'
+relatedItems: dasuan
+sound: jihua
+kanji: 计划
+rex: 计划

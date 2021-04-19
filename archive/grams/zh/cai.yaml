@@ -1,0 +1,27 @@
+cname: cai
+level: 2
+lang: zh
+brief: as late as / so late
+structure: Subj. + Time + 才 + Verb + Obj.
+explanation: >-
+  To express that something happened later than expected, you can use 才. In
+  English this might be expressed with "as late as" or "not until." This form is
+  often used with a time number of some sort, like a specific time, age etc. It
+  is usually used for a negative case, like "not until"
+errors:
+  - related
+pn: cái
+en: until
+tags:
+  - cn
+  - hsk2
+  - cai
+related:
+  - gang
+  - gangcai
+zh: 才
+link: 'http://www.lex.chat/g/cai?lang=zh'
+relatedItems: gang / gangcai
+sound: cái
+kanji: 才
+rex: 才

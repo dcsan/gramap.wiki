@@ -1,0 +1,23 @@
+cname: duo-excess
+level: 2
+lang: zh
+brief: much more
+structure: Number + 多 + Measure word + (Noun)
+explanation: >-
+  A number in excess of a certain amount is expressed by adding "多" (duō) to the
+  end of a number. This is usually translated as "more than..." in English.
+pn: duō
+en: in excess
+tags:
+  - cn
+  - hsk2
+  - duo-excess
+related:
+  - duo-degree
+  - duo-more
+zh: 多
+link: 'http://www.lex.chat/g/duo-excess?lang=zh'
+relatedItems: duo-degree / duo-more
+sound: duō
+kanji: 多
+rex: 多

@@ -1,0 +1,25 @@
+cname: name-then
+level: 2
+lang: zh
+brief: then
+structure: Context + 那么 + Result.
+explanation: >-
+  When expressing "Then...", you can use "那么" (nàme) in order to begin a
+  judgment or result from previous context. An example of this in English would
+  be "Then, what should we do?"
+errors:
+  - related
+pn: nàme
+en: then
+tags:
+  - cn
+  - hsk2
+  - name-then
+related:
+  - ranhou
+zh: 那么
+link: 'http://www.lex.chat/g/name-then?lang=zh'
+relatedItems: ranhou
+sound: nàme
+kanji: 那么
+rex: 那么

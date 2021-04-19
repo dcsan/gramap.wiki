@@ -1,0 +1,23 @@
+cname: yao-goingto
+level: 1
+lang: zh
+brief: going to / about to
+structure: Subj. + 要 + Verb + le
+explanation: >-
+  this usage of 要 (yào) is that someone is "planning to" or "going to" or
+  "preparing to" do something. It's not that they just want to, or have to, it's
+  that they fully expect to do it.
+pn: yao-le
+en: be going to
+tags:
+  - cn
+  - hsk1
+  - yao-goingto
+related:
+  - hui-will
+zh: 要...了
+link: 'http://www.lex.chat/g/yao-goingto?lang=zh'
+relatedItems: hui-will
+sound: yao-le
+kanji: 要...了
+rex: 要.*了

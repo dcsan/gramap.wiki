@@ -1,0 +1,23 @@
+cname: gei-for
+level: 2
+lang: zh
+brief: do for someone
+structure: 'Subj. + 给 + [Recipient] + Verb + Obj'
+explanation: >-
+  gei (to give) can be used a 'helper verb' meaning to do something for someone,
+  like "I will give (this verb) for you"
+pn: gěi
+en: for
+tags:
+  - cn
+  - hsk2
+  - gei-for
+related:
+  - gei-give
+  - rang
+zh: 给
+link: 'http://www.lex.chat/g/gei-for?lang=zh'
+relatedItems: gei-give / rang
+sound: gěi
+kanji: 给
+rex: 给

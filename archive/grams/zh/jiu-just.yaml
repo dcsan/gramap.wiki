@@ -1,0 +1,24 @@
+cname: jiu-just
+level: 1
+lang: zh
+brief: just
+structure: subject + jiu
+explanation: jiu can mean "just" or "only have"
+errors:
+  - related
+pn: jiù
+en: just
+tags:
+  - cn
+  - hsk1
+  - jiu-just
+related:
+  - ruguo-jiu
+  - jiu-about
+  - jiu
+zh: 就
+link: 'http://www.lex.chat/g/jiu-just?lang=zh'
+relatedItems: ruguo-jiu / jiu-about / jiu
+sound: jiù
+kanji: 就
+rex: 就

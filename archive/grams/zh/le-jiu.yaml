@@ -1,0 +1,21 @@
+cname: le-jiu
+level: 3
+lang: zh
+brief: right after
+errors:
+  - structure
+  - explanation
+pn: le...jiu
+en: right after
+tags:
+  - cn
+  - hsk3
+  - le-jiu
+related:
+  - ranhou
+zh: 了...就
+link: 'http://www.lex.chat/g/le-jiu?lang=zh'
+relatedItems: ranhou
+sound: le...jiu
+kanji: 了...就
+rex: 了.*就

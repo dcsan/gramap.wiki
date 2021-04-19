@@ -1,0 +1,20 @@
+cname: name
+level: 1
+lang: zh
+brief: 'In Chinese, 那么 (nàme) and 这么 (zhème) serve the same function.'
+structure: Subj. + 那么 / 这么 + Adj.
+explanation: so...
+pn: nàme
+en: so...
+tags:
+  - cn
+  - hsk1
+  - name
+related:
+  - zheme
+zh: 那么
+link: 'http://www.lex.chat/g/name?lang=zh'
+relatedItems: zheme
+sound: nàme
+kanji: 那么
+rex: 那么

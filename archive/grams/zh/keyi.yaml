@@ -1,0 +1,25 @@
+cname: keyi
+level: 1
+lang: zh
+brief: may / can
+structure: |-
+  Subj. + 可以 + Verb + Obj. 
+  Subj. + 不 + 可以 + Verb + Obj.
+explanation: >-
+  Just put keyi before a verb to give it the sense of may. "Is it OK to
+  -verb".可以 (kěyǐ) sentences arenegated with 不 (bù), which is inserted before 可以
+  (kěyǐ).
+pn: kěyǐ
+en: may
+tags:
+  - cn
+  - hsk1
+  - keyi
+related:
+  - ma-question
+zh: 可以
+link: 'http://www.lex.chat/g/keyi?lang=zh'
+relatedItems: ma-question
+sound: kěyǐ
+kanji: 可以
+rex: 可以

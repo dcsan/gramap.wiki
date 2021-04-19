@@ -1,0 +1,20 @@
+cname: ruhe
+level: 3
+lang: zh
+brief: how ~
+structure: ruhe + action
+explanation: asking how
+pn: rúhé
+en: how
+tags:
+  - cn
+  - hsk3
+  - ruhe
+related:
+  - zenme
+zh: 如何
+link: 'http://www.lex.chat/g/ruhe?lang=zh'
+relatedItems: zenme
+sound: rúhé
+kanji: 如何
+rex: 如何

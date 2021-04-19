@@ -1,0 +1,24 @@
+cname: zao-jiu
+level: 2
+lang: zh
+brief: Already
+explanation: |-
+  zao + (jiu / yi ) = already
+  E.g. Already knew of a fact
+  There's some time has passed
+errors:
+  - structure
+pn: zao-jiu
+en: Already
+tags:
+  - cn
+  - hsk2
+  - zao-jiu
+related:
+  - yijing-le
+zh: 早就
+link: 'http://www.lex.chat/g/zao-jiu?lang=zh'
+relatedItems: yijing-le
+sound: zao-jiu
+kanji: 早就
+rex: 早就

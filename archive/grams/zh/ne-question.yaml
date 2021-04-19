@@ -1,0 +1,30 @@
+cname: ne-question
+level: 1
+lang: zh
+brief: how/what about ?
+structure: |-
+  Topic + 呢 ？
+  [Missing Person/Thing] + 呢 ？
+explanation: >-
+  The particle 呢 (ne) can be used to ask reciprocal questions, also known as
+  "bounce back" questions. 呢 (ne) can also be used to form simple questions
+  asking "what about...?" or "how about...?" 
+
+  You'll occasionally hear someone seemingly using 呢 (ne) out of the blue. When
+  this happens, they're usually asking where someone or something is, and they
+  expect that you know what they're talking about and know where that person or
+  thing is.
+pn: ne
+en: modal particle
+tags:
+  - cn
+  - hsk1
+  - ne-question
+related:
+  - ma-question
+zh: 呢
+link: 'http://www.lex.chat/g/ne-question?lang=zh'
+relatedItems: ma-question
+sound: ne
+kanji: 呢
+rex: 呢

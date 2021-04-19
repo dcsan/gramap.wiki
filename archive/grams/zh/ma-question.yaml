@@ -1,0 +1,28 @@
+cname: ma-question
+structure: ⋯⋯， 好 / 对 / 是 / 可以 + 吗？
+lang: zh
+editing: ''
+level: 1
+related:
+  - ''
+  - ba
+brief: form tag questions with 吗 (ma).
+explanation: >-
+  In English, this is often done with "right?", or negatively with "isn't it?"
+  The easiest way to do this in Chinese is to add some kind of confirmation word
+  and 吗 (ma) on the end of the sentence to soften a suggestion or request
+  confirmation.
+link: 'http://www.lex.chat/g/ma-question?lang=zh'
+errors:
+  - related
+pn: ma
+en: question modal particle
+tags:
+  - cn
+  - hsk1
+  - ma-question
+zh: 吗
+relatedItems: ' / ba'
+sound: ma
+kanji: 吗
+rex: 吗

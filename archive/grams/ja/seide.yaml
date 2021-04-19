@@ -1,0 +1,21 @@
+lang: ja
+cname: seide
+tags:
+  - seide
+  - ja
+author: dc
+source: jgram
+concept: due-to
+ja: せいで
+en: 'because of, due to (indicates only negative meaning)'
+rm: seide
+hg: せいで
+keyex:
+  en: 'Due to lack of sleep, I have a headache today'
+  ja: ''
+level: 2
+link: 'http://www.lex.chat/g/seide?lang=ja'
+relatedItems: ''
+sound: せいで
+kanji: せいで
+rex: せいで

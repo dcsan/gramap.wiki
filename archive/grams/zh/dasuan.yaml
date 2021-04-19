@@ -1,0 +1,22 @@
+cname: dasuan
+level: 3
+lang: zh
+brief: intend / plan to do X
+structure: dasuan ~ verb
+explanation: |-
+  When you have a plan to do something.
+  similar to [[jihua]]
+pn: dasuan
+en: plan to
+tags:
+  - cn
+  - hsk3
+  - dasuan
+related:
+  - jueding
+zh: 打算
+link: 'http://www.lex.chat/g/dasuan?lang=zh'
+relatedItems: jueding
+sound: dasuan
+kanji: 打算
+rex: 打算

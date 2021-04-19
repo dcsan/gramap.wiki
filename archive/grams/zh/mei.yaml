@@ -1,0 +1,23 @@
+cname: mei
+level: 1
+lang: zh
+brief: every/each
+structure: 每 + Measure Word + Noun + 都
+explanation: >-
+  The pronoun 每 (měi) covers the meanings of "each" and "every." It should
+  normally be used with a measure word (Measure Word) and used with 都 (dōu) in a
+  complete sentence.
+pn: měi
+en: every/each
+tags:
+  - cn
+  - hsk1
+  - mei
+related:
+  - dou-all
+zh: 每
+link: 'http://www.lex.chat/g/mei?lang=zh'
+relatedItems: dou-all
+sound: měi
+kanji: 每
+rex: 每

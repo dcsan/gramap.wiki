@@ -1,0 +1,25 @@
+cname: cai-only
+level: 1
+lang: zh
+brief: 'emphasize that a number is small, or less than expected.'
+structure: Subj. + 才 + (Verb) + Number + Measure Word + Noun
+explanation: >-
+  In English, we often express this by using "only" or "just" to emphasize that
+  the number is small.
+errors:
+  - related
+pn: cái
+en: only
+tags:
+  - cn
+  - hsk1
+  - cai-only
+related:
+  - jiu-just
+  - geng
+zh: 才
+link: 'http://www.lex.chat/g/cai-only?lang=zh'
+relatedItems: jiu-just / geng
+sound: cái
+kanji: 才
+rex: 才

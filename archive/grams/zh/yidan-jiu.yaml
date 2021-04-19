@@ -1,0 +1,24 @@
+cname: yidan-jiu
+level: 4
+lang: zh
+brief: >-
+  This structure is similar to the English "once...then", as in "once the
+  company goes bankrupt, your family will lose all its money."
+structure: 一旦 + Condition，Subj. + 就 + Consequence
+explanation: >-
+  一旦 (yīdàn) is used to express what would happen after a certain condition is
+  met. Usually it is used with 就. This grammar pattern expresses that once one
+  thing happens, something else will happen.
+pn: yīdàn...jiù...
+en: since...then...
+tags:
+  - cn
+  - hsk4
+  - yidan-jiu
+related: []
+zh: 一旦...就...
+link: 'http://www.lex.chat/g/yidan-jiu?lang=zh'
+relatedItems: ''
+sound: yīdàn...jiù...
+kanji: 一旦...就...
+rex: 一旦.*就.*

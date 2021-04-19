@@ -1,0 +1,22 @@
+cname: gei-give
+level: 2
+lang: zh
+brief: give a call / message
+errors:
+  - related
+  - structure
+  - explanation
+pn: gěi
+en: give
+tags:
+  - cn
+  - hsk2
+  - gei-give
+related:
+  - gei-for
+zh: 给
+link: 'http://www.lex.chat/g/gei-give?lang=zh'
+relatedItems: gei-for
+sound: gěi
+kanji: 给
+rex: 给

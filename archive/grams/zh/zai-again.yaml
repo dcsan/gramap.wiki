@@ -1,0 +1,20 @@
+cname: zai-again
+level: 1
+lang: zh
+brief: another / some more
+explanation: The English word "another" is often avoided altogether by using 再.
+errors:
+  - structure
+pn: zài
+en: again
+tags:
+  - cn
+  - hsk1
+  - zai-again
+related: []
+zh: 再
+link: 'http://www.lex.chat/g/zai-again?lang=zh'
+relatedItems: ''
+sound: zài
+kanji: 再
+rex: 再

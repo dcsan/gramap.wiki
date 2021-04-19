@@ -1,0 +1,29 @@
+cname: haishi-should
+level: 2
+lang: zh
+brief: '"had better" or "it would be better to."'
+structure: Subj. + 还是 + Action + 吧
+explanation: >-
+  One of the ways to use 还是 (háishì) is to have it mean "you had better,"
+  similar to how in English we may say "I think you had better start on your
+  homework." 吧 is often placed after this structure, as it's a suggestion.
+
+  Sometimes it's not positive as in "or we could just give up"
+errors:
+  - related
+pn: háishì...ba
+en: had better
+tags:
+  - cn
+  - hsk2
+  - haishi-should
+related:
+  - ba
+  - yingai
+  - bixu
+zh: 还是...吧
+link: 'http://www.lex.chat/g/haishi-should?lang=zh'
+relatedItems: ba / yingai / bixu
+sound: háishì...ba
+kanji: 还是...吧
+rex: 还是.*吧

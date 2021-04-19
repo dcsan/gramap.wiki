@@ -1,0 +1,29 @@
+cname: yingai
+structure: Subj. + 应该 + Verb + Obj.
+lang: zh
+editing: ''
+level: 1
+related:
+  - bixu
+  - haishi
+  - dei
+  - xuyao
+  - yiding
+brief: you should (do something)
+explanation: >-
+  yinggai is for "should". You can also just use gai on it's own. bu-yinggai
+  means "should not"
+link: 'http://www.lex.chat/g/yingai?lang=zh'
+errors:
+  - related
+pn: yīnggāi
+en: should
+tags:
+  - cn
+  - hsk1
+  - yingai
+zh: 应该
+relatedItems: bixu / haishi / dei / xuyao / yiding
+sound: yīnggāi
+kanji: 应该
+rex: 应该

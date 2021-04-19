@@ -1,0 +1,21 @@
+cname: had-better
+level: 2
+lang: en
+brief: Use "had better" to make a suggestion to someone.
+structure: Subject + "had better" + suggestion
+explanation: >-
+  Telling someone that they "had better" do something means that you think they
+  should do it.
+pn: haoxiang
+en: make a suggestion
+tags:
+  - en
+  - hsk2
+  - had-better
+related: []
+zh: 好像
+link: 'http://www.lex.chat/g/had-better?lang=en'
+relatedItems: ''
+sound: haoxiang
+kanji: 好像
+rex: make a suggestion

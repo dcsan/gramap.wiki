@@ -1,0 +1,27 @@
+cname: zai-ing
+level: 2
+lang: zh
+brief: verb~ing something / continuous
+structure: zai + verb
+explanation: >-
+  Here zai is similar to present continuous of doing something / to keep doing
+  something.
+errors:
+  - related
+pn: zài
+en: continuous action
+tags:
+  - cn
+  - hsk2
+  - zai-ing
+related:
+  - zai-again
+  - zai-another
+  - zaiyebu
+  - xian-zai
+zh: 在
+link: 'http://www.lex.chat/g/zai-ing?lang=zh'
+relatedItems: zai-again / zai-another / zaiyebu / xian-zai
+sound: zài
+kanji: 在
+rex: 在

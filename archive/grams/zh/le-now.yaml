@@ -1,0 +1,26 @@
+cname: le-now
+level: 2
+lang: zh
+brief: >-
+  This pattern is actually the same aschange of state with "le", but the
+  examples below are somewhat idiomatic and can also easily be confused with a
+  direct translation of "now" in Chinese, so they get special treatment here.
+structure: '[New Situation] + 了'
+explanation: >-
+  现在 (xiànzài) isn't the only way to express "now." You'll notice that in many
+  common expressions,了 (le)is used in place of the word for "now."
+errors:
+  - examples
+pn: le
+en: now
+tags:
+  - cn
+  - hsk2
+  - le-now
+related: []
+zh: 了
+link: 'http://www.lex.chat/g/le-now?lang=zh'
+relatedItems: ''
+sound: le
+kanji: 了
+rex: 了

@@ -1,0 +1,28 @@
+cname: shi-when
+level: 2
+lang: zh
+brief: >-
+  As time words can appearbefore or after the subject, you can also place
+  theTime + 时 (shí)after the subject.
+structure: (Subj.) + Verb / Adj. + 时⋯⋯
+explanation: >-
+  By now you should nowhow to express "when" using "的时候" (de shíhou). But
+  there's also a slightly shorter, more formal way to do it: simply use 时 (shí)
+  all by itself.
+errors:
+  - related
+pn: ...shí
+en: when/while
+tags:
+  - cn
+  - hsk2
+  - shi-when
+related:
+  - de-shihou
+  - yibian-yibian
+zh: ...时
+link: 'http://www.lex.chat/g/shi-when?lang=zh'
+relatedItems: de-shihou / yibian-yibian
+sound: ...shí
+kanji: ...时
+rex: 时

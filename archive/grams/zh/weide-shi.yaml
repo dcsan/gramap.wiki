@@ -1,0 +1,23 @@
+cname: weide-shi
+level: 3
+lang: zh
+brief: In order to
+structure: Action (weide shi) result/goal
+explanation: |-
+  Weide shi == shi weile
+  Both express for / in order to
+  Accomplish a goal for a reason
+pn: weide shi
+en: in order to
+tags:
+  - cn
+  - hsk3
+  - weide-shi
+related:
+  - weile
+zh: 为的是
+link: 'http://www.lex.chat/g/weide-shi?lang=zh'
+relatedItems: weile
+sound: weide shi
+kanji: 为的是
+rex: 为的是

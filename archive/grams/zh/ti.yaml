@@ -1,0 +1,21 @@
+cname: ti
+level: 3
+lang: zh
+brief: substituting for / instead of
+explanation: Use tì 替 to express “for” in the sense of “substituting for”; “in place of”
+errors:
+  - structure
+pn: tì
+en: instead of
+tags:
+  - cn
+  - hsk3
+  - ti
+related:
+  - gei-for
+zh: 替
+link: 'http://www.lex.chat/g/ti?lang=zh'
+relatedItems: gei-for
+sound: tì
+kanji: 替
+rex: 替

@@ -1,0 +1,27 @@
+cname: chufei
+level: 4
+lang: zh
+brief: >-
+  The simplified construction more directly maps to the basic English usage of
+  "unless," as in, "I won't do itunlessyou pay me."
+structure: |-
+  y，除非 x
+  除非 x ，否则 / 不然 y
+explanation: >-
+  除非 (chúfēi) can be used as a conjunction, and means "unless." 否则 (fǒuzé) or 不然
+  (bùrán) often appear in the following phrase, to form a construction meaning
+  "unlessx,otherwisey".In the full construction, 除非 comes first, and the meaning
+  is "Unlessx,otherwisey."
+pn: chúfēi
+en: unless
+tags:
+  - cn
+  - hsk4
+  - chufei
+related: []
+zh: 除非
+link: 'http://www.lex.chat/g/chufei?lang=zh'
+relatedItems: ''
+sound: chúfēi
+kanji: 除非
+rex: 除非

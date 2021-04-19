@@ -1,0 +1,20 @@
+cname: dou-all
+level: 1
+lang: zh
+brief: all
+structure: 'Subj. + 都 + [Verb Phrase]'
+explanation: The adverb 都 (dōu) is used to express "all" in Chinese.
+pn: dōu
+en: all
+tags:
+  - cn
+  - hsk1
+  - dou-all
+related:
+  - quan
+zh: 都
+link: 'http://www.lex.chat/g/dou-all?lang=zh'
+relatedItems: quan
+sound: dōu
+kanji: 都
+rex: 都

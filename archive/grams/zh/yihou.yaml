@@ -1,0 +1,26 @@
+cname: yihou
+level: 2
+lang: zh
+brief: some unspecified time in the future
+structure: |-
+  以后 + Subj. + Verb + Obj.
+  Subj. + 以后 + Verb + Obj.
+explanation: >-
+  Similar to talking about things in the past, talking about things in the
+  future is very straight forward. You can use the simple but useful 以后 (yǐhòu),
+  which also means "later."
+pn: yǐhòu
+en: later/in the future
+tags:
+  - cn
+  - hsk2
+  - yihou
+related:
+  - yiqian
+  - zhihou
+zh: 以后
+link: 'http://www.lex.chat/g/yihou?lang=zh'
+relatedItems: yiqian / zhihou
+sound: yǐhòu
+kanji: 以后
+rex: 以后

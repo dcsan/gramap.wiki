@@ -1,0 +1,21 @@
+cname: heard-that
+level: 2
+lang: en
+brief: noun HEARD THAT (rumor)
+errors:
+  - structure
+  - title.pin
+  - explanation
+en: I heard
+pn: tingshuo
+tags:
+  - en
+  - hsk2
+  - heard-that
+related: []
+zh: 听说
+link: 'http://www.lex.chat/g/heard-that?lang=en'
+relatedItems: ''
+sound: tingshuo
+kanji: 听说
+rex: I heard

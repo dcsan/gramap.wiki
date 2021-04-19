@@ -1,0 +1,30 @@
+cname: you-again
+level: 1
+lang: zh
+brief: repeating for emphasis
+structure: |-
+  又＋Verb＋了 
+  又 + 是＋Noun 
+  又 + 要 / 会 / 能 / 应该 + Verb Phrase ( + 了)
+explanation: >-
+  又 is used for an action that happened in the past, and is/will happen again
+
+  It doesn't have to be in quick succession; it happened before, and now it's
+  happened again.
+
+  You can also use for something in the future that you know will happen for
+  sure: "he will come again tomorrow"
+pn: yòu
+en: again
+tags:
+  - cn
+  - hsk1
+  - you-again
+related:
+  - zai-again
+zh: 又
+link: 'http://www.lex.chat/g/you-again?lang=zh'
+relatedItems: zai-again
+sound: yòu
+kanji: 又
+rex: 又

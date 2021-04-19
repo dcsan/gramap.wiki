@@ -1,0 +1,37 @@
+cname: chule-yiwai
+level: 2
+lang: zh
+brief: in addition to A also B
+structure: >-
+  除了 + Noun Phrase + (以外) + Noun Phrase + 都 + Verb 除了 + Noun Phrase + (以外) +
+  Noun Phrase + 也 + Verb
+explanation: >-
+  chule = except /
+
+  chule ... yiwai (dou) = except
+
+  chule ... yiwai (he/hai) = in addition to
+
+  unlike english, chule can be used for both "in addition to" and "except". the
+  meaning becomes clear based on the associated other words. yiwai can also be
+  omitted
+
+  In addition to A also B
+
+  Except for A, condition B
+
+  besides maybe the best translation as it means positive and negative
+  connotation.
+pn: chúle...yǐwài
+en: apart from / also
+tags:
+  - cn
+  - hsk2
+  - chule-yiwai
+related: []
+zh: 除了...以外
+link: 'http://www.lex.chat/g/chule-yiwai?lang=zh'
+relatedItems: ''
+sound: chúle...yǐwài
+kanji: 除了...以外
+rex: 除了.*以外

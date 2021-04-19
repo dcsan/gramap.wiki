@@ -1,0 +1,23 @@
+cname: nian-yue-ri
+level: 1
+lang: zh
+brief: date
+structure: x 年 + y 月 + z 日
+explanation: >-
+  Dates in Chinese follow the order "year, month, day." This is in keeping with
+  the larger "from big to small" trend in Chinese culture.
+errors:
+  - examples
+pn: nián+yuè+rì
+en: year+month+day
+tags:
+  - cn
+  - hsk1
+  - nian-yue-ri
+related: []
+zh: 年+月+日
+link: 'http://www.lex.chat/g/nian-yue-ri?lang=zh'
+relatedItems: ''
+sound: nián+yuè+rì
+kanji: 年+月+日
+rex: 年+月+日

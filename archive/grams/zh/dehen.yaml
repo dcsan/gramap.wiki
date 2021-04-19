@@ -1,0 +1,26 @@
+cname: dehen
+level: 4
+lang: zh
+brief: very/really
+structure: Adj.+ 得很
+explanation: >-
+  The complement 得很 (dehěn) is used after adjectives to add intensity. It is
+  similar to adding 很 before the adjective，the main difference being that
+  adjective + 得很 is more informal, and adds more emphasis than just 很 +
+  adjective. Note that 在普通话里，能用在“得很”前的形容词、动词不多。
+pn: dehěn
+en: Adjectival complement
+tags:
+  - cn
+  - hsk4
+  - dehen
+related:
+  - de-adj
+  - de-adv
+  - de-nouns
+zh: 得很
+link: 'http://www.lex.chat/g/dehen?lang=zh'
+relatedItems: de-adj / de-adv / de-nouns
+sound: dehěn
+kanji: 得很
+rex: 得很

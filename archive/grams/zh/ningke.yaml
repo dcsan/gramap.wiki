@@ -1,0 +1,26 @@
+cname: ningke
+level: 4
+lang: zh
+brief: preference among unfavorable options
+structure: |-
+  宁可……，也不……
+  宁可 ……，也要 ……
+explanation: >-
+  宁可 (nìngkě) is used where the speaker wants to compare two unfavorable
+  options, and choose a "unfavorable option" over a "most unfavorable option."
+pn: nìngkě
+en: would rather
+tags:
+  - cn
+  - hsk4
+  - ningke
+related:
+  - zui
+  - xiangbi-geng
+  - geng
+zh: 宁可
+link: 'http://www.lex.chat/g/ningke?lang=zh'
+relatedItems: zui / xiangbi-geng / geng
+sound: nìngkě
+kanji: 宁可
+rex: 宁可

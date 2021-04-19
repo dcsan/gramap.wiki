@@ -1,0 +1,20 @@
+cname: shei
+level: 1
+lang: zh
+brief: who
+structure: 谁 + Verb
+explanation: question word
+pn: shéi
+en: who
+tags:
+  - cn
+  - hsk1
+  - shei
+related:
+  - shui
+zh: 谁
+link: 'http://www.lex.chat/g/shei?lang=zh'
+relatedItems: shui
+sound: shéi
+kanji: 谁
+rex: 谁

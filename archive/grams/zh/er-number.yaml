@@ -1,0 +1,22 @@
+cname: er-number
+level: 1
+lang: zh
+brief: the number two
+explanation: >-
+  The digit "2" is 二 (èr). This is used generally in numbers, when counting to
+  ten, giving out a phone number, and so on.
+errors:
+  - structure
+pn: èr
+en: two
+tags:
+  - cn
+  - hsk1
+  - er-number
+related: []
+zh: 二
+link: 'http://www.lex.chat/g/er-number?lang=zh'
+relatedItems: ''
+sound: èr
+kanji: 二
+rex: 二

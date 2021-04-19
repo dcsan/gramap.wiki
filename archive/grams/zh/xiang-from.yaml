@@ -1,0 +1,21 @@
+cname: xiang-from
+level: 3
+lang: zh
+brief: From
+structure: A xiang B verb
+explanation: A receives / borrow / .. from B
+pn: xiang
+en: from
+tags:
+  - cn
+  - hsk3
+  - xiang-from
+related:
+  - xiang
+  - gen
+zh: 向
+link: 'http://www.lex.chat/g/xiang-from?lang=zh'
+relatedItems: xiang / gen
+sound: xiang
+kanji: 向
+rex: 向

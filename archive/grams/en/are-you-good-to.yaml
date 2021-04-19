@@ -1,0 +1,19 @@
+cname: are-you-good-to
+level: 2
+lang: en
+brief: Use "are you good to...?" at the beginning of a question.
+structure: are you good to + question + ?
+explanation: >-
+  Use "are you good to....?" at the beginning of a question to ask if a person
+  is able to do something.
+en: are you able to...?
+tags:
+  - en
+  - hsk2
+  - are-you-good-to
+related: []
+zh: 你可以...?
+link: 'http://www.lex.chat/g/are-you-good-to?lang=en'
+relatedItems: ''
+kanji: 你可以...?
+rex: are you able to.*?

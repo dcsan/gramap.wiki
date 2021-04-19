@@ -1,0 +1,22 @@
+cname: ma-yes-no-question
+level: 1
+lang: zh
+brief: Any statement can be convertedinto ayes/no question
+structure: '[Statement] + 吗 ？'
+explanation: >-
+  The question particle 吗 (ma) is a simple way to form questions in Chinese. By
+  placing 吗 (ma) on the end of a statement, you convert it into ayes/no
+  question(questions that could be answered withyesornoin English).
+pn: ma
+en: question particle
+tags:
+  - cn
+  - hsk1
+  - ma-yes-no-question
+related: []
+zh: 吗
+link: 'http://www.lex.chat/g/ma-yes-no-question?lang=zh'
+relatedItems: ''
+sound: ma
+kanji: 吗
+rex: 吗

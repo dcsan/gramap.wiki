@@ -1,0 +1,25 @@
+cname: rang
+level: 3
+lang: zh
+brief: let me / may I
+explanation: Asking permission. Make/let someone do something
+errors:
+  - related
+  - structure
+pn: rang
+en: let
+tags:
+  - cn
+  - hsk3
+  - rang
+related:
+  - ba
+  - neng
+  - bei
+  - gei-for
+zh: 让
+link: 'http://www.lex.chat/g/rang?lang=zh'
+relatedItems: ba / neng / bei / gei-for
+sound: rang
+kanji: 让
+rex: 让

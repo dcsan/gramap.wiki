@@ -1,0 +1,27 @@
+cname: gang
+structure: Subj. + 刚 + Verb
+lang: zh
+editing: ''
+level: 2
+related:
+  - jiu-just
+  - cai
+  - gangcai
+brief: just
+explanation: >-
+  Similar to "just". you can also use it as 刚刚 for emphasis. Related phrase is
+  "gang cai" just now
+link: 'http://www.lex.chat/g/gang?lang=zh'
+errors:
+  - related
+pn: gāng
+en: just
+tags:
+  - cn
+  - hsk2
+  - gang
+zh: 刚
+relatedItems: jiu-just / cai / gangcai
+sound: gāng
+kanji: 刚
+rex: 刚

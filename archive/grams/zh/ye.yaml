@@ -1,0 +1,27 @@
+cname: ye
+structure: |-
+  Subj. + 也 + Verb / [Verb Phrase] 
+  Subj. + 也 (+ Adv.) + Adj.
+lang: zh
+editing: ''
+level: 1
+related:
+  - ''
+brief: too/also
+explanation: >-
+  The English adverb "too" or "also" is expressed in Chinese as 也 (yě). In
+  Chinese, it always needs to come before the verb (or adjective).
+link: 'http://www.lex.chat/g/ye?lang=zh'
+errors:
+  - related
+pn: yě
+en: too / also
+tags:
+  - cn
+  - hsk1
+  - ye
+zh: 也
+relatedItems: ''
+sound: yě
+kanji: 也
+rex: 也

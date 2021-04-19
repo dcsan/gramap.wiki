@@ -1,0 +1,22 @@
+cname: de
+level: 1
+lang: zh
+brief: my/your/ his/ her/ their/ our/its
+structure: Noun 1 + 的 + Noun 2
+explanation: >-
+  Expressing possession in Chinese is accomplished with the particle 的 (de). But
+  sometimes when certain (especially close) relationships are involved, it's
+  more natural to drop the 的 (de).
+pn: de
+en: my/your/ his/ her/ their/ our/its
+tags:
+  - cn
+  - hsk1
+  - de
+related: []
+zh: 的
+link: 'http://www.lex.chat/g/de?lang=zh'
+relatedItems: ''
+sound: de
+kanji: 的
+rex: 的

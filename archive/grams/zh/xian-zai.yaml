@@ -1,0 +1,27 @@
+cname: xian-zai
+level: 2
+lang: zh
+brief: First A then B
+structure: |-
+  先 + [Verb Phrase 1] + 再 + [Verb Phrase 2]
+  先 + [Verb Phrase] + 再说
+explanation: >-
+  (先) ... 再⋯⋯" (xiān..., zài...) is a pattern used for sequencing events, much
+  like "First..., then..." in English. This pattern can also include "然后"
+  (ránhòu) meaning "and after that."
+
+  Implication that you have to finish the first action, then do the next.
+pn: xiān...zài...
+en: first...then...
+tags:
+  - cn
+  - hsk2
+  - xian-zai
+related:
+  - ranhou
+zh: 先...再...
+link: 'http://www.lex.chat/g/xian-zai?lang=zh'
+relatedItems: ranhou
+sound: xiān...zài...
+kanji: 先...再...
+rex: 先.*再.*

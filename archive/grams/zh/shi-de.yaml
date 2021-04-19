@@ -1,0 +1,34 @@
+cname: shi-de
+level: 2
+lang: zh
+brief: emphasize something happened IN THE PAST
+explanation: >-
+  Use the shì . . . de 是 . . . 的 pattern to emphasize when, how, or where
+  something
+
+  happened IN THE PAST, or who did it
+
+  Can also emphasize around adjectives
+
+  我的书 = my book
+
+  书是我的 = that is MY book
+
+  我去年来中国 = I went to China last year
+
+  我是去年来中国的 = it was last year that I went to China
+errors:
+  - structure
+pn: shì...de
+en: emphasize fact
+tags:
+  - cn
+  - hsk2
+  - shi-de
+related: []
+zh: 是...的
+link: 'http://www.lex.chat/g/shi-de?lang=zh'
+relatedItems: ''
+sound: shì...de
+kanji: 是...的
+rex: 是.*的

@@ -1,0 +1,21 @@
+lang: ja
+cname: te
+tags:
+  - te
+  - ja
+author: dc
+source: jgram
+concept: verb-te-connects-two-sentences
+ja: 〜て
+en: '([verb]-te, connects two sentences)'
+rm: te
+hg: 〜て
+keyex:
+  en: I'm going to the book shop to buy it.
+  ja: ''
+level: 3
+link: 'http://www.lex.chat/g/te?lang=ja'
+relatedItems: ''
+sound: 〜て
+kanji: 〜て
+rex: て

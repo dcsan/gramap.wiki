@@ -1,0 +1,21 @@
+lang: ja
+cname: yara-yara
+tags:
+  - yara-yara
+  - ja
+author: dc
+source: jgram
+concept: and-so-on
+ja: 〜やら〜やら
+en: particle denoting uncertainty or a listing used for both words and clauses
+rm: yara-yara
+hg: 〜やら〜やら
+keyex:
+  en: such as...and (?)
+  ja: ''
+level: 2
+link: 'http://www.lex.chat/g/yara-yara?lang=ja'
+relatedItems: ''
+sound: 〜やら〜やら
+kanji: 〜やら〜やら
+rex: やら.*やら

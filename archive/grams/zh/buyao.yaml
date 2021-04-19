@@ -1,0 +1,22 @@
+cname: buyao
+level: 1
+lang: zh
+brief: don`t do something
+structure: 不要 + Verb
+explanation: >-
+  You can use 不要 (bùyào) to command someone: "don't" (do something). This is
+  similar to the other negative command "别 (bié)".
+pn: bùyào
+en: don`t
+tags:
+  - cn
+  - hsk1
+  - buyao
+related:
+  - bie
+zh: 不要
+link: 'http://www.lex.chat/g/buyao?lang=zh'
+relatedItems: bie
+sound: bùyào
+kanji: 不要
+rex: 不要

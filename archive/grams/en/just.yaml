@@ -1,0 +1,19 @@
+cname: just
+level: 2
+lang: en
+brief: Use "just" to express a small amount.
+structure: subject + "just" + description
+explanation: Use "just" to express a small amount. It is the same meaning as "only."
+pn: jiu
+en: only
+tags:
+  - en
+  - hsk2
+  - just
+related: []
+zh: 就
+link: 'http://www.lex.chat/g/just?lang=en'
+relatedItems: ''
+sound: jiu
+kanji: 就
+rex: only

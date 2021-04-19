@@ -1,0 +1,38 @@
+cname: jile
+level: 2
+lang: zh
+brief: extremely
+structure: Subj. + Positive Adj. + 极了
+explanation: >-
+  极了 (jíle) can be used to intensify positive adjectives, like "extremely fast".
+
+  This is used in spoken, colloquial Chinese. 极 means "extreme" or "utmost", so
+  using this grammar pattern takes your positive adjectives to the extreme.
+
+  Stronger than feichang
+
+  the structure is also different to feichang
+
+  feichang + adjective
+
+  adjective + jile
+
+  This structure is called a degree complement (程度补语 in Chinese), and one of the
+  few that you can use after the adjective and without adding a 得.
+
+  Use [[sile]] for negative adjectives.
+pn: jíle
+en: extremely
+tags:
+  - cn
+  - hsk2
+  - jile
+related:
+  - zui
+  - sile
+zh: 极了
+link: 'http://www.lex.chat/g/jile?lang=zh'
+relatedItems: zui / sile
+sound: jíle
+kanji: 极了
+rex: 极了

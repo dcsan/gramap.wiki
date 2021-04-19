@@ -1,0 +1,26 @@
+cname: youdeshi
+level: 4
+lang: zh
+brief: a lot
+structure: Subj. + 有的是 + Noun
+explanation: >-
+  In Chinese, there are "a lot" of ways to say "a lot." “有的是” (yǒudeshì) is one
+  of those ways. However, we need to be very clear: "有的是" isnotthe same
+  as"有的+是". Unfortunately, these two phrases are extremely close, but their
+  meanings are not the same at all! "有的是" indicates that the amount or quantity
+  of something is very large, and it can sometimes indicate a mood of
+  exaggeration.
+pn: yǒudeshì
+en: a lot
+tags:
+  - cn
+  - hsk4
+  - youdeshi
+related:
+  - duo-excess
+zh: 有的是
+link: 'http://www.lex.chat/g/youdeshi?lang=zh'
+relatedItems: duo-excess
+sound: yǒudeshì
+kanji: 有的是
+rex: 有的是

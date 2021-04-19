@@ -1,0 +1,22 @@
+cname: jiu-soon
+level: 3
+lang: zh
+brief: soon / immediately
+structure: jiu + verb / adj
+errors:
+  - related
+  - explanation
+pn: jiu
+en: soon
+tags:
+  - cn
+  - hsk3
+  - jiu-soon
+related:
+  - jiu-just
+zh: 就
+link: 'http://www.lex.chat/g/jiu-soon?lang=zh'
+relatedItems: jiu-just
+sound: jiu
+kanji: 就
+rex: 就

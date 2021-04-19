@@ -1,0 +1,21 @@
+cname: what-about
+level: 2
+lang: en
+brief: Use "what about" at the beginning of a sentence.
+structure: '"what about" + question'
+explanation: >-
+  Use "what about" at the beginning of a sentence in order to ask for more
+  information.
+pn: ne
+en: to ask for more information
+tags:
+  - en
+  - hsk2
+  - what-about
+related: []
+zh: 呢
+link: 'http://www.lex.chat/g/what-about?lang=en'
+relatedItems: ''
+sound: ne
+kanji: 呢
+rex: to ask for more information

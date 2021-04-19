@@ -1,0 +1,24 @@
+cname: hen
+level: 1
+lang: zh
+brief: Nouns are linked to adjectives with 很 (hěn).
+structure: Noun + 很 + Adj.
+explanation: >-
+  Sometimes the 很 (hěn) in this structure is translated as "very", but often it
+  is just a way to link a noun to an adjective, (you could think of it as a
+  substitute for the verb "to be"), and the sentences could be translated as
+  "(Noun) is (adjective)".
+pn: hěn
+en: very
+tags:
+  - cn
+  - hsk1
+  - hen
+related:
+  - shi
+zh: 很
+link: 'http://www.lex.chat/g/hen?lang=zh'
+relatedItems: shi
+sound: hěn
+kanji: 很
+rex: 很

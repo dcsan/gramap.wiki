@@ -1,0 +1,21 @@
+lang: ja
+cname: aru
+tags:
+  - aru
+  - ja
+author: dc
+source: jgram
+concept: is
+ja: 有る
+en: is
+rm: aru
+hg: ある
+keyex:
+  en: There is a television in my kitchen.
+  ja: ''
+level: 4
+link: 'http://www.lex.chat/g/aru?lang=ja'
+relatedItems: ''
+sound: ある
+kanji: 有る
+rex: 有る

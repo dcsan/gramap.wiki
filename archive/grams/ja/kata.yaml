@@ -1,0 +1,21 @@
+lang: ja
+cname: kata
+tags:
+  - kata
+  - ja
+author: dc
+source: jgram
+concept: way-to-do
+ja: '-方'
+en: way to do
+rm: kata
+hg: '-かた'
+keyex:
+  en: teach me how to write this kanji
+  ja: ''
+level: 3
+link: 'http://www.lex.chat/g/kata?lang=ja'
+relatedItems: ''
+sound: '-かた'
+kanji: '-方'
+rex: '-方'

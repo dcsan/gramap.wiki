@@ -1,0 +1,22 @@
+cname: haoxiang
+level: 3
+lang: zh
+brief: It seems ...
+structure: 好像..
+errors:
+  - related
+  - explanation
+pn: haoxiang
+en: it seems
+tags:
+  - cn
+  - hsk3
+  - haoxiang
+related:
+  - kanqilai
+zh: 好像
+link: 'http://www.lex.chat/g/haoxiang?lang=zh'
+relatedItems: kanqilai
+sound: haoxiang
+kanji: 好像
+rex: 好像

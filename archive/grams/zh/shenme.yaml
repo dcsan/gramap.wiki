@@ -1,0 +1,21 @@
+cname: shenme
+level: 1
+lang: zh
+brief: what
+structure: Subj. + Verb + 什么 + (Noun)?
+explanation: question word
+errors:
+  - examples
+pn: shénme
+en: what
+tags:
+  - cn
+  - hsk1
+  - shenme
+related: []
+zh: 什么
+link: 'http://www.lex.chat/g/shenme?lang=zh'
+relatedItems: ''
+sound: shénme
+kanji: 什么
+rex: 什么

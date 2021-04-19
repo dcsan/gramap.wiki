@@ -1,0 +1,22 @@
+cname: dei
+level: 2
+lang: zh
+brief: need to / must
+structure: Subj. + 得 + Verb + Obj.
+explanation: |-
+  must / need to. stronger than [[yingai]]
+  informal - beijing dialect
+pn: děi
+en: need to
+tags:
+  - cn
+  - hsk2
+  - dei
+related:
+  - yingai
+zh: 得
+link: 'http://www.lex.chat/g/dei?lang=zh'
+relatedItems: yingai
+sound: děi
+kanji: 得
+rex: 得

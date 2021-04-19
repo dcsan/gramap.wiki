@@ -1,0 +1,20 @@
+cname: yaoshi
+level: 2
+lang: zh
+brief: if ...
+structure: yaoshi ~condition
+explanation: simplest way of saying "if"
+pn: yaoshi
+en: if
+tags:
+  - cn
+  - hsk2
+  - yaoshi
+related:
+  - ruguo-jiu
+zh: 要是
+link: 'http://www.lex.chat/g/yaoshi?lang=zh'
+relatedItems: ruguo-jiu
+sound: yaoshi
+kanji: 要是
+rex: 要是

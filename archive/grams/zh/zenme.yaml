@@ -1,0 +1,25 @@
+cname: zenme
+level: 1
+lang: zh
+brief: how
+structure: |-
+  Subj. + 怎么 + Verb + Obj. 
+  Topic + 怎么 + Verb
+explanation: >-
+  怎么 (zěnme) means "how" in Chinese, and it's not hard to use at all: just put
+  it before a verb.
+
+  In this case to ask about a method of doing something.
+pn: zěnme
+en: how
+tags:
+  - cn
+  - hsk1
+  - zenme
+related: []
+zh: 怎么
+link: 'http://www.lex.chat/g/zenme?lang=zh'
+relatedItems: ''
+sound: zěnme
+kanji: 怎么
+rex: 怎么

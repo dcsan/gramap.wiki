@@ -1,0 +1,23 @@
+cname: shenmede
+level: 3
+lang: zh
+brief: an informal way to express "etc."
+structure: List + 什么的
+explanation: >-
+  什么的(shénme de) is used to end a list of items when it is obvious to the
+  listener what class of things the speaker is talking about.It can also be used
+  after a single item if it is obvious enough what might follow.
+pn: shénme de
+en: etc.
+tags:
+  - cn
+  - hsk3
+  - shenmede
+related:
+  - dengdeng
+zh: 什么的
+link: 'http://www.lex.chat/g/shenmede?lang=zh'
+relatedItems: dengdeng
+sound: shénme de
+kanji: 什么的
+rex: 什么的

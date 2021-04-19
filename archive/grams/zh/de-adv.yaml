@@ -1,0 +1,25 @@
+cname: de-adv
+level: 3
+lang: zh
+brief: kind of like an adverb eg happy > happily
+structure: adj + de
+explanation: |-
+  add after an adjective to make it an adverb
+  高兴 = happy
+  高兴地 = happily
+  note: type as 'di' but pronounce as 'de' >.< same character as "earth" = di
+errors:
+  - examples
+pn: de
+en: de
+tags:
+  - cn
+  - hsk3
+  - de-adv
+related: []
+zh: 地
+link: 'http://www.lex.chat/g/de-adv?lang=zh'
+relatedItems: ''
+sound: de
+kanji: 地
+rex: 地

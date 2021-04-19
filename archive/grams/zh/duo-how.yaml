@@ -1,0 +1,20 @@
+cname: duo-how
+level: 3
+lang: zh
+brief: how much / far / ...
+structure: duo + adjective
+errors:
+  - explanation
+pn: duo
+en: how
+tags:
+  - cn
+  - hsk3
+  - duo-how
+related: []
+zh: 多
+link: 'http://www.lex.chat/g/duo-how?lang=zh'
+relatedItems: ''
+sound: duo
+kanji: 多
+rex: 多

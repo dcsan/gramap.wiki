@@ -1,0 +1,30 @@
+cname: duo-questions
+level: 2
+lang: zh
+brief: how much / often / far
+structure: duo + jiu / yuan
+explanation: |-
+  duo can be used for various questions of degree
+  duo jiu - how long
+  duo jiu - how often
+  duo yuan - how far
+  duo shao - how much
+  duo jin - how close
+  duo gao - how tall
+  duo ai - how short
+  duo da - how big
+  duo xiao - how small
+pn: duo
+en: how-questions
+tags:
+  - cn
+  - hsk2
+  - duo-questions
+related:
+  - duo-degree
+zh: 多？
+link: 'http://www.lex.chat/g/duo-questions?lang=zh'
+relatedItems: duo-degree
+sound: duo
+kanji: 多？
+rex: 多？

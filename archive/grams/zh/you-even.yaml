@@ -1,0 +1,23 @@
+cname: you-even
+level: 2
+lang: zh
+brief: emphasize negation
+structure: 又 + 不 / 没 + Verb / Adj.
+explanation: >-
+  In this structure, 又 is used to emphasize that somethingdidn'thappenorisnotthe
+  case, orwill nothappen. It's most often used with 不 and 没. This grammar
+  structure is often used in an accusatory context.
+pn: yòu
+en: even
+tags:
+  - cn
+  - hsk2
+  - you-even
+related:
+  - you-again
+zh: 又
+link: 'http://www.lex.chat/g/you-even?lang=zh'
+relatedItems: you-again
+sound: yòu
+kanji: 又
+rex: 又

@@ -1,0 +1,21 @@
+lang: ja
+cname: wo
+tags:
+  - wo
+  - ja
+author: dc
+source: jgram
+concept: object-marker
+ja: 〜を
+en: object marker' (also shown as 'o') 目的
+rm: wo
+hg: 〜を
+keyex:
+  en: 'That [←marked by object marker] please.'
+  ja: ''
+level: 4
+link: 'http://www.lex.chat/g/wo?lang=ja'
+relatedItems: ''
+sound: 〜を
+kanji: 〜を
+rex: を

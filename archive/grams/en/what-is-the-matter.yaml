@@ -1,0 +1,27 @@
+cname: what-is-the-matter
+level: 2
+lang: en
+brief: |-
+  "what`s the matter?..." is "what`s wrong?..."
+  "what`s the matter?..." 是“发生了什么?...”的意思。
+structure: |-
+  what`s the matter?...
+  怎么了？...
+explanation: >-
+  To ask someone about their feelings or express your feelings, you can use
+  "what`s the matter?..." 
+
+  你可以用"what`s the matter?..." 来询问某人的情绪或表达自己的情绪。
+pn: zěnme le
+en: What's the matter? ...
+tags:
+  - en
+  - hsk2
+  - what-is-the-matter
+related: []
+zh: 怎么了
+link: 'http://www.lex.chat/g/what-is-the-matter?lang=en'
+relatedItems: ''
+sound: zěnme le
+kanji: 怎么了
+rex: What's the matter? .*

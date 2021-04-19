@@ -1,0 +1,21 @@
+lang: ja
+cname: koreijyou-ba
+tags:
+  - koreijyou-ba
+  - ja
+author: dc
+source: jgram
+concept: if-any-more-than-this
+ja: これ以上〜ば
+en: if - any more than this
+rm: koreijyou-ba
+hg: これいじょう〜ば
+keyex:
+  en: If it rains any more...
+  ja: ''
+level: 1
+link: 'http://www.lex.chat/g/koreijyou-ba?lang=ja'
+relatedItems: ''
+sound: これいじょう〜ば
+kanji: これ以上〜ば
+rex: これ以上.*ば

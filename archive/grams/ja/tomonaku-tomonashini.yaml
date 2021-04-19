@@ -1,0 +1,24 @@
+lang: ja
+cname: tomonaku-tomonashini
+tags:
+  - tomonaku-tomonashini
+  - ja
+author: dc
+source: jgram
+concept: without-really-planning-to
+ja: '〜ともなく,〜ともななしに'
+en: >-
+  Without really planning to, - A phrase indicating that the subject does s.t.
+  without paying much attention or that when, where, to whom, etc. s.t. took
+  place is unclear.
+rm: tomonaku;tomonashini
+hg: '〜ともなく,〜ともななしに'
+keyex:
+  en: 'Without really planning to, I spent all day playing computer games.'
+  ja: ''
+level: 1
+link: 'http://www.lex.chat/g/tomonaku-tomonashini?lang=ja'
+relatedItems: ''
+sound: '〜ともなく,〜ともななしに'
+kanji: '〜ともなく,〜ともななしに'
+rex: 'ともなく,.*ともななしに'

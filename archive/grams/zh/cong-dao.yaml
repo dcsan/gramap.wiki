@@ -1,0 +1,23 @@
+cname: cong-dao
+level: 2
+lang: zh
+brief: from...to...
+structure: |-
+  从 + Time 1 + 到 + Time 2 
+  从 + Place 1 + 到 + Place 2
+explanation: >-
+  从⋯⋯ 到⋯⋯(cóng... dào...) is used in the same way as "from... to..." is used in
+  English, and can be used both for times and places.
+pn: cóng... dào...
+en: from...to...
+tags:
+  - cn
+  - hsk2
+  - cong-dao
+related: []
+zh: 从...到...
+link: 'http://www.lex.chat/g/cong-dao?lang=zh'
+relatedItems: ''
+sound: cóng... dào...
+kanji: 从...到...
+rex: 从.*到.*

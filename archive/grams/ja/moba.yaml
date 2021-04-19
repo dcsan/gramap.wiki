@@ -1,0 +1,21 @@
+lang: ja
+cname: moba
+tags:
+  - moba
+  - ja
+author: dc
+source: jgram
+concept: both-and
+ja: も〜ば
+en: 'Both(,,,,)and(,,,,,)'
+rm: moba
+hg: も〜ば
+keyex:
+  en: 'She is both pretty and clever,so many people envy her.'
+  ja: ''
+level: 2
+link: 'http://www.lex.chat/g/moba?lang=ja'
+relatedItems: ''
+sound: も〜ば
+kanji: も〜ば
+rex: も.*ば

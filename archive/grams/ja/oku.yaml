@@ -1,0 +1,23 @@
+lang: ja
+cname: oku
+tags:
+  - oku
+  - ja
+author: dc
+source: jgram
+concept: to-do-it-in-advance
+ja: おく
+en: >-
+  to do it in advance OR to leave it in the current state expecting a later
+  change
+rm: oku
+hg: おく
+keyex:
+  en: I left the window open
+  ja: ''
+level: 2
+link: 'http://www.lex.chat/g/oku?lang=ja'
+relatedItems: ''
+sound: おく
+kanji: おく
+rex: おく

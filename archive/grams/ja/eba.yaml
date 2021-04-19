@@ -1,0 +1,21 @@
+lang: ja
+cname: eba
+tags:
+  - eba
+  - ja
+author: dc
+source: jgram
+concept: if
+ja: 〜えば
+en: if
+rm: eba
+hg: 〜えば
+keyex:
+  en: 'If you go, you''ll understand.'
+  ja: ''
+level: 3
+link: 'http://www.lex.chat/g/eba?lang=ja'
+relatedItems: ''
+sound: 〜えば
+kanji: 〜えば
+rex: .*えば

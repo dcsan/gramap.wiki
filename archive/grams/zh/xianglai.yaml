@@ -1,0 +1,28 @@
+cname: xianglai
+level: 5
+lang: zh
+brief: Has a feeling of "customarily". "What do/did they normally do"
+structure: Subject + 向来（都） + Verb/Verb Phrase
+explanation: >-
+  向来 is used the same structure as 从来.You can use an optional 都 after the 向来.The
+  basic meaning of 向来 is that something is always like that until the
+  present.一向has the same meaning and structure as 向来。
+
+  向来 (xiànglái) is pretty much thesame as 从来, except that 从来 is almost always
+  used with negation (sentences with 不 or 没）
+errors:
+  - related
+pn: xiànglái
+en: previously / usually
+tags:
+  - cn
+  - hsk5
+  - xianglai
+related:
+  - conglai-dou
+zh: 向来
+link: 'http://www.lex.chat/g/xianglai?lang=zh'
+relatedItems: conglai-dou
+sound: xiànglái
+kanji: 向来
+rex: 向来

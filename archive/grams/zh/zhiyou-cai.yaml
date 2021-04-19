@@ -1,0 +1,24 @@
+cname: zhiyou-cai
+level: 4
+lang: zh
+brief: only if
+structure: 只有 + Essential Condition + 才 + Desired Outcome
+explanation: >-
+  只有 (zhǐyǒu) means "only if", and is used with 才 (cái) to emphasize thatonly
+  onecourse of action will bring about the desired outcome.
+errors:
+  - related
+pn: zhǐyǒu...cái...
+en: only if
+tags:
+  - cn
+  - hsk4
+  - zhiyou-cai
+related:
+  - jiu-just
+zh: 只有...才...
+link: 'http://www.lex.chat/g/zhiyou-cai?lang=zh'
+relatedItems: jiu-just
+sound: zhǐyǒu...cái...
+kanji: 只有...才...
+rex: 只有.*才.*

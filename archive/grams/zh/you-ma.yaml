@@ -1,0 +1,25 @@
+cname: you-ma
+level: 2
+lang: zh
+brief: >-
+  It literally means "A has B's [Adj.]." The meaning is "A is as [Adj.] as
+  B."This pattern is often used in questions.
+structure: A 有 B＋Adj.＋吗？
+explanation: >-
+  有 (yǒu), besides just meaning "to have," can also be used in comparisons. It's
+  what you use instead of 比 (bǐ) if something is "as [Adj.] as" something else.
+errors:
+  - examples
+pn: ...yǒu...ma
+en: if...is as adj as...
+tags:
+  - cn
+  - hsk2
+  - you-ma
+related: []
+zh: ...有...吗
+link: 'http://www.lex.chat/g/you-ma?lang=zh'
+relatedItems: ''
+sound: ...yǒu...ma
+kanji: ...有...吗
+rex: 有.*吗

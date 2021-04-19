@@ -1,0 +1,27 @@
+cname: hui-will
+structure: |-
+  Subj. + 会 + Verb + Obj.
+  Subj. + 不 + 会 + Verb + Obj.
+lang: zh
+editing: ''
+level: 1
+related:
+  - hui-can
+brief: will do (in future)
+explanation: >-
+  hui is the closest Chinese has to a future tense. If you put hui + verb it
+  means "will do (verb)".
+
+  There are other meanings of hui - see [[hui-can]]
+link: 'http://www.lex.chat/g/hui-will?lang=zh'
+pn: hui
+en: will
+tags:
+  - cn
+  - hsk1
+  - hui-will
+zh: 会
+relatedItems: hui-can
+sound: hui
+kanji: 会
+rex: 会

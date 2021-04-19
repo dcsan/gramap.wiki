@@ -1,0 +1,21 @@
+lang: ja
+cname: haoroka
+tags:
+  - haoroka
+  - ja
+author: dc
+source: jgram
+concept: let-alone-b
+ja: 〜は愚か・〜は疎か
+en: let alone B; not to mention; of course A but also B;
+rm: haoroka
+hg: 〜はおろか
+keyex:
+  en: He can't read hiragana let alone kanji.
+  ja: ''
+level: 1
+link: 'http://www.lex.chat/g/haoroka?lang=ja'
+relatedItems: ''
+sound: 〜はおろか
+kanji: 〜は愚か・〜は疎か
+rex: は愚か・.*は疎か

@@ -1,0 +1,26 @@
+cname: yao-want
+structure: Subj. + 要 + Verb + Obj.
+lang: zh
+editing: ''
+level: 1
+related:
+  - xiang-want
+  - xiwang
+brief: want
+explanation: >-
+  The auxiliary verb 要 (yào) has several different meanings, and here we'll
+  tackle the "want to" meaning. To express "wanting to do" something, use 要
+  (yào) before the verb.
+link: 'http://www.lex.chat/g/yao-want?lang=zh'
+errors:
+  - related
+pn: yào
+en: want
+tags:
+  - cn
+  - hsk1
+  - yao-want
+zh: 要
+sound: yào
+kanji: 要
+rex: 要

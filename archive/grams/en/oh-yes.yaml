@@ -1,0 +1,21 @@
+cname: oh-yes
+level: 2
+lang: en
+brief: Use "oh yes" at the beginning of a thought.
+structure: oh yes + information you now remember
+explanation: >-
+  Use "oh yes" at the beginning of a thought to indicate that you have just now
+  remembered it.
+errors:
+  - title.pin
+en: to recall a piece of information
+tags:
+  - en
+  - hsk2
+  - oh-yes
+related: []
+zh: 想起来了
+link: 'http://www.lex.chat/g/oh-yes?lang=en'
+relatedItems: ''
+kanji: 想起来了
+rex: to recall a piece of information

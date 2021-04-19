@@ -1,0 +1,24 @@
+cname: de-nouns
+level: 2
+lang: zh
+brief: phrase + de
+structure: Phrase + 的 + Noun
+explanation: >-
+  As well asattaching adjectives to nouns, 的 (de) can be used to attach whole
+  phrases to nouns. In English this is often achieved with "who" or "that." For
+  example, "The man who went to Beijing" or "The book that I bought yesterday."
+pn: de
+en: de-noun
+tags:
+  - cn
+  - hsk2
+  - de-nouns
+related:
+  - de-adv
+  - de-adj
+zh: 的
+link: 'http://www.lex.chat/g/de-nouns?lang=zh'
+relatedItems: de-adv / de-adj
+sound: de
+kanji: 的
+rex: 的

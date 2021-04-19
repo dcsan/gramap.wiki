@@ -1,0 +1,21 @@
+lang: ja
+cname: demo
+tags:
+  - demo
+  - ja
+author: dc
+source: jgram
+concept: but
+ja: でも
+en: but
+rm: demo
+hg: でも
+keyex:
+  en: I'd like to make it easier to use but still not use frames.
+  ja: ''
+level: 4
+link: 'http://www.lex.chat/g/demo?lang=ja'
+relatedItems: ''
+sound: でも
+kanji: でも
+rex: でも

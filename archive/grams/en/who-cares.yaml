@@ -1,0 +1,27 @@
+cname: who-cares
+level: 2
+lang: en
+brief: |-
+  “who cares...” is kinda like "it doesn`t matter..."
+  “who cares...” 有点像“...没什么”
+structure: |-
+  who cares + if +sentence
+  谁在乎 + 是否 + 句子
+explanation: >-
+  If you have no interest or concern about something, you can use "who cares..."
+  to express your indifference
+
+  如果你对某事不感兴趣或不关心，你可以用 "who cares..." 句型来表达你的冷漠。
+pn: shuí zàihū
+en: who cares...
+tags:
+  - en
+  - hsk2
+  - who-cares
+related: []
+zh: 谁在乎...
+link: 'http://www.lex.chat/g/who-cares?lang=en'
+relatedItems: ''
+sound: shuí zàihū
+kanji: 谁在乎...
+rex: who cares.*

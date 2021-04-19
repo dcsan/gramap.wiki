@@ -1,0 +1,24 @@
+cname: yiding
+level: 3
+lang: zh
+brief: Surely will ...
+explanation: |-
+  Can be used to suggest OR make a command
+  你【一定／应该】 要来 = you should come back
+  他 【一定】 会来 = he will surely come back
+errors:
+  - structure
+pn: yiding
+en: surely / must
+tags:
+  - cn
+  - hsk3
+  - yiding
+related:
+  - yingai
+zh: 一定
+link: 'http://www.lex.chat/g/yiding?lang=zh'
+relatedItems: yingai
+sound: yiding
+kanji: 一定
+rex: 一定

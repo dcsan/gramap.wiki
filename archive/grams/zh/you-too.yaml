@@ -1,0 +1,23 @@
+cname: you-too
+level: 1
+lang: zh
+brief: too
+explanation: too
+errors:
+  - structure
+pn: yòu
+en: too
+tags:
+  - cn
+  - hsk1
+  - you-too
+related:
+  - you-again
+  - you-and
+  - you-but
+zh: 又
+link: 'http://www.lex.chat/g/you-too?lang=zh'
+relatedItems: you-again / you-and / you-but
+sound: yòu
+kanji: 又
+rex: 又

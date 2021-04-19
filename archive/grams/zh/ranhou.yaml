@@ -1,0 +1,20 @@
+cname: ranhou
+level: 1
+lang: zh
+brief: After something
+structure: Subject ranhou
+explanation: Do something after something else. Explain a sequence of actions
+pn: ranhou
+en: After
+tags:
+  - cn
+  - hsk1
+  - ranhou
+related:
+  - yihou
+zh: 然后
+link: 'http://www.lex.chat/g/ranhou?lang=zh'
+relatedItems: yihou
+sound: ranhou
+kanji: 然后
+rex: 然后

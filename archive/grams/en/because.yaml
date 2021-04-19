@@ -1,0 +1,22 @@
+cname: because
+level: 2
+lang: en
+brief: Use because to explain something that happened as ...
+explanation: Use because to explain something that happened as a result
+errors:
+  - structure
+  - brief
+pn: yin̄weì
+en: Because
+tags:
+  - en
+  - hsk2
+  - because
+related:
+  - yinwei
+zh: 因为
+link: 'http://www.lex.chat/g/because?lang=en'
+relatedItems: yinwei
+sound: yin̄weì
+kanji: 因为
+rex: Because

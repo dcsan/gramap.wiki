@@ -1,0 +1,23 @@
+cname: tongchang
+level: 3
+lang: zh
+brief: usually
+structure: tōnɡchánɡ + action
+errors:
+  - related
+  - explanation
+pn: tōnɡchánɡ
+en: usually
+tags:
+  - cn
+  - hsk3
+  - tongchang
+related:
+  - jingchang
+  - yizhi
+zh: 通常
+link: 'http://www.lex.chat/g/tongchang?lang=zh'
+relatedItems: jingchang / yizhi
+sound: tōnɡchánɡ
+kanji: 通常
+rex: 通常

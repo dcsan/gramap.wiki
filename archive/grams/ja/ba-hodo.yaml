@@ -1,0 +1,21 @@
+lang: ja
+cname: ba-hodo
+tags:
+  - ba-hodo
+  - ja
+author: dc
+source: jgram
+concept: the-more-a-the-more-b
+ja: 条件形〜ほど
+en: the more A the more B
+rm: ba-hodo
+hg: ば〜ほど
+keyex:
+  en: 'the more you read, the less you know'
+  ja: ''
+level: 2
+link: 'http://www.lex.chat/g/ba-hodo?lang=ja'
+relatedItems: ''
+sound: ば〜ほど
+kanji: 条件形〜ほど
+rex: 条件形.*ほど

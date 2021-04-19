@@ -1,0 +1,21 @@
+lang: ja
+cname: ha
+tags:
+  - ha
+  - ja
+author: dc
+source: jgram
+concept: topic-marker-also-shown-as-wa
+ja: 〜は
+en: topic marker' (also shown as 'wa')
+rm: ha
+hg: 〜は
+keyex:
+  en: 'X wa Y desu : X is Y'
+  ja: ''
+level: 4
+link: 'http://www.lex.chat/g/ha?lang=ja'
+relatedItems: ''
+sound: 〜は
+kanji: 〜は
+rex: は

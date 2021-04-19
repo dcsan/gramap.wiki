@@ -1,0 +1,23 @@
+cname: dou-emphasize
+level: 2
+lang: zh
+brief: use 都 (dōu) to emphasize the large quantity of something
+structure: Subj. + 都 + Verb + Obj.
+explanation: >-
+  You can use 都 (dōu) to emphasize the large quantity of something, such as a
+  group of people. The subject should be some sort of large group (like a
+  majority of people or things), e.g. "很多人 (hěn duō rén)" or "大家 (dàjiā)."
+pn: dōu
+en: to emphasize quantity
+tags:
+  - cn
+  - hsk2
+  - dou-emphasize
+related:
+  - duo-excess
+zh: 都
+link: 'http://www.lex.chat/g/dou-emphasize?lang=zh'
+relatedItems: duo-excess
+sound: dōu
+kanji: 都
+rex: 都

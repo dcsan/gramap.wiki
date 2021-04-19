@@ -1,0 +1,22 @@
+cname: yibian-in-order-to
+level: 4
+lang: zh
+brief: in order to/to facilitate
+structure: '[Action] + 以便 + [Outcome]'
+explanation: >-
+  以便 (yǐbiàn) is a formal way to say "in order to" or "to facilitate", and is
+  generally used to show that an outcome is the result of a particular action.
+pn: yǐbiàn
+en: in order to
+tags:
+  - cn
+  - hsk4
+  - yibian-in-order-to
+related:
+  - yinwei
+zh: 以便
+link: 'http://www.lex.chat/g/yibian-in-order-to?lang=zh'
+relatedItems: yinwei
+sound: yǐbiàn
+kanji: 以便
+rex: 以便

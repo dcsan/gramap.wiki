@@ -1,0 +1,26 @@
+cname: gancui
+level: 4
+lang: zh
+brief: '"you might as well" or "just"'
+structure: Subj. + 干脆 + Verb
+explanation: >-
+  干脆 is an adverb meaning "you might as well" or "just", and is normally used by
+  the speaker to propose a straightforward course of action within a difficult
+  situation.
+errors:
+  - related
+  - examples
+pn: gāncuì
+en: just
+tags:
+  - cn
+  - hsk4
+  - gancui
+related:
+  - jiu-just
+zh: 干脆
+link: 'http://www.lex.chat/g/gancui?lang=zh'
+relatedItems: jiu-just
+sound: gāncuì
+kanji: 干脆
+rex: 干脆

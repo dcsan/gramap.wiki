@@ -1,0 +1,27 @@
+cname: ba-dao
+level: 4
+lang: zh
+brief: Take item to place
+explanation: |-
+  As a verb-complement
+  拿到 = take
+  放到 = place/put
+  发到 =
+  This is used when moving an object to a place its often related to.
+  Take your bags to your room
+  Put your money in the bank
+errors:
+  - structure
+pn: ba-dao
+en: place item
+tags:
+  - cn
+  - hsk4
+  - ba-dao
+related: []
+zh: 把-到
+link: 'http://www.lex.chat/g/ba-dao?lang=zh'
+relatedItems: ''
+sound: ba-dao
+kanji: 把-到
+rex: 把-到

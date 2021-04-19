@@ -1,0 +1,30 @@
+cname: ruguo-jiu
+structure: |-
+  如果 + Statement + 就 + Result
+  如果 + Statement + 的话，(就) Result 
+  Statement + 的话，(就) Result
+lang: zh
+editing: ''
+level: 2
+related:
+  - ruguo-dehua
+brief: If ... then ....
+explanation: >-
+  "如果⋯⋯，就⋯⋯" is an often-used pattern that is utilized in the same way that
+  "If…, then…" is in English.Although 如果 can be used to mean "if" all by itself,
+  it's often used together with the phrase 的话 to createthe "if" sandwich
+  pattern. "就" is optional.
+link: 'http://www.lex.chat/g/ruguo-jiu?lang=zh'
+errors:
+  - related
+pn: rúguǒ...jiù
+en: if.... then ....
+tags:
+  - cn
+  - hsk2
+  - ruguo-jiu
+zh: 如果⋯就
+relatedItems: ruguo-dehua
+sound: rúguǒ...jiù
+kanji: 如果⋯就
+rex: 如果⋯就

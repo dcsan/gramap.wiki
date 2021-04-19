@@ -1,0 +1,25 @@
+cname: keshi
+level: 1
+lang: zh
+brief: but
+structure: 'Statement， 可是 / 但是 + [Contrary Statement]'
+explanation: |-
+  The simplest form of 'but' in Chinese is with 可是 (kěshì)
+  or 但是 (dànshì)
+errors:
+  - related
+pn: kěshì
+en: but
+tags:
+  - cn
+  - hsk1
+  - keshi
+related:
+  - keshi-danshi
+  - suiran-danshi
+zh: 可是
+link: 'http://www.lex.chat/g/keshi?lang=zh'
+relatedItems: keshi-danshi / suiran-danshi
+sound: kěshì
+kanji: 可是
+rex: 可是

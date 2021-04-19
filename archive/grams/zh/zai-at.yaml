@@ -1,0 +1,28 @@
+cname: zai-at
+structure: Subj. + 在 + Place
+lang: zh
+editing: ''
+level: 1
+related:
+  - ''
+  - zai-again
+  - zai-another
+  - zai-keep
+brief: specify a place where an action happened as in 'I studied in Shanghai'
+explanation: >-
+  The verb 在 (zài) expresses existence in a location, similar to how we say in
+  English, "to be at" or "to be in."
+link: 'http://www.lex.chat/g/zai-at?lang=zh'
+errors:
+  - related
+pn: zài
+en: at / in
+tags:
+  - cn
+  - hsk1
+  - zai-at
+zh: 在
+relatedItems: ' / zai-again / zai-another / zai-keep'
+sound: zài
+kanji: 在
+rex: 在

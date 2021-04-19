@@ -1,0 +1,26 @@
+cname: jiu
+level: 4
+lang: zh
+brief: It often expresses that the speaker has an "I don't care" attitude.
+structure: Verb + 就 + Verb  Negative Adj. + 就 + Negative Adj.
+explanation: >-
+  One of the many uses of 就 (jiù) is to add emphasis to indifference. This is
+  similar to when we say in English "if you want to do it, then just do it!" and
+  swapping out the "do" in that sentence for some other verb.
+
+  You can also add in an adjective with a negative connotation.
+errors:
+  - examples
+pn: jiù
+en: Expressing indifference
+tags:
+  - cn
+  - hsk4
+  - jiu
+related: []
+zh: 就...
+link: 'http://www.lex.chat/g/jiu?lang=zh'
+relatedItems: ''
+sound: jiù
+kanji: 就...
+rex: 就.*

@@ -1,0 +1,21 @@
+lang: ja
+cname: totemo-nai
+tags:
+  - totemo-nai
+  - ja
+author: dc
+source: jgram
+concept: cannot-possibly
+ja: とても〜ない
+en: Can't possibly
+rm: totemo - nai
+hg: とても〜ない
+keyex:
+  en: There is so much (food) that I can't possibly eat it all
+  ja: ''
+level: 3
+link: 'http://www.lex.chat/g/totemo-nai?lang=ja'
+relatedItems: ''
+sound: とても〜ない
+kanji: とても〜ない
+rex: とても.*ない

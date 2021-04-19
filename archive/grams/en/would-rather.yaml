@@ -1,0 +1,29 @@
+cname: would-rather
+level: 3
+lang: en
+brief: >-
+  "I would rather..."means kindalike "I prefer to...",but their usages are
+  different.
+
+  "I would rather..."有点像“我更偏向于...”,但是它们的用法不一样。
+structure: |-
+  I would rather + do something
+  我更喜欢 + 做什么事情
+  I would rather + do something1 + than + do something2
+  比起 + 做某事2+ 我更喜欢 +做某事1
+explanation: |-
+  You can use "I would rather..." in Englishto express your preferences.
+  你可以用"I would rather..." 在英语中表示偏好。
+pn: gèng xǐhuān
+en: I would rather...
+tags:
+  - en
+  - hsk3
+  - would-rather
+related: []
+zh: 更喜欢
+link: 'http://www.lex.chat/g/would-rather?lang=en'
+relatedItems: ''
+sound: gèng xǐhuān
+kanji: 更喜欢
+rex: I would rather.*

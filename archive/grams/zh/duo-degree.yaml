@@ -1,0 +1,29 @@
+cname: duo-degree
+structure: Subj. + 多 + Adj. ?
+lang: zh
+editing: ''
+level: 2
+related:
+  - duo-excess
+  - duo-more
+  - duo-questions
+brief: Asking quantitative questions like how tall/big/cold something is
+explanation: >-
+  how much / big / tall?
+
+  "大 (dà)" and "小 (xiǎo)" can also be used to describe ages. "你多大? (nǐ duōdà)"
+  is often used to ask "how old are you?" However, it is an informal way to ask,
+  usually for close friends or children. Usually, "你几岁? (nǐ jǐ suì)" is used
+  among peers.
+link: 'http://www.lex.chat/g/duo-degree?lang=zh'
+pn: duō
+en: how much / big / tall?
+tags:
+  - cn
+  - hsk2
+  - duo-degree
+zh: 多
+relatedItems: duo-excess / duo-more / duo-questions
+sound: duō
+kanji: 多
+rex: 多

@@ -1,0 +1,21 @@
+lang: ja
+cname: youni-te
+tags:
+  - youni-te
+  - ja
+author: dc
+source: jgram
+concept: indirect-request
+ja: ように〜て
+en: 'V, asking someone to ask someone else to do something (indirect order)'
+rm: youni-te
+hg: ように〜て
+keyex:
+  en: please ask him to call me
+  ja: ''
+level: 2
+link: 'http://www.lex.chat/g/youni-te?lang=ja'
+relatedItems: ''
+sound: ように〜て
+kanji: ように〜て
+rex: ように.*て

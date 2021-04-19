@@ -1,0 +1,32 @@
+cname: le-duration
+level: 2
+lang: zh
+brief: feeling of "already" can also be expressed with 了 (le) alone
+structure: '[Verb Phrase] + 了'
+explanation: >-
+  This le expresses a duration, not "before"
+
+  You understand the word已经 (yǐjīng)to mean "already" in Chinese, and it is
+  followed with a了 (le). However, sometimes, that feeling of "already" can also
+  be expressed with 了 (le) alone if it is used in response to a preceding
+  question or statement.
+
+  dou-le can be used to emphasize.
+
+  you can sometimes use two le in one sentence
+
+  我已经用了两个小时了 = I have already spent two hours (duration)
+pn: le
+en: duration
+tags:
+  - cn
+  - hsk2
+  - le-duration
+related:
+  - yijing-le
+zh: 了
+link: 'http://www.lex.chat/g/le-duration?lang=zh'
+relatedItems: yijing-le
+sound: le
+kanji: 了
+rex: 了

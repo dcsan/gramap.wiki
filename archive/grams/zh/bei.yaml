@@ -1,0 +1,32 @@
+cname: bei
+structure: >-
+  Subj. + 被 + Doer + Verb Phrase Subj. + 没有 + 被 + Doer + Verb Phrase Subj. +
+  Adv. + 被 + Doer + Verb Phrase
+lang: zh
+editing: ''
+level: 1
+related:
+  - shou
+  - rang-passive
+brief: passive with bei
+explanation: >-
+  Bei Sentences, which are called 被字句 (bèizìjù) in Chinese, are a key way to
+  express the passive in modern Mandarin Chinese. In passive sentences, the
+  object of an action becomes the subject of the sentence, and what would have
+  been the subject of the normal (active voice) sentence, the "doer" of the
+  action, becomes secondary, and may or may not be included in the passive
+  sentence.
+link: 'http://www.lex.chat/g/bei?lang=zh'
+errors:
+  - related
+pn: bèi
+en: by...
+tags:
+  - cn
+  - hsk1
+  - bei
+zh: 被
+relatedItems: shou / rang-passive
+sound: bèi
+kanji: 被
+rex: 被

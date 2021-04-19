@@ -1,0 +1,26 @@
+cname: bule
+level: 2
+lang: zh
+brief: not anymore/no longer
+structure: '(已经 +) 不 / 没(有) + [Verb Phrase] + 了'
+explanation: >-
+  In a negative sentence, thesentence-final 了 (le)can take on the meaning of
+  "(not) anymore" or "no longer." The word已经 (yǐjīng), whichmeans "already,"may
+  nor may not accompany it.
+
+  已经(yǐjīng) is optional for this pattern, but either不(bù) or没有(méiyǒu) will be
+  needed to make the verb negative. The sentence-final了(le) is, of course,
+  essential.
+pn: bù...le
+en: not anymore/no longer
+tags:
+  - cn
+  - hsk2
+  - bule
+related: []
+zh: 不...了
+link: 'http://www.lex.chat/g/bule?lang=zh'
+relatedItems: ''
+sound: bù...le
+kanji: 不...了
+rex: 不.*了

@@ -1,0 +1,24 @@
+cname: you-be
+level: 1
+lang: zh
+brief: '"there is" or "there are."'
+structure: Place + 有 + Obj.
+explanation: >-
+  The verb 有 (yǒu), which means "to have," can also be used to express
+  existence. This is similar to saying "there is" or "there are" in English.
+errors:
+  - related
+pn: yǒu
+en: there is/are
+tags:
+  - cn
+  - hsk1
+  - you-be
+related:
+  - you
+zh: 有
+link: 'http://www.lex.chat/g/you-be?lang=zh'
+relatedItems: you
+sound: yǒu
+kanji: 有
+rex: 有

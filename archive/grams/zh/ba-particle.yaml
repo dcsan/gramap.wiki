@@ -1,0 +1,22 @@
+cname: ba-particle
+level: 2
+lang: zh
+brief: Why don't ... / let's / how about? Suggesting
+structure: Statement + 吧
+explanation: >-
+  The particle 吧 (ba) can be used to soften the feel of a sentence. This could
+  be to make it more polite, gentler and less forceful, or to turn a command
+  into a suggestion.
+pn: ba
+en: Softening speech
+tags:
+  - cn
+  - hsk2
+  - ba-particle
+related: []
+zh: 吧
+link: 'http://www.lex.chat/g/ba-particle?lang=zh'
+relatedItems: ''
+sound: ba
+kanji: 吧
+rex: 吧

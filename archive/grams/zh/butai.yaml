@@ -1,0 +1,24 @@
+cname: butai
+level: 2
+lang: zh
+brief: '"not very" or "not so" (literally "not too")'
+structure: Subj. + 不太 + Adj.
+explanation: >-
+  You may be familiar with using太 (tài) to express "too."For example, when
+  something is "too expensive" or "too hot." 不太 (bù tài) is a similar pattern
+  for the negative, which just means "not very" or "not so" (literally "not
+  too"). Note that this pattern does not normally use 了 (le).
+pn: bùtài
+en: not very
+tags:
+  - cn
+  - hsk2
+  - butai
+related:
+  - tai
+zh: 不太
+link: 'http://www.lex.chat/g/butai?lang=zh'
+relatedItems: tai
+sound: bùtài
+kanji: 不太
+rex: 不太

@@ -1,0 +1,20 @@
+cname: gen-from
+level: 4
+lang: zh
+brief: from to
+structure: A verb from/to B
+explanation: From a person
+pn: gen
+en: From/to
+tags:
+  - cn
+  - hsk4
+  - gen-from
+related:
+  - xiang-from
+zh: 跟
+link: 'http://www.lex.chat/g/gen-from?lang=zh'
+relatedItems: xiang-from
+sound: gen
+kanji: 跟
+rex: 跟

@@ -1,0 +1,29 @@
+cname: lai
+level: 3
+lang: zh
+brief: A in order to B
+structure: 通过 / 用 + Verb Phrase 1 + 来 + Verb Phrase 2
+explanation: >-
+  来 means to come but also has this more advanced usage.
+
+  This has the meaning of doing the first verb to achieve the second verb.
+
+  The word 来 (lái) can be used to connect two verb phrases, relating the actions
+  to each other. It can be translated as "in order to" or "so that" and it can
+  help in explaining reasoning.
+pn: lái
+en: in order to
+tags:
+  - cn
+  - hsk3
+  - lai
+related:
+  - suoyi
+  - yinwei
+  - yinwei-suoyi
+zh: 来
+link: 'http://www.lex.chat/g/lai?lang=zh'
+relatedItems: suoyi / yinwei / yinwei-suoyi
+sound: lái
+kanji: 来
+rex: 来

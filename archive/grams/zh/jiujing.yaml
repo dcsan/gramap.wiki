@@ -1,0 +1,31 @@
+cname: jiujing
+level: 4
+lang: zh
+brief: on earth/in the end
+structure: |-
+  究竟 + Question Word
+  究竟＋Verb＋没 / 不＋Verb
+  A＋究竟 + 是＋ A，……
+explanation: >-
+  When someone asks you "what on earth are you doing?", "究竟 (jiūjìng)" is used
+  by the speaker to intensify the question. In this case, 究竟 is similar
+  to到底.Note that 究竟 is more formal than 到底.
+
+  究竟 can be used with 是 for an emphasis on a fact, which is similar to毕竟,
+  meaning "after all".
+errors:
+  - examples
+pn: jiūjìng
+en: in the end
+tags:
+  - cn
+  - hsk4
+  - jiujing
+related:
+  - jiujing
+zh: 究竟
+link: 'http://www.lex.chat/g/jiujing?lang=zh'
+relatedItems: jiujing
+sound: jiūjìng
+kanji: 究竟
+rex: 究竟

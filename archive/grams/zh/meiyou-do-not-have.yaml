@@ -1,0 +1,23 @@
+cname: meiyou-do-not-have
+level: 1
+lang: zh
+brief: do not have
+structure: 没 + 有 (+ Obj.)
+explanation: >-
+  The verb 有 (yǒu) is negated differently from ordinary verbs. Rather than
+  placing 不 (bù) before it as with other verbs, you must use 没 (méi) to negate
+  the verb 有 (yǒu).
+pn: méi yǒu
+en: do not have
+tags:
+  - cn
+  - hsk1
+  - meiyou-do-not-have
+related:
+  - ma-question
+zh: 没有
+link: 'http://www.lex.chat/g/meiyou-do-not-have?lang=zh'
+relatedItems: ma-question
+sound: méi yǒu
+kanji: 没有
+rex: 没有

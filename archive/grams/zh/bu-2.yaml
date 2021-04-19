@@ -1,0 +1,20 @@
+cname: bu-2
+level: 3
+lang: zh
+brief: cannot ~
+explanation: cannot ~ (kind of a pattern but ...)
+errors:
+  - structure
+pn: bu
+en: cannot
+tags:
+  - cn
+  - hsk3
+  - bu-2
+related: []
+zh: 不
+link: 'http://www.lex.chat/g/bu-2?lang=zh'
+relatedItems: ''
+sound: bu
+kanji: 不
+rex: 不

@@ -1,0 +1,21 @@
+lang: ja
+cname: kara-nikakete
+tags:
+  - kara-nikakete
+  - ja
+author: dc
+source: jgram
+concept: from-until
+ja: から〜にかけて
+en: from ... until
+rm: kara-nikakete
+hg: から〜にかけて
+keyex:
+  en: from spring until autumn
+  ja: ''
+level: 2
+link: 'http://www.lex.chat/g/kara-nikakete?lang=ja'
+relatedItems: ''
+sound: から〜にかけて
+kanji: から〜にかけて
+rex: から.*にかけて

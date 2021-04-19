@@ -1,0 +1,21 @@
+cname: yaome
+level: 1
+lang: zh
+brief: starts the sentence and is used to give a suggestion
+structure: Situation，要么 + Option B
+explanation: >-
+  You can give a series of alternatives by using 要么 (yàome). The structure is
+  pretty versatile, as you can put a wide variety of things after each 要么:
+pn: yàome
+en: either...or...
+tags:
+  - cn
+  - hsk1
+  - yaome
+related: []
+zh: 要么
+link: 'http://www.lex.chat/g/yaome?lang=zh'
+relatedItems: ''
+sound: yàome
+kanji: 要么
+rex: 要么

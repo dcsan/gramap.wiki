@@ -1,0 +1,25 @@
+cname: jishi-ye
+level: 4
+lang: zh
+brief: even if...still
+structure: 即使 + Hypothetical Statement + 也 + Action
+explanation: >-
+  即使⋯⋯也 (jíshǐ... yě) means "even if...still...." In this construction, the
+  first clause (after 即使) is a supposition, which is then struck down as
+  impossible by the second clause (after 也) of the statement.
+pn: jíshǐ... yě
+en: even if...still
+tags:
+  - cn
+  - hsk4
+  - jishi-ye
+related:
+  - suiran-danshi
+  - ruguo-dehua
+  - ruguo-jiu
+zh: 即使...也
+link: 'http://www.lex.chat/g/jishi-ye?lang=zh'
+relatedItems: suiran-danshi / ruguo-dehua / ruguo-jiu
+sound: jíshǐ... yě
+kanji: 即使...也
+rex: 即使.*也

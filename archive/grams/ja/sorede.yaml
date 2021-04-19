@@ -1,0 +1,23 @@
+lang: ja
+cname: sorede
+tags:
+  - sorede
+  - ja
+author: dc
+source: jgram
+concept: and-then
+ja: それで
+en: 'and then, after that; Due to that'
+rm: sorede
+hg: それで
+keyex:
+  en: >-
+    Then, what happened? /Due to a early frost, the apple harvest will be small
+    this year.
+  ja: ''
+level: 2
+link: 'http://www.lex.chat/g/sorede?lang=ja'
+relatedItems: ''
+sound: それで
+kanji: それで
+rex: それで

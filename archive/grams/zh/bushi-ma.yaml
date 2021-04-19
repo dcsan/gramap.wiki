@@ -1,0 +1,24 @@
+cname: bushi-ma
+level: 3
+lang: zh
+brief: bushi
+explanation: >-
+  This is a type of rhetorical question like "You havent been there?" (Even if i
+  know you have)
+
+  An implied disbelief "you *really* havent been there?"
+errors:
+  - structure
+pn: is not
+en: bushi
+tags:
+  - cn
+  - hsk3
+  - bushi-ma
+related: []
+zh: 不是
+link: 'http://www.lex.chat/g/bushi-ma?lang=zh'
+relatedItems: ''
+sound: is not
+kanji: 不是
+rex: 不是

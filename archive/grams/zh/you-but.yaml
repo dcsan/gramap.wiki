@@ -1,0 +1,22 @@
+cname: you-but
+level: 2
+lang: zh
+brief: but
+explanation: but
+errors:
+  - structure
+pn: yòu
+en: but
+tags:
+  - cn
+  - hsk2
+  - you-but
+related:
+  - you-again
+  - you-and
+zh: 又
+link: 'http://www.lex.chat/g/you-but?lang=zh'
+relatedItems: you-again / you-and
+sound: yòu
+kanji: 又
+rex: 又

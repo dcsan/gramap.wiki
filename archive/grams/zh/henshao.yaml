@@ -1,0 +1,23 @@
+cname: henshao
+level: 3
+lang: zh
+brief: rarely / seldom
+structure: hěn shǎo + action
+errors:
+  - explanation
+pn: hěn shǎo
+en: rarely
+tags:
+  - cn
+  - hsk3
+  - henshao
+related:
+  - tongchang
+  - jingchang
+  - ouer
+zh: 很少
+link: 'http://www.lex.chat/g/henshao?lang=zh'
+relatedItems: tongchang / jingchang / ouer
+sound: hěn shǎo
+kanji: 很少
+rex: 很少

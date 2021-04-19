@@ -1,0 +1,22 @@
+cname: nage
+level: 1
+lang: zh
+brief: which
+structure: Subj. + Verb + 哪个 (+ Noun)?
+explanation: question word
+errors:
+  - related
+pn: nǎge
+en: which
+tags:
+  - cn
+  - hsk1
+  - nage
+related:
+  - neige
+zh: 哪个
+link: 'http://www.lex.chat/g/nage?lang=zh'
+relatedItems: neige
+sound: nǎge
+kanji: 哪个
+rex: 哪个

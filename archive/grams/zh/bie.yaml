@@ -1,0 +1,25 @@
+cname: bie
+level: 2
+lang: zh
+brief: don't do ...
+structure: 别 + Verb + (Obj.)
+explanation: >-
+  Instead of saying "do not" with不要 (bùyào), we can say "don't" a little more
+  quickly and forcefully by using 别 (bié).
+pn: bié
+en: do not
+tags:
+  - cn
+  - hsk2
+  - bie
+related:
+  - buyao
+  - mei
+  - bushi
+  - bu
+zh: 别
+link: 'http://www.lex.chat/g/bie?lang=zh'
+sound: bié
+kanji: 别
+relatedItems: buyao / mei / bushi / bu
+rex: 别

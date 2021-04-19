@@ -1,0 +1,21 @@
+lang: ja
+cname: naa
+tags:
+  - naa
+  - ja
+author: dc
+source: jgram
+concept: adds-emphasis-ending
+ja: なあ、な〜、な
+en: Adds emphasis - sentence ending particle; Emphasizes personal desires
+rm: naa
+hg: なあ、な〜、な
+keyex:
+  en: Won't it be great if we can go fishing tomorrow?
+  ja: ''
+level: 3
+link: 'http://www.lex.chat/g/naa?lang=ja'
+relatedItems: ''
+sound: なあ、な〜、な
+kanji: なあ、な〜、な
+rex: なあ、な.*、な

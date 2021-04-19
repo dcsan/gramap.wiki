@@ -1,0 +1,27 @@
+cname: buzenme
+level: 2
+lang: zh
+brief: not often
+structure: Subj + 不怎么 + Verb.
+explanation: >-
+  When 不怎么 is used with a verb, it means that one does not put a lot of time or
+  energy into doing it. In other words, the action is done "not often." When the
+  verb is used with an object, it also means that the number (or quantity) is
+  really small.
+errors:
+  - related
+pn: bù zěnme
+en: not often
+tags:
+  - cn
+  - hsk2
+  - buzenme
+related:
+  - bu-tai
+  - buzenme
+zh: 不怎么
+link: 'http://www.lex.chat/g/buzenme?lang=zh'
+relatedItems: bu-tai / buzenme
+sound: bù zěnme
+kanji: 不怎么
+rex: 不怎么

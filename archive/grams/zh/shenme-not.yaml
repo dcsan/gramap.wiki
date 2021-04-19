@@ -1,0 +1,23 @@
+cname: shenme-not
+level: 3
+lang: zh
+brief: Not ...
+structure: Verb + shenme + !
+explanation: |-
+  Another use of shenme to add a negative. Comes after a verb or adjective.
+  The verb is in the positive, shenme makes it a negative.
+  你知道什么
+pn: shenme
+en: not ...
+tags:
+  - cn
+  - hsk3
+  - shenme-not
+related:
+  - bie
+zh: 什么！
+link: 'http://www.lex.chat/g/shenme-not?lang=zh'
+relatedItems: bie
+sound: shenme
+kanji: 什么！
+rex: 什么！

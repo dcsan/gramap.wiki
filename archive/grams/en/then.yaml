@@ -1,0 +1,19 @@
+cname: then
+level: 2
+lang: en
+brief: Use "then" before or after a suggestion.
+structure: (then) + suggestion + (then)
+explanation: Use "then" before or after a suggestion in order to soften it.
+pn: ba
+en: to soften a suggestion
+tags:
+  - en
+  - hsk2
+  - then
+related: []
+zh: 吧
+link: 'http://www.lex.chat/g/then?lang=en'
+relatedItems: ''
+sound: ba
+kanji: 吧
+rex: to soften a suggestion

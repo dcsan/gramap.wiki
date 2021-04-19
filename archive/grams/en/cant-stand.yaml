@@ -1,0 +1,28 @@
+cname: cant-stand
+level: 1
+lang: en
+brief: |-
+  "can`t stand..." is a way to for someone to express dislike.
+  "can`t stand..."可以被用来表达某人的厌倦之情。
+structure: |-
+  I can`t stand + something / someone
+  我无法忍受 + 具体事物 / 某人
+explanation: |-
+  when someone can`t bear something or somebody,he can use "I can`t stand..."
+  当一个人无法忍受某人或者某事的时候，他可以说"I can`t stand..."。
+errors:
+  - related
+pn: wúfǎ rěnshòu
+en: can`t bear...
+tags:
+  - en
+  - hsk1
+  - cant-stand
+related:
+  - i-hate
+zh: 无法忍受
+link: 'http://www.lex.chat/g/cant-stand?lang=en'
+relatedItems: i-hate
+sound: wúfǎ rěnshòu
+kanji: 无法忍受
+rex: can`t bear.*

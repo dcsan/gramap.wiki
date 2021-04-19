@@ -1,0 +1,23 @@
+cname: jiushi-ye
+level: 4
+lang: zh
+brief: even if...
+structure: 就是 + Hypothetical Statement + 也 + Action
+explanation: >-
+  就是 (jiùshì) is one of the many "even ifs." Like即使,就算and哪怕it is used to
+  introduce a hypothetical statement, which can then disregarded with 也.
+pn: jiùshì...yě
+en: even if...
+tags:
+  - cn
+  - hsk4
+  - jiushi-ye
+related:
+  - jishi-ye
+  - suiran-danshi
+zh: 就是...也
+link: 'http://www.lex.chat/g/jiushi-ye?lang=zh'
+relatedItems: jishi-ye / suiran-danshi
+sound: jiùshì...yě
+kanji: 就是...也
+rex: 就是.*也

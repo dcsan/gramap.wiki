@@ -1,0 +1,21 @@
+lang: ja
+cname: ikanaru-demo
+tags:
+  - ikanaru-demo
+  - ja
+author: dc
+source: jgram
+concept: whatever
+ja: 如何なる〜でも
+en: whatever -
+rm: ikanaru-demo
+hg: いかなる〜でも
+keyex:
+  en: 'whatever your conclusion, I will accept it.'
+  ja: ''
+level: 1
+link: 'http://www.lex.chat/g/ikanaru-demo?lang=ja'
+relatedItems: ''
+sound: いかなる〜でも
+kanji: 如何なる〜でも
+rex: いかなる.*でも|如何なる.*でも

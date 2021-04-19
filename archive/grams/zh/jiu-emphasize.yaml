@@ -1,0 +1,22 @@
+cname: jiu-emphasize
+level: 2
+lang: zh
+brief: Just this (emphasis)
+structure: 就(是) + Verb
+explanation: use 就 to add just and emphasis like "just this one" or "just in front"
+errors:
+  - related
+pn: jiù
+en: such... (emphasize)
+tags:
+  - cn
+  - hsk2
+  - jiu-emphasize
+related:
+  - jiu-just
+zh: 就
+link: 'http://www.lex.chat/g/jiu-emphasize?lang=zh'
+relatedItems: jiu-just
+sound: jiù
+kanji: 就
+rex: 就

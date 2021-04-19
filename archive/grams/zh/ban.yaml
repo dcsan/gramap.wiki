@@ -1,0 +1,24 @@
+cname: ban
+level: 2
+lang: zh
+brief: measure word
+structure: |-
+  半 + Measure Word
+  Noun Number + Measure Word + 半 
+  Noun 半 + 天／年 Number + 天 / 年 + 半
+explanation: >-
+  The Chinese word 半 (bàn) means "half." That's simple enough, but what can get
+  slightly tricky is the rules for how it combines with measure words.
+pn: bàn
+en: half
+tags:
+  - cn
+  - hsk2
+  - ban
+related: []
+zh: 半
+link: 'http://www.lex.chat/g/ban?lang=zh'
+relatedItems: ''
+sound: bàn
+kanji: 半
+rex: 半

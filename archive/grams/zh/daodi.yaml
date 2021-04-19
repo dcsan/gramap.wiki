@@ -1,0 +1,37 @@
+cname: daodi
+level: 4
+lang: zh
+brief: 'It`soften used like毕竟, to mean "after all" or "in the end."'
+structure: |-
+  到底 + Reason / Characteristic
+  虽然 + A， 但是 + 到底 + B， C
+  到底 + Question Word
+  到底 + Verb＋不 / 没＋Verb
+  到底＋Verb＋了
+explanation: >-
+  Always used for a question
+
+  到底 (dàodǐ) literally means "to the bottom", and often is used where the
+  speaker wants to get to the bottom of a problem or issue, emphasizing or
+  questioning what the real reason for something is.
+
+  到底 can be used to mean "on earth", where it is used to emphasize a question.
+  In this sense, 到底 is similar to究竟.Note that 到底 can't appear in an answer to a
+  question. Also, 吗 can't appear in a question formed with 到底 but 没有 can be used
+  instead.
+
+  到底 can be used to mean "finally". In this sense, 到底 is similar to终于.
+pn: dàodǐ
+en: after all/on earth/finally
+tags:
+  - cn
+  - hsk4
+  - daodi
+related:
+  - bijing
+zh: 到底
+link: 'http://www.lex.chat/g/daodi?lang=zh'
+relatedItems: bijing
+sound: dàodǐ
+kanji: 到底
+rex: 到底

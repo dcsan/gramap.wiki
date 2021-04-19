@@ -1,0 +1,27 @@
+cname: should-not-have
+level: 3
+lang: en
+brief: |-
+  "shouldn`t have..." is the negative saying of "should have..." in English
+  "shouldn`t have..." 在英语中是"should have..."的否定形式
+structure: |-
+  I shouldn`t have +Past Participle
+  我本不应该 + 做什么事情
+explanation: >-
+  "I shouldn`t have..." isa way of talking about regrettable past actions in
+  English.
+
+  "I shouldn`t have..." 在英语中可以表示过去本不该发生（事实上发生了）的事情。
+pn: běn bù yīnggāi...
+en: shouldn`t have...
+tags:
+  - en
+  - hsk3
+  - should-not-have
+related: []
+zh: 本不应该...
+link: 'http://www.lex.chat/g/should-not-have?lang=en'
+relatedItems: ''
+sound: běn bù yīnggāi...
+kanji: 本不应该...
+rex: shouldn`t have.*

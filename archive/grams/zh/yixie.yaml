@@ -1,0 +1,24 @@
+cname: yixie
+level: 2
+lang: zh
+brief: >-
+  The pinyin for 一些 is written "yīxiē" but pronounced "yìxiē" due to a tone
+  change rule.
+structure: 一些 + Noun
+explanation: >-
+  In order to express "some" or "a few," you can use 一些 (yīxiē). To use it in
+  this way, it is placed before the noun it modifies. It can modify the subject
+  or the object.
+pn: yīxiē
+en: some/a few
+tags:
+  - cn
+  - hsk2
+  - yixie
+related: []
+zh: 一些
+link: 'http://www.lex.chat/g/yixie?lang=zh'
+relatedItems: ''
+sound: yīxiē
+kanji: 一些
+rex: 一些

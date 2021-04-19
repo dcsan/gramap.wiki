@@ -1,0 +1,24 @@
+cname: suizhe
+level: 4
+lang: zh
+brief: along with/in the wake of/following
+structure: Subj. + 随着 + Noun + Verb Phrase  随着 + Noun， Subj. + Predicate
+explanation: >-
+  随着 (suízhe) means "along with", "in the wake of" or "following".随着 can also be
+  used in the following structure to indicate that a change in A causes a
+  respective change in B. In this case A is generally a trend, like development
+  or rising prices.
+pn: suízhe
+en: along with
+tags:
+  - cn
+  - hsk4
+  - suizhe
+related:
+  - yiqi
+zh: 随着
+link: 'http://www.lex.chat/g/suizhe?lang=zh'
+relatedItems: yiqi
+sound: suízhe
+kanji: 随着
+rex: 随着

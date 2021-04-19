@@ -1,0 +1,22 @@
+cname: lian-ye
+level: 2
+lang: zh
+brief: even
+structure: 连 + Noun + 也 / 都 + Adj. / Verb
+explanation: >-
+  "连⋯⋯ 都 / 也⋯⋯" (lián...dōu/yě...) is a pattern that can be used to emphasize
+  certain unexpected or surprising events or information. It is used the same
+  wayevenis in English.
+pn: lián...yě...
+en: even
+tags:
+  - cn
+  - hsk2
+  - lian-ye
+related: []
+zh: 连...也...
+link: 'http://www.lex.chat/g/lian-ye?lang=zh'
+relatedItems: ''
+sound: lián...yě...
+kanji: 连...也...
+rex: 连.*也.*

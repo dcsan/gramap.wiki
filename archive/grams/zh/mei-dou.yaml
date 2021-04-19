@@ -1,0 +1,22 @@
+cname: mei-dou
+level: 2
+lang: zh
+brief: every time
+structure: 每 + Verb + Number + Measure Word + Noun + 都 + Verb
+explanation: >-
+  每⋯⋯都⋯⋯ (měi... dōu...) is a pattern used to express "every time," even though
+  the phrase 每次 (měi cì) may not be explicitly used.
+pn: měi... dōu...
+en: every time
+tags:
+  - cn
+  - hsk2
+  - mei-dou
+related:
+  - yi-jiu
+zh: 每...都...
+link: 'http://www.lex.chat/g/mei-dou?lang=zh'
+relatedItems: yi-jiu
+sound: měi... dōu...
+kanji: 每...都...
+rex: 每.*都.*

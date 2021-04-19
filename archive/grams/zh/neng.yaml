@@ -1,0 +1,25 @@
+cname: neng
+level: 1
+lang: zh
+brief: Express ability or the possibility of something happening
+structure: Subj. + 能 + Verb + Obj.
+explanation: >-
+  For activities that are not learned or studied.
+
+  When used with activities that are consciously learned or studied, 能 (néng)
+  generally means that circumstances do not allow execution of the action. In
+  other words, it'snot possible.
+pn: néng
+en: can
+tags:
+  - cn
+  - hsk1
+  - neng
+related:
+  - keyi
+zh: 能
+link: 'http://www.lex.chat/g/neng?lang=zh'
+relatedItems: keyi
+sound: néng
+kanji: 能
+rex: 能

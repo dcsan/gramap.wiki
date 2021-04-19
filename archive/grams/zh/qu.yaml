@@ -1,0 +1,28 @@
+cname: qu
+level: 1
+lang: zh
+brief: to go to places/go to do something
+structure: |-
+  Subj. + 去 + [Place] 
+  Subj. + 去 + Verb
+explanation: >-
+  You can use 去 (qù) whenever you have somewhere to go. It's pretty easy to get
+  a handle on this verb; the only trick is getting used to not needing a word
+  for "to" before the destination. 
+
+  Instead of a place, 去 (qù) can also be followed by some sort of action. The
+  structure then means "go to do (something)," and "go and do (something)."
+pn: qù
+en: to go/go to do
+tags:
+  - cn
+  - hsk1
+  - qu
+related:
+  - ne-question
+zh: 去
+link: 'http://www.lex.chat/g/qu?lang=zh'
+relatedItems: ne-question
+sound: qù
+kanji: 去
+rex: 去

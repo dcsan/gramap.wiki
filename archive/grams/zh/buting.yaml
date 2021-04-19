@@ -1,0 +1,21 @@
+cname: buting
+level: 3
+lang: zh
+brief: can't stop
+errors:
+  - structure
+  - explanation
+pn: bùtíng
+en: without stopping
+tags:
+  - cn
+  - hsk3
+  - buting
+related:
+  - buduan
+zh: 不停
+link: 'http://www.lex.chat/g/buting?lang=zh'
+relatedItems: buduan
+sound: bùtíng
+kanji: 不停
+rex: 不停

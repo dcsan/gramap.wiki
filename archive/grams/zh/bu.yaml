@@ -1,0 +1,32 @@
+cname: bu
+level: 1
+lang: zh
+brief: are ... or not?
+structure: |-
+  Verb + 不 + Verb 
+  ubj. + Verb + 不 + Verb + Obj. 
+  Adj. + 不 + Adj. 
+  [First Character of Verb] + 不 + Verb [First Character of Adj.] + 不 + Adj.
+explanation: >-
+  These are something like adding tag questions in English, in this case "Are
+  you an adult or not?" If you wanted to translate it very literally, it would
+  be, "Are you or are you not an adult?"
+
+  A common way to form questions in Chinese is to first use averbin the
+  positive, then repeat the same verb in its negative form, similar to how in
+  English we can say, "Do you have money or not?" or "Have you or have you not
+  been to the park?" This sentence pattern feels a lot more natural in Chinese
+  than those admittedly awkward English equivalents, however.
+pn: shi bùshi
+en: yes or not
+tags:
+  - cn
+  - hsk1
+  - '-bu'
+related: []
+zh: 是不是
+link: 'http://www.lex.chat/g/bu?lang=zh'
+relatedItems: ''
+sound: shi bùshi
+kanji: 是不是
+rex: 是不是

@@ -1,0 +1,22 @@
+cname: zheme
+lang: zh
+editing: ''
+level: 2
+related:
+  - duo-so
+brief: Adds emphasis like 'Its so very nice to be alone'
+link: 'http://www.lex.chat/g/zheme?lang=zh'
+errors:
+  - structure
+  - explanation
+pn: zhème
+en: so very
+tags:
+  - cn
+  - hsk2
+  - zheme
+zh: 这么
+relatedItems: duo-so
+sound: zhème
+kanji: 这么
+rex: 这么

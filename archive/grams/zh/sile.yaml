@@ -1,0 +1,24 @@
+cname: sile
+level: 2
+lang: zh
+brief: extremely (negative adj)
+explanation: |-
+  You can use this to emphasize negative adjectives. It comes *after* the adj.
+  死 means death so you can think of this like "to death"
+  use [[jile]] for positive adjectives
+errors:
+  - structure
+pn: sǐle
+en: ~ to death
+tags:
+  - cn
+  - hsk2
+  - sile
+related:
+  - jile
+zh: 死了
+link: 'http://www.lex.chat/g/sile?lang=zh'
+relatedItems: jile
+sound: sǐle
+kanji: 死了
+rex: 死了

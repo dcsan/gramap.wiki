@@ -1,0 +1,29 @@
+cname: zhege
+level: 4
+lang: zh
+brief: emphasize how one regards something or someone.
+structure: |-
+  Subj. + 这个 + [Category]
+  Subj. + 这种 / 这类 + [Category]
+explanation: >-
+  这个 (zhège) can be used by the speaker to emphasize how one regards something
+  or someone. Using 这个 has a stronger effect than if one were to label something
+  without using 这个 e.g "中国， 这个国家" has a stronger impact than merely saying
+  "中国是一个国家".
+
+  As 个 is a measure word it can be replaced by other measure words in this
+  structure. Often it is replaced with 种 or 类. which actually shifts the meaning
+  slightly from e.g. "this city" to "this type of city".
+pn: zhège
+en: this
+tags:
+  - cn
+  - hsk4
+  - zhege
+related: []
+zh: 这个
+link: 'http://www.lex.chat/g/zhege?lang=zh'
+relatedItems: ''
+sound: zhège
+kanji: 这个
+rex: 这个

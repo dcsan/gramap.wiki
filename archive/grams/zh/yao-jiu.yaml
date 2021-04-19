@@ -1,0 +1,28 @@
+cname: yao-jiu
+level: 4
+lang: zh
+brief: If you want to (verb) just (verb)...
+structure: |-
+  要 Verb 就 Verb 
+  Topic + 要 Verb 就 Verb + Complement
+explanation: >-
+  The "要⋯⋯就" grammar structure can be used to express the same meaning
+  as"如果...就"However,"要⋯⋯就" is more intense and resolute, similar to imperative
+  sentences (command sentences). Therefore, "要⋯⋯就" sentences typically do not
+  have a subject, but they can have a topic. This grammar form is similar to the
+  English "If you want to (verb) just (verb)..."
+pn: yào...jiù...
+en: if...then...
+tags:
+  - cn
+  - hsk4
+  - yao-jiu
+related:
+  - ruguo-jiu
+  - ruguo-dehua
+zh: 要...就...
+link: 'http://www.lex.chat/g/yao-jiu?lang=zh'
+relatedItems: ruguo-jiu / ruguo-dehua
+sound: yào...jiù...
+kanji: 要...就...
+rex: 要.*就.*

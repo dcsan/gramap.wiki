@@ -1,0 +1,24 @@
+cname: youshi
+level: 3
+lang: zh
+brief: sometimes
+structure: youshi + action
+errors:
+  - related
+  - explanation
+pn: yǒushí
+en: sometimes
+tags:
+  - cn
+  - hsk3
+  - youshi
+related:
+  - tongchang
+  - jingchang
+  - yizhi
+zh: 有时
+link: 'http://www.lex.chat/g/youshi?lang=zh'
+relatedItems: tongchang / jingchang / yizhi
+sound: yǒushí
+kanji: 有时
+rex: 有时

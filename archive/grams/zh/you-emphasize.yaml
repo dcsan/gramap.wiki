@@ -1,0 +1,22 @@
+cname: you-emphasize
+level: 4
+lang: zh
+brief: emphasize who is the doer or initiator of an action
+structure: Topic + 由 + Person + Verb
+explanation: >-
+  由 (yóu) is used to emphasize who is the doer or initiator of an action, a bit
+  like in English where we might say: "Andyis the one who...."Note that 由 not a
+  passive marker.
+pn: yóu
+en: by
+tags:
+  - cn
+  - hsk4
+  - you-emphasize
+related: []
+zh: 由
+link: 'http://www.lex.chat/g/you-emphasize?lang=zh'
+relatedItems: ''
+sound: yóu
+kanji: 由
+rex: 由

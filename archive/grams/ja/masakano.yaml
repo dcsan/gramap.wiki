@@ -1,0 +1,21 @@
+lang: ja
+cname: masakano
+tags:
+  - masakano
+  - ja
+author: dc
+source: jgram
+concept: if-unexpectedly-there-is-anything
+ja: まさかの〜
+en: 'If unexpectedly there is anything , 〜'
+rm: masakano
+hg: まさかの〜
+keyex:
+  en: 'If there is anything unexpected, please call here.'
+  ja: ''
+level: 1
+link: 'http://www.lex.chat/g/masakano?lang=ja'
+relatedItems: ''
+sound: まさかの〜
+kanji: まさかの〜
+rex: まさかの.*

@@ -1,0 +1,25 @@
+cname: zhi
+level: 2
+lang: zh
+brief: only / just
+structure: 只 + Verb
+explanation: >-
+  There are a number of different ways to express "only" in Chinese, but 只 (zhǐ)
+  is the most basic one you need to learn first. It's anadverb, so it normally
+  comes beforeverbs.
+pn: zhǐ
+en: only / just
+tags:
+  - cn
+  - hsk2
+  - zhi
+related:
+  - jiu-just
+  - zhiyou
+  - zhineng
+zh: 只
+link: 'http://www.lex.chat/g/zhi?lang=zh'
+sound: zhǐ
+kanji: 只
+relatedItems: jiu-just / zhiyou / zhineng
+rex: 只

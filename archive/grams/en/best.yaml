@@ -1,0 +1,20 @@
+cname: best
+level: 1
+lang: en
+brief: make a suggestion
+structure: you had better ...
+explanation: 'Recommending something can be done with [[zuihao]]'
+pn: zuihao
+en: best
+tags:
+  - en
+  - hsk1
+  - best
+related:
+  - zui
+zh: 最好
+link: 'http://www.lex.chat/g/best?lang=en'
+relatedItems: zui
+sound: zuihao
+kanji: 最好
+rex: best

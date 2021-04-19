@@ -1,0 +1,27 @@
+cname: suoyoude-dou
+level: 2
+lang: zh
+brief: >-
+  Sort of like how we might say "all the king's men" or "all the money in the
+  world."
+structure: 所有的 + Noun + 都 + Verb / Adj.
+explanation: >-
+  "所有的⋯⋯ 都⋯⋯" (suǒyǒude... dōu...) is a pattern used to refer to "every" or
+  "all" of a noun, with the quantity of said noun usually being fairly large.
+  You can sometimes not use “的” after “所有”.
+pn: suǒyǒude...dōu...
+en: all
+regex: 所有的.*都
+tags:
+  - cn
+  - hsk2
+  - suoyoude-dou
+related:
+  - dou-all
+  - dou-both
+zh: 所有的……都
+link: 'http://www.lex.chat/g/suoyoude-dou?lang=zh'
+relatedItems: dou-all / dou-both
+sound: suǒyǒude...dōu...
+kanji: 所有的……都
+rex: 所有的.*都

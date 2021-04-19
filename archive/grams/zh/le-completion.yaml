@@ -1,0 +1,25 @@
+cname: le-completion
+level: 2
+lang: zh
+brief: >-
+  indicate a completed action and might also seem very similar to a "past tense"
+  in English.
+structure: Subj. + Verb + 了 + Obj.
+explanation: >-
+  The particle 了 (le) has alot of uses. One of the most common is to express the
+  completion of an action. This is calledaspect, which is not the same as tense.
+  Tense is aboutwhen an action happens: past, present or future. Aspect is
+  aboutwhether the action is completein a certain time frame.
+pn: ...le...
+en: completion of an action
+tags:
+  - cn
+  - hsk2
+  - le-completion
+related: []
+zh: ...了...
+link: 'http://www.lex.chat/g/le-completion?lang=zh'
+relatedItems: ''
+sound: ...le...
+kanji: ...了...
+rex: 了.*

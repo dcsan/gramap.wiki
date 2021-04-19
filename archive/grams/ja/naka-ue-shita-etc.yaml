@@ -1,0 +1,21 @@
+lang: ja
+cname: naka-ue-shita-etc
+tags:
+  - naka-ue-shita-etc
+  - ja
+author: dc
+source: jgram
+concept: relative-location
+ja: 〜中に、〜上に、〜下に、など
+en: above / under / in / on
+rm: 'naka, ue, shita, etc.'
+hg: 〜なかに、〜うえに、〜したに、など
+keyex:
+  en: My hat is in your car
+  ja: ''
+level: 3
+link: 'http://www.lex.chat/g/naka-ue-shita-etc?lang=ja'
+relatedItems: ''
+sound: 〜なかに、〜うえに、〜したに、など
+kanji: 〜中に、〜上に、〜下に、など
+rex: 中に、.*上に、.*下に、など

@@ -1,0 +1,23 @@
+cname: he
+level: 1
+lang: zh
+brief: and
+structure: Noun 1 + 和 + Noun 2
+explanation: >-
+  When listing out multiple nouns, 和 (hé) is there to help you out. Just
+  remember that 和 (hé) isn't a word you can use to translate just any usage of
+  the English word "and."
+pn: hé
+en: and
+tags:
+  - cn
+  - hsk1
+  - he
+related:
+  - haishi-or
+zh: 和
+link: 'http://www.lex.chat/g/he?lang=zh'
+relatedItems: haishi-or
+sound: hé
+kanji: 和
+rex: 和

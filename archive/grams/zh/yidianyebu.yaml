@@ -1,0 +1,40 @@
+cname: yidianyebu
+level: 2
+lang: zh
+brief: not even the least bit，not at all
+structure: |-
+  Subj. + 一点也 / 都 + 不 + Adj.
+  Subj. + 一点也 / 都 + 不 + Verb
+  Subj. + 一点都 / 也 + 没 + Verb
+explanation: >-
+  In Chinese, we can use 一点也不 (yīdiǎn yě bù) or 一点都不 (yīdiǎn dōu bù) to express
+  "not at all."For example, we might say in English: "I am not at all hungry."
+
+  Sometimes used with mei eg
+
+  没吃 (didn't eat)
+
+  一点也没买 (didn't buy a thing)
+
+  contrast:
+
+  一点酒 也 不喝 = I don’t drink alcohol at all
+
+  (Habit)
+
+  一点 酒 也 没喝 = I didn’t drink any alcohol at all
+
+  (Past action)
+pn: yīdiǎn yě bù
+en: not at all
+tags:
+  - cn
+  - hsk2
+  - yidianyebu
+related: []
+zh: 一点也不
+link: 'http://www.lex.chat/g/yidianyebu?lang=zh'
+relatedItems: ''
+sound: yīdiǎn yě bù
+kanji: 一点也不
+rex: 一点也不

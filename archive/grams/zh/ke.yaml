@@ -1,0 +1,31 @@
+cname: ke
+level: 4
+lang: zh
+brief: >-
+  可 is generally used by Northern speakers and is informal, generally only used
+  in spoken Chinese.
+structure: 可 + Adj.  可 + Verb
+explanation: >-
+  可 (kě) can be used to intensify an adjective, or to add emphasis to a verb. It
+  is stronger than other modifiers, as 可 compares the speaker‘s expectations
+  with the actual situation. The meaning of 可 is very reliant on context. 可 is
+  used a bit like 很, as it is used to intensify an adjective. 可 is used a bit
+  like 真, and used to emphasize averb.
+
+  可 is used with 别, and sounds a bit like "don't even think about..." in
+  English.
+errors:
+  - examples
+pn: kě
+en: Emphatic adverb
+tags:
+  - cn
+  - hsk4
+  - ke
+related: []
+zh: 可
+link: 'http://www.lex.chat/g/ke?lang=zh'
+relatedItems: ''
+sound: kě
+kanji: 可
+rex: 可

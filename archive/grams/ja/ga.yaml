@@ -1,0 +1,21 @@
+lang: ja
+cname: ga
+tags:
+  - ga
+  - ja
+author: dc
+source: jgram
+concept: subject-marker
+ja: 〜が
+en: (subject marker)
+rm: ga
+hg: 〜が
+keyex:
+  en: There is a television in the kitchen.
+  ja: ''
+level: 4
+link: 'http://www.lex.chat/g/ga?lang=ja'
+relatedItems: ''
+sound: 〜が
+kanji: 〜が
+rex: が

@@ -1,4 +1,3 @@
-
 # 别 / bié / do not
 
 ## explanation
@@ -12,6 +11,7 @@ Instead of saying "do not" with 不要 [bùyào](buyao), we can say "don't" a li
 - [[mei]]
 - [[bushi]]
 - [[bu]]
+
 
 ```
 title: bie

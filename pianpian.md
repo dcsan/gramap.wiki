@@ -1,5 +1,6 @@
 ---
 cname: pianpian
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - que
 
 lang: zh
+
 level: 5
+
 regex: 偏偏
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 偏偏
+
 pn: piānpiān
 
 en: contrary to expectations

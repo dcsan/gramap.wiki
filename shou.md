@@ -1,5 +1,6 @@
 ---
 cname: shou
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - bei
 
 lang: zh
+
 level: 4
+
 regex: 受
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 受
+
 pn: shòu
 
 en: by

@@ -1,5 +1,6 @@
 ---
 cname: wotowazu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: を問わず
+
 group: regardles-of
 
 ja: を問わず
+
 hg: をとわず
+
 rm: wotowazu
 
 zh: null
+
 pn: undefined
 
 en: regardles (of)

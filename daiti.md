@@ -1,5 +1,6 @@
 ---
 cname: daiti
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: 代替
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 代替
+
 pn: dàitì
 
 en: instead of

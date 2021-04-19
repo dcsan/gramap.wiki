@@ -1,5 +1,6 @@
 ---
 cname: zai-yebu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - congmei-bu
 
 lang: zh
+
 level: 3
+
 regex: 再也不
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 再也不
+
 pn: zài yě bù
 
 en: never again

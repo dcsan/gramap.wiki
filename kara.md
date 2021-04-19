@@ -1,5 +1,6 @@
 ---
 cname: kara
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 4
+
 regex: から
+
 group: because-3
 
 ja: から
+
 hg: から
+
 rm: kara
 
 zh: null
+
 pn: undefined
 
 en: because

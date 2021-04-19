@@ -1,5 +1,6 @@
 ---
 cname: deare
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: であれ
+
 group: no-matter-what-who
 
 ja: 〜であれ
+
 hg: 〜であれ
+
 rm: deare
 
 zh: null
+
 pn: undefined
 
 en: no matter what / who

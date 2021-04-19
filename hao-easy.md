@@ -1,5 +1,6 @@
 ---
 cname: hao-easy
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - hen
 
 lang: zh
+
 level: 2
+
 regex: 好
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 好
+
 pn: hǎo
 
 en: easy

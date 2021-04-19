@@ -1,5 +1,6 @@
 ---
 cname: ueha
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 上は
+
 group: since-when
 
 ja: 上は
+
 hg: うえは
+
 rm: ueha
 
 zh: null
+
 pn: undefined
 
 en: since when

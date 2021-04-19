@@ -1,5 +1,6 @@
 ---
 cname: noitari
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: の至り
+
 group: completely-utmost
 
 ja: 〜の至り
+
 hg: 〜のいたり
+
 rm: noitari
 
 zh: null
+
 pn: undefined
 
 en: completely; utmost

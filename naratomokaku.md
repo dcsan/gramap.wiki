@@ -1,5 +1,6 @@
 ---
 cname: naratomokaku
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: ならともかく
+
 group: i-m-not-sure-if-it-is-possible-so-but
 
 ja: ならともかく
+
 hg: ならともかく
+
 rm: naratomokaku
 
 zh: null
+
 pn: undefined
 
 en: I'm not sure if it is [possible/so] but...

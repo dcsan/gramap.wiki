@@ -1,5 +1,6 @@
 ---
 cname: jaki
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: 邪気
+
 group: malice-bad-feeling
 
 ja: 邪気
+
 hg: じゃき
+
 rm: Jaki
 
 zh: null
+
 pn: undefined
 
 en: Malice, bad feeling

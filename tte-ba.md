@@ -1,5 +1,6 @@
 ---
 cname: tte-ba
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: ってば
+
 group: emphasize-emotion
 
 ja: ってば
+
 hg: ってば
+
 rm: tte ba
 
 zh: null
+
 pn: undefined
 
 en: emphasize speakers emotion/desire/will

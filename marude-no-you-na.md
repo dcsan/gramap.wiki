@@ -1,5 +1,6 @@
 ---
 cname: marude-no-you-na
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: まるで_____のような
+
 group: just-like-alike-to
 
 ja: まるで_____のような
+
 hg: まるで_____のような
+
 rm: marude _______ no you na
 
 zh: null
+
 pn: undefined
 
 en: just like, alike to,

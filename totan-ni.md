@@ -1,5 +1,6 @@
 ---
 cname: totan-ni
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 途端（に）
+
 group: as-soon-as-the-instant
 
 ja: 途端（に）
+
 hg: とたん（に）
+
 rm: totan(ni)
 
 zh: null
+
 pn: undefined
 
 en: as soon as, the instant

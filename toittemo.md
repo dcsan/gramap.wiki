@@ -1,5 +1,6 @@
 ---
 cname: toittemo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: といっても
+
 group: but
 
 ja: といっても
+
 hg: といっても
+
 rm: toittemo
 
 zh: null
+
 pn: undefined
 
 en: but

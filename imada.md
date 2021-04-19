@@ -1,5 +1,6 @@
 ---
 cname: imada
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 未だ
+
 group: yet-as-yet-so-far-not-yet
 
 ja: 未だ
+
 hg: いまだ
+
 rm: imada
 
 zh: null
+
 pn: undefined
 
 en: yet / as yet / so far/ not yet

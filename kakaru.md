@@ -1,5 +1,6 @@
 ---
 cname: kakaru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 掛かる
+
 group: almost-do
 
 ja: 掛かる
+
 hg: かかる
+
 rm: kakaru
 
 zh: null
+
 pn: undefined
 
 en: BEGIN TO〜；BE ABOUT TO DO〜；ALMOST DO〜

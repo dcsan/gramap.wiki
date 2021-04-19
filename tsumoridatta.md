@@ -1,5 +1,6 @@
 ---
 cname: tsumoridatta
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: 積もりだった
+
 group: i-had-the-intention-to-do-but-i-didn-t
 
 ja: 積もりだった
+
 hg: つもりだった
+
 rm: tsumoridatta
 
 zh: null
+
 pn: undefined
 
 en: I had the intention to do (but I didn't)

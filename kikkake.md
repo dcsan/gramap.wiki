@@ -1,5 +1,6 @@
 ---
 cname: kikkake
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: きっかけ
+
 group: trigger
 
 ja: きっかけ
+
 hg: きっかけ
+
 rm: kikkake
 
 zh: null
+
 pn: undefined
 
 en: trigger

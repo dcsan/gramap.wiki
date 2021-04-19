@@ -1,5 +1,6 @@
 ---
 cname: yebu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: yebu
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: yebu
+
 pn: yebu
 
 en: yebu

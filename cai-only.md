@@ -1,5 +1,6 @@
 ---
 cname: cai-only
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - geng
 
 lang: zh
+
 level: 1
+
 regex: 才
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 才
+
 pn: cái
 
 en: only

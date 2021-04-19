@@ -1,5 +1,6 @@
 ---
 cname: dou-all
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - quan
 
 lang: zh
+
 level: 1
+
 regex: 都
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 都
+
 pn: dōu
 
 en: all

@@ -1,5 +1,6 @@
 ---
 cname: le-jiu
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - ranhou
 
 lang: zh
+
 level: 3
+
 regex: 了.*就
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 了...就
+
 pn: le...jiu
 
 en: right after

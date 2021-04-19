@@ -1,5 +1,6 @@
 ---
 cname: youniiu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: ように言う
+
 group: told-to-do-something
 
 ja: ように言う
+
 hg: ようにいう
+
 rm: youniiu
 
 zh: null
+
 pn: undefined
 
 en: V, To say to (do something)

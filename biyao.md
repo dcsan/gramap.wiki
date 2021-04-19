@@ -1,5 +1,6 @@
 ---
 cname: biyao
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - yinggai
 
 lang: zh
+
 level: undefined
+
 regex: 必要
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 必要
+
 pn: bìyào
 
 en: necessary

@@ -1,5 +1,6 @@
 ---
 cname: meku
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: めく
+
 group: like-ish
 
 ja: めく
+
 hg: めく
+
 rm: meku
 
 zh: null
+
 pn: undefined
 
 en: like / ish

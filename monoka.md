@@ -1,5 +1,6 @@
 ---
 cname: monoka
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ものか
+
 group: absolutely-not
 
 ja: ものか
+
 hg: ものか
+
 rm: monoka
 
 zh: null
+
 pn: undefined
 
 en: absolutely not...

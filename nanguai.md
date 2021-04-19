@@ -1,5 +1,6 @@
 ---
 cname: nanguai
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 3
+
 regex: 难怪
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 难怪
+
 pn: nánguài
 
 en: no wonder

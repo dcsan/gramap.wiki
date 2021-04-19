@@ -1,5 +1,6 @@
 ---
 cname: kotoni
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ことに 「は」
+
 group: very-quite-the-thing-is-that
 
 ja: 〜ことに 「は」
+
 hg: 〜ことに 「は」
+
 rm: kotoni
 
 zh: null
+
 pn: undefined
 
 en: Very; Quite; The 〜 thing is that....

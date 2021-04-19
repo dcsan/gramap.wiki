@@ -1,5 +1,6 @@
 ---
 cname: ma-yes-no-question
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 1
+
 regex: 吗
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 吗
+
 pn: ma
 
 en: question particle

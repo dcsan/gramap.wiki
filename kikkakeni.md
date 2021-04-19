@@ -1,5 +1,6 @@
 ---
 cname: kikkakeni
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: きっかけに
+
 group: the-opportunity
 
 ja: きっかけに
+
 hg: きっかけに
+
 rm: kikkakeni
 
 zh: null
+
 pn: undefined
 
 en: Since; Take the opportunity afforded by 〜 to 〜

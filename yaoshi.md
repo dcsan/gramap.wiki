@@ -1,5 +1,6 @@
 ---
 cname: yaoshi
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - ruguo-jiu
 
 lang: zh
+
 level: 2
+
 regex: 要是
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 要是
+
 pn: yaoshi
 
 en: if

@@ -1,5 +1,6 @@
 ---
 cname: kadoukanouchini
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: かどうかのうちに
+
 group: just-at-the-time-when
 
 ja: かどうかのうちに
+
 hg: かどうかのうちに
+
 rm: kadoukanouchini
 
 zh: null
+
 pn: undefined
 
 en: just at the time when

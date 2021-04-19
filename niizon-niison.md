@@ -1,5 +1,6 @@
 ---
 cname: niizon-niison
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: に依存
+
 group: depending-on-relying-on
 
 ja: に依存
+
 hg: にいぞん, にいそん
+
 rm: niizon, niison
 
 zh: null
+
 pn: undefined
 
 en: depending on, relying on

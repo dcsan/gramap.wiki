@@ -1,5 +1,6 @@
 ---
 cname: dearu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: である
+
 group: to-be-formal
 
 ja: である
+
 hg: である
+
 rm: dearu
 
 zh: null
+
 pn: undefined
 
 en: To be, is (formal equivalent of だ [da])

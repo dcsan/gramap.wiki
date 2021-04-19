@@ -1,5 +1,6 @@
 ---
 cname: itashimasu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 致します
+
 group: do-humble
 
 ja: 致します
+
 hg: いたします
+
 rm: itashimasu
 
 zh: null
+
 pn: undefined
 
 en: do (humble)

@@ -1,5 +1,6 @@
 ---
 cname: what-about
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: en
+
 level: 2
+
 regex: to ask for more information
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 呢
+
 pn: ne
 
 en: to ask for more information

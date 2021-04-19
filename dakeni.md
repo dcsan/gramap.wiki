@@ -1,5 +1,6 @@
 ---
 cname: dakeni
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: だけに
+
 group: as-expected-after-all
 
 ja: だけに
+
 hg: だけに
+
 rm: dakeni
 
 zh: null
+
 pn: undefined
 
 en: as expected / after all

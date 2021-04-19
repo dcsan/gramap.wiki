@@ -1,5 +1,6 @@
 ---
 cname: deliao
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 3
+
 regex: 得了
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 得了
+
 pn: de-liao
 
 en: able to

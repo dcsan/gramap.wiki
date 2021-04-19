@@ -1,5 +1,6 @@
 ---
 cname: time-words
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: time-words
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: time-words
+
 pn: time-words
 
 en: time-words

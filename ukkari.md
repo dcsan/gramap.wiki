@@ -1,5 +1,6 @@
 ---
 cname: ukkari
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: うっかり
+
 group: carelessly-without-thinking
 
 ja: うっかり
+
 hg: うっかり
+
 rm: ukkari
 
 zh: null
+
 pn: undefined
 
 en: carelessly, without thinking

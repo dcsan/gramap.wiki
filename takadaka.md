@@ -1,5 +1,6 @@
 ---
 cname: takadaka
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: たかだか (高高)
+
 group: at-most
 
 ja: たかだか (高高)
+
 hg: たかだか
+
 rm: takadaka
 
 zh: null
+
 pn: undefined
 
 en: At most

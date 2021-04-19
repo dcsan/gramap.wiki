@@ -1,5 +1,6 @@
 ---
 cname: wo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 4
+
 regex: を
+
 group: object-marker
 
 ja: 〜を
+
 hg: 〜を
+
 rm: wo
 
 zh: null
+
 pn: undefined
 
 en: object marker' (also shown as 'o') 目的

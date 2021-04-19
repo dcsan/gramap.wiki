@@ -1,5 +1,6 @@
 ---
 cname: zhiyao
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: 只要
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 只要
+
 pn: zhǐyào
 
 en: as long as

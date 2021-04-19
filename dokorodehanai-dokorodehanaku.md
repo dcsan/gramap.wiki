@@ -1,5 +1,6 @@
 ---
 cname: dokorodehanai-dokorodehanaku
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: どころではない、どころではなく
+
 group: anything-but
 
 ja: どころではない、どころではなく
+
 hg: どころではない、どころではなく
+
 rm: dokorodehanai, dokorodehanaku
 
 zh: null
+
 pn: undefined
 
 en: not at all; far from; anything but; out of the question

@@ -1,5 +1,6 @@
 ---
 cname: wo-3
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: を
+
 group: marks-point-of-departure
 
 ja: 〜を
+
 hg: 〜を
+
 rm: wo-3
 
 zh: null
+
 pn: undefined
 
 en: (marks point of departure) 出発点

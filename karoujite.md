@@ -1,5 +1,6 @@
 ---
 cname: karoujite
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: 辛うじて
+
 group: barely
 
 ja: 辛うじて
+
 hg: かろうじて
+
 rm: karoujite
 
 zh: null
+
 pn: undefined
 
 en: barely

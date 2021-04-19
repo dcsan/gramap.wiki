@@ -1,5 +1,6 @@
 ---
 cname: yushi
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - suoyi
 
 lang: zh
+
 level: undefined
+
 regex: 于是
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 于是
+
 pn: yú​shì
 
 en: therefore

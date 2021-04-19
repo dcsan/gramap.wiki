@@ -1,5 +1,6 @@
 ---
 cname: dake
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: だけ
+
 group: just-only
 
 ja: だけ
+
 hg: だけ
+
 rm: dake
 
 zh: null
+
 pn: undefined
 
 en: just / only

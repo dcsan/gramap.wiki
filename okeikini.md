@@ -1,5 +1,6 @@
 ---
 cname: okeikini
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: を契機に
+
 group: on-the-opportunity-of
 
 ja: を契機に
+
 hg: をけいきに
+
 rm: okeikini
 
 zh: null
+
 pn: undefined
 
 en: on the opportunity of

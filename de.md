@@ -1,5 +1,6 @@
 ---
 cname: de
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 1
+
 regex: 的
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 的
+
 pn: de
 
 en: my/your/ his/ her/ their/ our/its

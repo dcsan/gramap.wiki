@@ -1,5 +1,6 @@
 ---
 cname: sasuga
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: さすが (流石)
+
 group: as-expected-after-all
 
 ja: さすが (流石)
+
 hg: さすが
+
 rm: sasuga
 
 zh: null
+
 pn: undefined
 
 en: as expected, after all

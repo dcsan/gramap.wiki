@@ -1,5 +1,6 @@
 ---
 cname: uru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 得る
+
 group: able-to-do
 
 ja: 得る
+
 hg: うる
+
 rm: uru
 
 zh: null
+
 pn: undefined
 
 en: able to do

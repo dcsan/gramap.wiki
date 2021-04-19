@@ -1,5 +1,6 @@
 ---
 cname: jiangyao
+
 type: gram
 
 tags:
@@ -14,15 +15,21 @@ related:
 - jiang-future
 
 lang: zh
+
 level: 3
+
 regex: 将要
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 将要
+
 pn: jiāngyào
 
 en: will / shall / be going to

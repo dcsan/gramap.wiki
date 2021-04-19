@@ -1,5 +1,6 @@
 ---
 cname: nitsuite
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: について
+
 group: regarding-about
 
 ja: について
+
 hg: について
+
 rm: nitsuite
 
 zh: null
+
 pn: undefined
 
 en: regarding, about

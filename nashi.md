@@ -1,5 +1,6 @@
 ---
 cname: nashi
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: なし
+
 group: without
 
 ja: なし
+
 hg: なし
+
 rm: nashi
 
 zh: null
+
 pn: undefined
 
 en: without

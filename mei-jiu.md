@@ -1,5 +1,6 @@
 ---
 cname: mei-jiu
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 3
+
 regex: 没-就
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 没-就
+
 pn: mei-jiu
 
 en: Without

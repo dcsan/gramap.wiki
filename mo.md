@@ -1,5 +1,6 @@
 ---
 cname: mo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 4
+
 regex: も
+
 group: with-ve-neither-nor-also-not-either
 
 ja: 〜も
+
 hg: 〜も
+
 rm: mo
 
 zh: null
+
 pn: undefined
 
 en: (with -ve) neither ... nor , also not, either

@@ -1,5 +1,6 @@
 ---
 cname: bushi-ma
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 3
+
 regex: 不是
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 不是
+
 pn: is not
 
 en: bushi

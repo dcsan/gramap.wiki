@@ -1,5 +1,6 @@
 ---
 cname: v-zhuan
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: v-zhuan
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: v-zhuan
+
 pn: v-zhuan
 
 en: v-zhuan

@@ -1,5 +1,6 @@
 ---
 cname: zai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: zai
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: zai
+
 pn: zai
 
 en: zai

@@ -1,5 +1,6 @@
 ---
 cname: still
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 还
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 还
+
 pn: hai
 
 en: all the same

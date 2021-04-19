@@ -1,5 +1,6 @@
 ---
 cname: sou
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: そう
+
 group: vm-looks-like
 
 ja: そう
+
 hg: そう
+
 rm: sou
 
 zh: null
+
 pn: undefined
 
 en: Vm, Looks like

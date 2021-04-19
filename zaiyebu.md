@@ -1,5 +1,6 @@
 ---
 cname: zaiyebu
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 再也不
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 再也不
+
 pn: zàiyěbù
 
 en: never again

@@ -1,5 +1,6 @@
 ---
 cname: ippou
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 一方
+
 group: on-the-other-hand
 
 ja: 一方
+
 hg: いっぽう
+
 rm: ippou
 
 zh: null
+
 pn: undefined
 
 en: on the other hand, on the other side, one-way

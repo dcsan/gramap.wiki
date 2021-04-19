@@ -1,5 +1,6 @@
 ---
 cname: zicong
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 4
+
 regex: 自从
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 自从
+
 pn: zìcóng
 
 en: ever since

@@ -1,5 +1,6 @@
 ---
 cname: toutei
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 到底
+
 group: cannot-possibly-very-much
 
 ja: 到底
+
 hg: とうてい
+
 rm: toutei
 
 zh: null
+
 pn: undefined
 
 en: (can't) possibly / very much

@@ -1,5 +1,6 @@
 ---
 cname: sousuruto
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: そうすると
+
 group: that-means
 
 ja: そうすると
+
 hg: そうすると
+
 rm: sousuruto
 
 zh: null
+
 pn: undefined
 
 en: That means, If that's the case, etc

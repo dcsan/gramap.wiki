@@ -1,5 +1,6 @@
 ---
 cname: xiguanle
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: xiguanle
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: xiguanle
+
 pn: xiguanle
 
 en: xiguanle

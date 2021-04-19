@@ -1,5 +1,6 @@
 ---
 cname: zhi
+
 type: gram
 
 tags:
@@ -14,15 +15,21 @@ related:
 - zhineng
 
 lang: zh
+
 level: 2
+
 regex: 只
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 只
+
 pn: zhǐ
 
 en: only / just

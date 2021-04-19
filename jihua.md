@@ -1,5 +1,6 @@
 ---
 cname: jihua
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - dasuan
 
 lang: zh
+
 level: 3
+
 regex: 计划
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 计划
+
 pn: jihua
 
 en: plan to

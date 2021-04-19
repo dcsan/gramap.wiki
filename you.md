@@ -1,5 +1,6 @@
 ---
 cname: you
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: よう
+
 group: looks-like
 
 ja: よう
+
 hg: よう
+
 rm: you
 
 zh: null
+
 pn: undefined
 
 en: appearance, looks, seems

@@ -1,5 +1,6 @@
 ---
 cname: tetamaranai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: てたまらない
+
 group: cannot-bear-not-doing
 
 ja: てたまらない
+
 hg: てたまらない
+
 rm: tetamaranai
 
 zh: null
+
 pn: undefined
 
 en: be dying to do something, to feel X strongly, can't help it...

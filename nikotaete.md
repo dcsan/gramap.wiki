@@ -1,5 +1,6 @@
 ---
 cname: nikotaete
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: に応えて
+
 group: in-response-to
 
 ja: に応えて
+
 hg: にこたえて
+
 rm: nikotaete
 
 zh: null
+
 pn: undefined
 
 en: in response to

@@ -1,5 +1,6 @@
 ---
 cname: nomi
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: のみ
+
 group: only
 
 ja: のみ
+
 hg: のみ
+
 rm: nomi
 
 zh: null
+
 pn: undefined
 
 en: only

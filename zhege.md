@@ -1,5 +1,6 @@
 ---
 cname: zhege
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 4
+
 regex: 这个
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 这个
+
 pn: zhège
 
 en: this

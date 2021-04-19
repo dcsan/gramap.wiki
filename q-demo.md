@@ -1,5 +1,6 @@
 ---
 cname: q-demo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: Q-でも
+
 group: whatever
 
 ja: Q-でも
+
 hg: 〜でも
+
 rm: Q-demo
 
 zh: null
+
 pn: undefined
 
 en: Question word + demo = Question word + ever. (Whenever, wherever, whatever, whoever)

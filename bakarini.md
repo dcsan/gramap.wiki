@@ -1,5 +1,6 @@
 ---
 cname: bakarini
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ばかりに
+
 group: just-because-of
 
 ja: ばかりに
+
 hg: ばかりに
+
 rm: bakarini
 
 zh: null
+
 pn: undefined
 
 en: just because of

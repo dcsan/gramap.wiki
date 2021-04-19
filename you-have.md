@@ -1,5 +1,6 @@
 ---
 cname: you-have
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 1
+
 regex: 有
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 有
+
 pn: yǒu
 
 en: to have

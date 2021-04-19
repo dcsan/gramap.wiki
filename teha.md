@@ -1,5 +1,6 @@
 ---
 cname: teha
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ては
+
 group: vte-te-form-verb-contrastative-ha-wa
 
 ja: 〜ては
+
 hg: 〜て は
+
 rm: teha
 
 zh: null
+
 pn: undefined
 
 en: Vte, (te-form verb + contrastative ha wa)

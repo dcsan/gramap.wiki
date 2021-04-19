@@ -1,5 +1,6 @@
 ---
 cname: towazu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 問わず
+
 group: regardless-of
 
 ja: 問わず
+
 hg: とわず
+
 rm: towazu
 
 zh: null
+
 pn: undefined
 
 en: regardless of

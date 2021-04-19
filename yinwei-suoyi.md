@@ -1,5 +1,6 @@
 ---
 cname: yinwei-suoyi
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - suoyi
 
 lang: zh
+
 level: 1
+
 regex: 因为..所以..
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 因为..所以..
+
 pn: yīnwèi-suǒyǐ
 
 en: cause and effect

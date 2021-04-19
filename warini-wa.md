@@ -1,5 +1,6 @@
 ---
 cname: warini-wa
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: 割りに(は)
+
 group: comparatively-very
 
 ja: 割りに(は)
+
 hg: わりに(は)
+
 rm: warini(wa)
 
 zh: null
+
 pn: undefined
 
 en: comparatively; very...

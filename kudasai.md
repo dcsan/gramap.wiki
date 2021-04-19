@@ -1,5 +1,6 @@
 ---
 cname: kudasai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 下さい
+
 group: please
 
 ja: 下さい
+
 hg: ください
+
 rm: kudasai
 
 zh: null
+
 pn: undefined
 
 en: please

@@ -1,5 +1,6 @@
 ---
 cname: zumogana
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: -ず もがな
+
 group: vn-as-well-not-to
 
 ja: -ず もがな
+
 hg: -ず もがな
+
 rm: zumogana
 
 zh: null
+
 pn: undefined
 
 en: Vn, As well not to -

@@ -1,5 +1,6 @@
 ---
 cname: buliao
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 1
+
 regex: 不了
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 不了
+
 pn: bùliǎo
 
 en: can't do something

@@ -1,5 +1,6 @@
 ---
 cname: de-adverb
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: de-adverb
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: de-adverb
+
 pn: de-adverb
 
 en: de-adverb

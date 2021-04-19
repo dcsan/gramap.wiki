@@ -1,5 +1,6 @@
 ---
 cname: mashite-ya
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ましてや
+
 group: let-alone-still-much-less
 
 ja: ましてや
+
 hg: ましてや
+
 rm: mashite ya
 
 zh: null
+
 pn: undefined
 
 en: Let alone, still, much less

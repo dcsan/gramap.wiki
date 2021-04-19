@@ -1,5 +1,6 @@
 ---
 cname: itadaku
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: 頂く
+
 group: to-receive-polite
 
 ja: 頂く
+
 hg: いただく
+
 rm: itadaku
 
 zh: null
+
 pn: undefined
 
 en: to receive (polite)

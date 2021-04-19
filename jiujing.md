@@ -1,5 +1,6 @@
 ---
 cname: jiujing
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - jiujing
 
 lang: zh
+
 level: 4
+
 regex: 究竟
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 究竟
+
 pn: jiūjìng
 
 en: in the end

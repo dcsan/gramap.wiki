@@ -1,5 +1,6 @@
 ---
 cname: nisokushite
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: に即して
+
 group: in-line-with-in-keeping-with
 
 ja: に即して
+
 hg: にそくして
+
 rm: nisokushite
 
 zh: null
+
 pn: undefined
 
 en: in line with, in keeping with

@@ -1,5 +1,6 @@
 ---
 cname: toshitara-tosureba-tosuruto
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: としたら、とすれば、とすると
+
 group: if-one-did-if-one-were-to
 
 ja: としたら、とすれば、とすると
+
 hg: としたら、とすれば、とすると
+
 rm: toshitara, tosureba, tosuruto
 
 zh: null
+
 pn: undefined
 
 en: if one did; if one were to

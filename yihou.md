@@ -1,5 +1,6 @@
 ---
 cname: yihou
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - zhihou
 
 lang: zh
+
 level: 2
+
 regex: 以后
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 以后
+
 pn: yǐhòu
 
 en: later/in the future

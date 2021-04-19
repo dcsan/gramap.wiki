@@ -1,5 +1,6 @@
 ---
 cname: whatever-you-want
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: en
+
 level: 3
+
 regex: whatever you want
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 无论你想要什么
+
 pn: wúlùn nǐ xiǎngyào shěnme
 
 en: ...whatever you want

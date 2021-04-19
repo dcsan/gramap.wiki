@@ -1,5 +1,6 @@
 ---
 cname: guo-le
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - guo
 
 lang: zh
+
 level: 2
+
 regex: 过了
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 过了
+
 pn: guo le
 
 en: already

@@ -1,5 +1,6 @@
 ---
 cname: bingqie
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 4
+
 regex: 并且
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 并且
+
 pn: bìngqiě
 
 en: additionally

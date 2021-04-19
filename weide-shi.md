@@ -1,5 +1,6 @@
 ---
 cname: weide-shi
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - weile
 
 lang: zh
+
 level: 3
+
 regex: 为的是
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 为的是
+
 pn: weide shi
 
 en: in order to

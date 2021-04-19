@@ -1,5 +1,6 @@
 ---
 cname: of-course
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - undefined
 
 lang: en
+
 level: 1
+
 regex: sure
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 当然
+
 pn: dang ran
 
 en: sure

@@ -1,5 +1,6 @@
 ---
 cname: chaoguo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: 超过
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 超过
+
 pn: chāoguò
 
 en: more than

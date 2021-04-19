@@ -1,5 +1,6 @@
 ---
 cname: shika
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: しか
+
 group: but-only-just
 
 ja: しか
+
 hg: しか
+
 rm: shika
 
 zh: null
+
 pn: undefined
 
 en: but, only、just

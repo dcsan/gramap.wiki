@@ -1,5 +1,6 @@
 ---
 cname: ka
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 4
+
 regex: か
+
 group: basic-question-particle
 
 ja: 〜か
+
 hg: 〜か
+
 rm: ka
 
 zh: null
+
 pn: undefined
 
 en: ? (basic question particle)

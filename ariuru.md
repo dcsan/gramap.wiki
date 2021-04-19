@@ -1,5 +1,6 @@
 ---
 cname: ariuru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: あり得る
+
 group: to-be-possible
 
 ja: あり得る
+
 hg: ありうる
+
 rm: ariuru
 
 zh: null
+
 pn: undefined
 
 en: to be possible, to be likely

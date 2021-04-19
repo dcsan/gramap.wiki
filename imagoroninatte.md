@@ -1,5 +1,6 @@
 ---
 cname: imagoroninatte
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: 今ごろになって -も
+
 group: it-s-already-too-late
 
 ja: 今ごろになって -も
+
 hg: いまごろになって -も
+
 rm: imagoroninatte
 
 zh: null
+
 pn: undefined
 
 en: it's already too late

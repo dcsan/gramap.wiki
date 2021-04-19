@@ -1,5 +1,6 @@
 ---
 cname: node
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 4
+
 regex: ので
+
 group: because-and
 
 ja: ので
+
 hg: ので
+
 rm: node
 
 zh: null
+
 pn: undefined
 
 en: because, and

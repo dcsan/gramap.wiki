@@ -1,5 +1,6 @@
 ---
 cname: houlai
+
 type: gram
 
 tags:
@@ -14,15 +15,21 @@ related:
 - yihou
 
 lang: zh
+
 level: 2
+
 regex: 后来
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 后来
+
 pn: hòulái
 
 en: Afterward...

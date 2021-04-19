@@ -1,5 +1,6 @@
 ---
 cname: mei
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - dou-all
 
 lang: zh
+
 level: 1
+
 regex: 每
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 每
+
 pn: měi
 
 en: every/each

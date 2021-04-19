@@ -1,5 +1,6 @@
 ---
 cname: chabuduo
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 差不多
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 差不多
+
 pn: chàbuduō
 
 en: almost

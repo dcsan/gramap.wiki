@@ -1,5 +1,6 @@
 ---
 cname: zuzu
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 4
+
 regex: 足足
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 足足
+
 pn: zúzú
 
 en: a full/all of

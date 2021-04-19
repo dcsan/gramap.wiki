@@ -1,5 +1,6 @@
 ---
 cname: congmei
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - conglai-dou
 
 lang: zh
+
 level: undefined
+
 regex: 从没
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 从没
+
 pn: cóngmei
 
 en: never

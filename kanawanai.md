@@ -1,5 +1,6 @@
 ---
 cname: kanawanai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: かなわない
+
 group: i-he-she-can-not-stand
 
 ja: かなわない
+
 hg: かなわない
+
 rm: kanawanai
 
 zh: null
+
 pn: undefined
 
 en: (I/he/she/....) can not stand.....

@@ -1,5 +1,6 @@
 ---
 cname: majiki
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: まじき
+
 group: not-likely
 
 ja: 〜まじき
+
 hg: 〜まじき
+
 rm: majiki
 
 zh: null
+
 pn: undefined
 
 en: not likely

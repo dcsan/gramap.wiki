@@ -1,5 +1,6 @@
 ---
 cname: weibi
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: weibi
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: weibi
+
 pn: weibi
 
 en: weibi

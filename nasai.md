@@ -1,5 +1,6 @@
 ---
 cname: nasai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: なさい
+
 group: informal-imperative-request-form
 
 ja: なさい
+
 hg: なさい
+
 rm: nasai
 
 zh: null
+
 pn: undefined
 
 en: Informal Imperative (request form)

@@ -1,5 +1,6 @@
 ---
 cname: womotonishite
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: をもとにして
+
 group: based-on
 
 ja: をもとにして
+
 hg: をもとにして
+
 rm: womotonishite
 
 zh: null
+
 pn: undefined
 
 en: based on

@@ -1,5 +1,6 @@
 ---
 cname: wake
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: 訳
+
 group: reason
 
 ja: 訳
+
 hg: わけ
+
 rm: wake
 
 zh: null
+
 pn: undefined
 
 en: meaning; reason; circumstances

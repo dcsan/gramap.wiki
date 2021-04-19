@@ -1,5 +1,6 @@
 ---
 cname: tohaie
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: とはいえ
+
 group: even-though-it-is-said
 
 ja: とはいえ
+
 hg: とはいえ
+
 rm: tohaie
 
 zh: null
+
 pn: undefined
 
 en: Although it is said that, even though it is said, admitting that, that being said, however, nevertheless

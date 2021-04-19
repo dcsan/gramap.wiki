@@ -1,5 +1,6 @@
 ---
 cname: shenme-not
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - bie
 
 lang: zh
+
 level: 3
+
 regex: 什么！
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 什么！
+
 pn: shenme
 
 en: not ...

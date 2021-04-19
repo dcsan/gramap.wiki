@@ -1,5 +1,6 @@
 ---
 cname: name-then
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - ranhou
 
 lang: zh
+
 level: 2
+
 regex: 那么
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 那么
+
 pn: nàme
 
 en: then

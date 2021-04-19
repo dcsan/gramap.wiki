@@ -1,5 +1,6 @@
 ---
 cname: renhe
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 任何
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 任何
+
 pn: rèn hé
 
 en: any/whichever

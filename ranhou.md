@@ -1,5 +1,6 @@
 ---
 cname: ranhou
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - yihou
 
 lang: zh
+
 level: 1
+
 regex: 然后
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 然后
+
 pn: ranhou
 
 en: After

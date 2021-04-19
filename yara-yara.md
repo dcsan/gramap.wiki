@@ -1,5 +1,6 @@
 ---
 cname: yara-yara
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: やら.*やら
+
 group: and-so-on
 
 ja: 〜やら〜やら
+
 hg: 〜やら〜やら
+
 rm: yara-yara
 
 zh: null
+
 pn: undefined
 
 en: particle denoting uncertainty or a listing used for both words and clauses

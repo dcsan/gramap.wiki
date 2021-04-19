@@ -1,5 +1,6 @@
 ---
 cname: buran
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - chufei
 
 lang: zh
+
 level: undefined
+
 regex: 不然
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 不然
+
 pn: bùrán
 
 en: without

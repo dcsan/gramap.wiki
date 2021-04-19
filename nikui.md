@@ -1,5 +1,6 @@
 ---
 cname: nikui
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: にくい
+
 group: is-diffcult-to-do
 
 ja: にくい
+
 hg: にくい
+
 rm: nikui
 
 zh: null
+
 pn: undefined
 
 en: Is diffcult to do

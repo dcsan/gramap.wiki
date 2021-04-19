@@ -1,5 +1,6 @@
 ---
 cname: gen
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - yiqi
 
 lang: zh
+
 level: 2
+
 regex: 跟
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 跟
+
 pn: gēn
 
 en: with

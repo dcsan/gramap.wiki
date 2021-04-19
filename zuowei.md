@@ -1,5 +1,6 @@
 ---
 cname: zuowei
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - weile
 
 lang: zh
+
 level: 3
+
 regex: 作为
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 作为
+
 pn: zuòwéi
 
 en: as

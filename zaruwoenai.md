@@ -1,5 +1,6 @@
 ---
 cname: zaruwoenai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ざるをえない
+
 group: cant-avoid-doing
 
 ja: ざるをえない
+
 hg: ざるをえない
+
 rm: zaruwoenai
 
 zh: null
+
 pn: undefined
 
 en: can't avoid doing x

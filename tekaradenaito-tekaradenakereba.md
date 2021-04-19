@@ -1,5 +1,6 @@
 ---
 cname: tekaradenaito-tekaradenakereba
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: て形からでないと; て形からでなければ
+
 group: i-cannot-unless
 
 ja: て形からでないと; て形からでなければ
+
 hg: てからでないと; てからでなければ
+
 rm: tekaradenaito; tekaradenakereba
 
 zh: null
+
 pn: undefined
 
 en: Not Until 〜;If I don't 〜, I can't 〜; I can't 〜 unless I 〜.

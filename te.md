@@ -1,5 +1,6 @@
 ---
 cname: te
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: て
+
 group: verb-te-connects-two-sentences
 
 ja: 〜て
+
 hg: 〜て
+
 rm: te
 
 zh: null
+
 pn: undefined
 
 en: ([verb]-te, connects two sentences)

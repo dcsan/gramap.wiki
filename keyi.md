@@ -1,5 +1,6 @@
 ---
 cname: keyi
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - ma-question
 
 lang: zh
+
 level: 1
+
 regex: 可以
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 可以
+
 pn: kěyǐ
 
 en: may

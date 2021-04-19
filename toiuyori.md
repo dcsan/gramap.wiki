@@ -1,5 +1,6 @@
 ---
 cname: toiuyori
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: というより
+
 group: rather-more-than
 
 ja: というより
+
 hg: というより
+
 rm: toiuyori
 
 zh: null
+
 pn: undefined
 
 en: rather, more than

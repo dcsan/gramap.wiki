@@ -1,5 +1,6 @@
 ---
 cname: tonikaku
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: とにかく
+
 group: in-any-case-anyway
 
 ja: とにかく
+
 hg: とにかく
+
 rm: tonikaku
 
 zh: null
+
 pn: undefined
 
 en: in any case, anyway

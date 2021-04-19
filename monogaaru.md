@@ -1,5 +1,6 @@
 ---
 cname: monogaaru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ものがある
+
 group: there-is-such-a-thing
 
 ja: 〜ものがある
+
 hg: 〜ものがある
+
 rm: monogaaru
 
 zh: null
+
 pn: undefined
 
 en: there is such a thing (essence), feels like

@@ -1,5 +1,6 @@
 ---
 cname: biru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: 比如
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 比如
+
 pn: bǐ​rú
 
 en: for example

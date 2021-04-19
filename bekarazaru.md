@@ -1,5 +1,6 @@
 ---
 cname: bekarazaru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: べからざる
+
 group: must-not-do
 
 ja: 〜べからざる
+
 hg: 〜べからざる
+
 rm: bekarazaru
 
 zh: null
+
 pn: undefined
 
 en: must not do

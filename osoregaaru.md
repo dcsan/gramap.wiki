@@ -1,5 +1,6 @@
 ---
 cname: osoregaaru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 恐れがある
+
 group: there-is-concern-that
 
 ja: 恐れがある
+
 hg: おそれがある
+
 rm: osoregaaru
 
 zh: null
+
 pn: undefined
 
 en: worry about, there is a possibility, there is fear that

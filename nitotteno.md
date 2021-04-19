@@ -1,5 +1,6 @@
 ---
 cname: nitotteno
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: にとっての
+
 group: to-for
 
 ja: にとっての
+
 hg: にとっての
+
 rm: nitotteno
 
 zh: null
+
 pn: undefined
 
 en: to; for

@@ -1,5 +1,6 @@
 ---
 cname: ikanniyorazu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: いかんによらず
+
 group: without-regard-to
 
 ja: いかんによらず
+
 hg: いかんによらず
+
 rm: ikanniyorazu
 
 zh: null
+
 pn: undefined
 
 en: without regard to

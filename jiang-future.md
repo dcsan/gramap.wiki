@@ -1,5 +1,6 @@
 ---
 cname: jiang-future
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 4
+
 regex: 将
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 将
+
 pn: jiāng
 
 en: about to

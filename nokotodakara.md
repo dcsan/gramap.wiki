@@ -1,5 +1,6 @@
 ---
 cname: nokotodakara
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: のことだから
+
 group: as-usual-for
 
 ja: のことだから
+
 hg: のことだから
+
 rm: nokotodakara
 
 zh: null
+
 pn: undefined
 
 en: as usual for

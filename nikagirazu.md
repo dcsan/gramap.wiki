@@ -1,5 +1,6 @@
 ---
 cname: nikagirazu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: に限らず
+
 group: not-just-limited-to
 
 ja: に限らず
+
 hg: にかぎらず
+
 rm: nikagirazu
 
 zh: null
+
 pn: undefined
 
 en: not just, limited to

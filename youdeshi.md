@@ -1,5 +1,6 @@
 ---
 cname: youdeshi
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - duo-excess
 
 lang: zh
+
 level: 4
+
 regex: 有的是
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 有的是
+
 pn: yǒudeshì
 
 en: a lot

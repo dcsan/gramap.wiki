@@ -1,5 +1,6 @@
 ---
 cname: hokanai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ほかない
+
 group: nothing-else-to-do-but
 
 ja: ほかない
+
 hg: ほかない
+
 rm: hokanai
 
 zh: null
+
 pn: undefined
 
 en: nothing else to do but...

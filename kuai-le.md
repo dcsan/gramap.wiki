@@ -1,5 +1,6 @@
 ---
 cname: kuai-le
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 1
+
 regex: 快..了
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 快..了
+
 pn: kuài ... le
 
 en: just about to

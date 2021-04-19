@@ -1,5 +1,6 @@
 ---
 cname: motoi
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: もとい
+
 group: is-wrong-rather
 
 ja: もとい
+
 hg: もとい
+
 rm: motoi
 
 zh: null
+
 pn: undefined
 
 en: is wrong, rather

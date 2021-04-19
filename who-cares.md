@@ -1,5 +1,6 @@
 ---
 cname: who-cares
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: en
+
 level: 2
+
 regex: who cares.*
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 谁在乎...
+
 pn: shuí zàihū
 
 en: who cares...

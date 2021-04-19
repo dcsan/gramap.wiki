@@ -1,5 +1,6 @@
 ---
 cname: nitaishite
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: に対して
+
 group: in-contrast-to
 
 ja: に対して
+
 hg: にたいして
+
 rm: nitaishite
 
 zh: null
+
 pn: undefined
 
 en: toward; to; in contrast to; whereas; in regard to; in; per

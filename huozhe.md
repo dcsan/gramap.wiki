@@ -1,5 +1,6 @@
 ---
 cname: huozhe
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 或者
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 或者
+
 pn: huòzhě
 
 en: either

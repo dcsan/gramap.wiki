@@ -1,5 +1,6 @@
 ---
 cname: hajimeru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 4
+
 regex: 始める
+
 group: start-verb-ing
 
 ja: 〜始める
+
 hg: 〜はじめる
+
 rm: hajimeru
 
 zh: null
+
 pn: undefined
 
 en: to begin/start VERB-ing

@@ -1,5 +1,6 @@
 ---
 cname: youdehanaika-2
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ようではないか
+
 group: doesn-t-it-seem
 
 ja: ようではないか
+
 hg: ようではないか
+
 rm: youdehanaika-2
 
 zh: null
+
 pn: undefined
 
 en: doesn't it seem - ?

@@ -1,5 +1,6 @@
 ---
 cname: nikurabete
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: に比べて
+
 group: compared-to
 
 ja: 〜に比べて
+
 hg: 〜にくらべて
+
 rm: nikurabete
 
 zh: null
+
 pn: undefined
 
 en: compared to

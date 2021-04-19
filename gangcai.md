@@ -1,5 +1,6 @@
 ---
 cname: gangcai
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - gang
 
 lang: zh
+
 level: 2
+
 regex: 刚才
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 刚才
+
 pn: gāngcái
 
 en: just now

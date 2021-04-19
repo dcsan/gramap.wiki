@@ -1,5 +1,6 @@
 ---
 cname: doumo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: どうも
+
 group: apparently
 
 ja: どうも
+
 hg: どうも
+
 rm: doumo
 
 zh: null
+
 pn: undefined
 
 en: apparently, naturally

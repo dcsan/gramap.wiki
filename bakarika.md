@@ -1,5 +1,6 @@
 ---
 cname: bakarika
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ばかりか
+
 group: not-just-but-also
 
 ja: ばかりか
+
 hg: ばかりか
+
 rm: bakarika
 
 zh: null
+
 pn: undefined
 
 en: not just, but also

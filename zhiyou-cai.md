@@ -1,5 +1,6 @@
 ---
 cname: zhiyou-cai
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - jiu-just
 
 lang: zh
+
 level: 4
+
 regex: 只有.*才.*
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 只有...才...
+
 pn: zhǐyǒu...cái...
 
 en: only if

@@ -1,5 +1,6 @@
 ---
 cname: gahayaika
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: が早いか
+
 group: as-soon-as
 
 ja: 〜が早いか
+
 hg: 〜がはやいか
+
 rm: gahayaika
 
 zh: null
+
 pn: undefined
 
 en: as soon as

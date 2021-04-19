@@ -1,5 +1,6 @@
 ---
 cname: shei
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - shui
 
 lang: zh
+
 level: 1
+
 regex: 谁
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 谁
+
 pn: shéi
 
 en: who

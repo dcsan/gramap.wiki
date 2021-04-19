@@ -1,5 +1,6 @@
 ---
 cname: nisotte
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: に沿って
+
 group: go-along-with-in-line-with
 
 ja: 〜に沿って
+
 hg: 〜にそって
+
 rm: nisotte
 
 zh: null
+
 pn: undefined
 
 en: go along with; in line with

@@ -1,5 +1,6 @@
 ---
 cname: niitaru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: に至る
+
 group: lead-to
 
 ja: に至る
+
 hg: にいたる
+
 rm: niitaru
 
 zh: null
+
 pn: undefined
 
 en: leads to, all the way to, as far as

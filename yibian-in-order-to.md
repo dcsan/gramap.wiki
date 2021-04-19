@@ -1,5 +1,6 @@
 ---
 cname: yibian-in-order-to
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - yinwei
 
 lang: zh
+
 level: 4
+
 regex: 以便
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 以便
+
 pn: yǐbiàn
 
 en: in order to

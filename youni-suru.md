@@ -1,5 +1,6 @@
 ---
 cname: youni-suru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ようにする
+
 group: v-try-to
 
 ja: ようにする
+
 hg: ようにする
+
 rm: youni-suru
 
 zh: null
+
 pn: undefined
 
 en: V, try to

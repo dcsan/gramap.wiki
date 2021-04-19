@@ -1,5 +1,6 @@
 ---
 cname: laoshi
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 3
+
 regex: 老是
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 老是
+
 pn: lǎoshì
 
 en: always

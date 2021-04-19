@@ -1,5 +1,6 @@
 ---
 cname: toiedomo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: といえども
+
 group: even-though
 
 ja: といえども
+
 hg: といえども
+
 rm: toiedomo
 
 zh: null
+
 pn: undefined
 
 en: even, although, though, even though

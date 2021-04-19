@@ -1,5 +1,6 @@
 ---
 cname: ka-shira
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: かしら。
+
 group: i-wonder-if-a-type-of-question-mark
 
 ja: かしら。
+
 hg: かしら。
+
 rm: ka shira.
 
 zh: null
+
 pn: undefined
 
 en: I wonder if... （A type of question mark)

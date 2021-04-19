@@ -1,5 +1,6 @@
 ---
 cname: yixie
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 一些
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 一些
+
 pn: yīxiē
 
 en: some/a few

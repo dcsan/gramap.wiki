@@ -1,5 +1,6 @@
 ---
 cname: yamanai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: やまない (止ま無い・已ま無い)
+
 group: not-to-stop
 
 ja: やまない (止ま無い・已ま無い)
+
 hg: やまない
+
 rm: yamanai
 
 zh: null
+
 pn: undefined
 
 en: not to stop

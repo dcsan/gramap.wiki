@@ -1,5 +1,6 @@
 ---
 cname: jile
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - sile
 
 lang: zh
+
 level: 2
+
 regex: 极了
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 极了
+
 pn: jíle
 
 en: extremely

@@ -1,5 +1,6 @@
 ---
 cname: sui
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 1
+
 regex: 岁
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 岁
+
 pn: suì
 
 en: years old

@@ -1,5 +1,6 @@
 ---
 cname: naibakarika
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ないばかりか
+
 group: not-only
 
 ja: ないばかりか
+
 hg: ないばかりか
+
 rm: naibakarika
 
 zh: null
+
 pn: undefined
 
 en: Not only

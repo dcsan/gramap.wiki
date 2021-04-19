@@ -1,5 +1,6 @@
 ---
 cname: nikuwaete
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: に加えて
+
 group: in-addition-to
 
 ja: に加えて
+
 hg: にくわえて
+
 rm: nikuwaete
 
 zh: null
+
 pn: undefined
 
 en: in addition to

@@ -1,5 +1,6 @@
 ---
 cname: yingai
+
 type: gram
 
 tags:
@@ -16,15 +17,21 @@ related:
 - yiding
 
 lang: zh
+
 level: 1
+
 regex: 应该
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 应该
+
 pn: yīnggāi
 
 en: should

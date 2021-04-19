@@ -1,5 +1,6 @@
 ---
 cname: ninaru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: になる
+
 group: to-become
 
 ja: になる
+
 hg: になる
+
 rm: ninaru
 
 zh: null
+
 pn: undefined
 
 en: To become

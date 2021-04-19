@@ -1,5 +1,6 @@
 ---
 cname: hakanai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: 儚い
+
 group: hopeless-fleeting-transient-fickle
 
 ja: 儚い
+
 hg: はかない
+
 rm: hakanai
 
 zh: null
+
 pn: undefined
 
 en: hopeless, fleeting, transient, fickle

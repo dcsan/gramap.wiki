@@ -1,5 +1,6 @@
 ---
 cname: toiumonodehanai-toiumonodemonai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: というものではない; というものでもない
+
 group: doesn-t-mean-that-it-s-not-true-that-not-necessarily
 
 ja: というものではない; というものでもない
+
 hg: というものではない; というものでもない
+
 rm: toiumonodehanai; toiumonodemonai
 
 zh: null
+
 pn: undefined
 
 en: Doesn't mean that; It's not (true) that; Not necessarily

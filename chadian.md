@@ -1,5 +1,6 @@
 ---
 cname: chadian
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 差点
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 差点
+
 pn: chàdiǎn
 
 en: almost

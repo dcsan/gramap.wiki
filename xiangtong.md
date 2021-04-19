@@ -1,5 +1,6 @@
 ---
 cname: xiangtong
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: xiangtong
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: xiangtong
+
 pn: xiangtong
 
 en: xiangtong

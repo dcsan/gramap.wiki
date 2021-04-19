@@ -1,5 +1,6 @@
 ---
 cname: gotoki-gotoku-gotoshi
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: ごとき, ごとく, ごとし
+
 group: like-as-if
 
 ja: ごとき, ごとく, ごとし
+
 hg: ごとき, ごとく, ごとし
+
 rm: gotoki,gotoku,gotoshi
 
 zh: null
+
 pn: undefined
 
 en: Like, As if; resembelence, analogy, similarity

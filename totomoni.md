@@ -1,5 +1,6 @@
 ---
 cname: totomoni
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: と共に
+
 group: as-well-as
 
 ja: と共に
+
 hg: とともに
+
 rm: totomoni
 
 zh: null
+
 pn: undefined
 
 en: as well as; with; along with; at the same time; when; as; while

@@ -1,5 +1,6 @@
 ---
 cname: cuo
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 错
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 错
+
 pn: cuò
 
 en: wrongly / incorrectly / mistake

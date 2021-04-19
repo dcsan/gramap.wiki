@@ -1,5 +1,6 @@
 ---
 cname: konasu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: こなす, こなす
+
 group: have-the-knack-to-deal-with-something-completely
 
 ja: 〜こなす, こなす
+
 hg: 〜こなす
+
 rm: konasu
 
 zh: null
+
 pn: undefined
 
 en: have the knack to deal with something; completely

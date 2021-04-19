@@ -1,5 +1,6 @@
 ---
 cname: teshouganai-tetamaranai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: てしょうがない; てたまらない
+
 group: cannot-help-but
 
 ja: てしょうがない; てたまらない
+
 hg: てしょうがない; てたまらない
+
 rm: teshouganai; tetamaranai
 
 zh: null
+
 pn: undefined
 
 en: Can't help but 〜; Extremely 〜; Very 〜

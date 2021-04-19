@@ -1,5 +1,6 @@
 ---
 cname: he
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - haishi-or
 
 lang: zh
+
 level: 1
+
 regex: 和
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 和
+
 pn: hé
 
 en: and

@@ -1,5 +1,6 @@
 ---
 cname: nishiro-niseyo-nishitemo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: にしろ; にせ(も)よ; にしても
+
 group: even-though-even-if
 
 ja: にしろ; にせ(も)よ; にしても
+
 hg: にしろ; にせ(も)よ; にしても
+
 rm: nishiro,niseyo,nishitemo
 
 zh: null
+
 pn: undefined
 
 en: Even though; Even if;

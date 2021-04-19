@@ -1,5 +1,6 @@
 ---
 cname: monoda-2
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ものだ
+
 group: isnt-it
 
 ja: ものだ
+
 hg: ものだ
+
 rm: monoda-2
 
 zh: null
+
 pn: undefined
 
 en: (thing) you know? isn't it?

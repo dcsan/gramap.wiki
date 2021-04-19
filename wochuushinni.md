@@ -1,5 +1,6 @@
 ---
 cname: wochuushinni
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: を中心に
+
 group: center-on-in-the-middle-of
 
 ja: を中心に
+
 hg: をちゅうしんに
+
 rm: wochuushinni
 
 zh: null
+
 pn: undefined
 
 en: center on, in the middle of

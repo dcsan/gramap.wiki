@@ -1,5 +1,6 @@
 ---
 cname: nihanshite
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: に反して
+
 group: against-contrary-to
 
 ja: に反して
+
 hg: にはんして
+
 rm: nihanshite
 
 zh: null
+
 pn: undefined
 
 en: against, contrary to

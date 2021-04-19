@@ -1,5 +1,6 @@
 ---
 cname: kurai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: くらい
+
 group: about-as
 
 ja: くらい
+
 hg: くらい
+
 rm: kurai
 
 zh: null
+
 pn: undefined
 
 en: about, as

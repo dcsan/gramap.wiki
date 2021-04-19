@@ -1,5 +1,6 @@
 ---
 cname: taritomo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: たりとも
+
 group: merely
 
 ja: たりとも
+
 hg: たりとも
+
 rm: taritomo
 
 zh: null
+
 pn: undefined
 
 en: Even only / Even merely / Even just

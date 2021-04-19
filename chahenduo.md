@@ -1,5 +1,6 @@
 ---
 cname: chahenduo
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - chadian
 
 lang: zh
+
 level: 2
+
 regex: 差很多
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 差很多
+
 pn: chà hěn duō
 
 en: very different

@@ -1,5 +1,6 @@
 ---
 cname: tokoro-de
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: ところで (所で・処で)
+
 group: by-the-way
 
 ja: ところで (所で・処で)
+
 hg: ところで
+
 rm: tokoro de
 
 zh: null
+
 pn: undefined
 
 en: by the way

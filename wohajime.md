@@ -1,5 +1,6 @@
 ---
 cname: wohajime
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: をはじめ
+
 group: not-only-but-also-starting-with
 
 ja: をはじめ
+
 hg: をはじめ
+
 rm: wohajime
 
 zh: null
+
 pn: undefined
 
 en: not only, but also starting with

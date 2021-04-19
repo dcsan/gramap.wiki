@@ -1,5 +1,6 @@
 ---
 cname: youni-te
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ように.*て
+
 group: indirect-request
 
 ja: ように〜て
+
 hg: ように〜て
+
 rm: youni-te
 
 zh: null
+
 pn: undefined
 
 en: V, asking someone to ask someone else to do something (indirect order)

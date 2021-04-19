@@ -1,5 +1,6 @@
 ---
 cname: yiqian
+
 type: gram
 
 tags:
@@ -14,15 +15,21 @@ related:
 - zhiqian
 
 lang: zh
+
 level: 2
+
 regex: 以前
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 以前
+
 pn: yǐqián
 
 en: before

@@ -1,5 +1,6 @@
 ---
 cname: naradeha
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: ならでは
+
 group: unless-impossible
 
 ja: ならでは
+
 hg: ならでは
+
 rm: naradeha
 
 zh: null
+
 pn: undefined
 
 en: unless / impossible if it's not / only possible with/by/at/etc / very difficult by any other-,

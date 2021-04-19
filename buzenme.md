@@ -1,5 +1,6 @@
 ---
 cname: buzenme
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - buzenme
 
 lang: zh
+
 level: 2
+
 regex: 不怎么
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 不怎么
+
 pn: bù zěnme
 
 en: not often

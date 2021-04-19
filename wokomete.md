@@ -1,5 +1,6 @@
 ---
 cname: wokomete
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: を込めて
+
 group: verb-phrase-with-all-your-noun-phrase
 
 ja: を込めて
+
 hg: をこめて
+
 rm: wokomete
 
 zh: null
+
 pn: undefined
 
 en: [Verb Phrase] with all your [Noun Phrase]

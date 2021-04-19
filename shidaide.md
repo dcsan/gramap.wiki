@@ -1,5 +1,6 @@
 ---
 cname: shidaide
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 次第で
+
 group: depending-on
 
 ja: 〜次第で
+
 hg: 〜しだいで
+
 rm: shidaide
 
 zh: null
+
 pn: undefined
 
 en: depending on

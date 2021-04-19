@@ -1,5 +1,6 @@
 ---
 cname: eba
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: えば
+
 group: if
 
 ja: 〜えば
+
 hg: 〜えば
+
 rm: eba
 
 zh: null
+
 pn: undefined
 
 en: if

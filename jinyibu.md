@@ -1,5 +1,6 @@
 ---
 cname: jinyibu
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 4
+
 regex: 进一步
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 进一步
+
 pn: jìnyībù
 
 en: further/go a step forward

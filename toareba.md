@@ -1,5 +1,6 @@
 ---
 cname: toareba
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: とあれば
+
 group: if-it-happens-to-be-8226-since-it-is-a-special-condition
 
 ja: 〜とあれば
+
 hg: 〜とあれば
+
 rm: toareba
 
 zh: null
+
 pn: undefined
 
 en: if it happens to be' &#8226; since it is a special condition

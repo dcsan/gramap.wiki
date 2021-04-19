@@ -1,5 +1,6 @@
 ---
 cname: qu
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - ne-question
 
 lang: zh
+
 level: 1
+
 regex: 去
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 去
+
 pn: qù
 
 en: to go/go to do

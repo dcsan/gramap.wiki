@@ -1,5 +1,6 @@
 ---
 cname: nitotte
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: にとって
+
 group: to-for
 
 ja: にとって
+
 hg: にとって
+
 rm: nitotte
 
 zh: null
+
 pn: undefined
 
 en: to; for

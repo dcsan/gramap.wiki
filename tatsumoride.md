@@ -1,5 +1,6 @@
 ---
 cname: tatsumoride
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: た形 積もりで
+
 group: instead-of-hypothetical-action
 
 ja: た形 積もりで
+
 hg: たつもりで
+
 rm: tatsumoride
 
 zh: null
+
 pn: undefined
 
 en: instead of (hypothetical action)

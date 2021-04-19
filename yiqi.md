@@ -1,5 +1,6 @@
 ---
 cname: yiqi
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - gen
 
 lang: zh
+
 level: 2
+
 regex: 一起
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 一起
+
 pn: yīqǐ
 
 en: with

@@ -1,5 +1,6 @@
 ---
 cname: katagata
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: かたがた(旁)
+
 group: at-the-same-time-incidentally
 
 ja: かたがた(旁)
+
 hg: かたがた
+
 rm: katagata
 
 zh: null
+
 pn: undefined
 
 en: at the same time, incidentally

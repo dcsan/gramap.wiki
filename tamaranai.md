@@ -1,5 +1,6 @@
 ---
 cname: tamaranai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: たまらない
+
 group: intolerable
 
 ja: たまらない
+
 hg: たまらない
+
 rm: tamaranai
 
 zh: null
+
 pn: undefined
 
 en: (1) intolerable, unbearable, unendurable, (2) cannot help (doing), cannot but do, anxious to do, (3) tremendous, out of this world, irresistible.

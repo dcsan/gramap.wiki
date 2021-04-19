@@ -1,5 +1,6 @@
 ---
 cname: zai-at
+
 type: gram
 
 tags:
@@ -15,15 +16,21 @@ related:
 - zai-keep
 
 lang: zh
+
 level: 1
+
 regex: 在
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 在
+
 pn: zài
 
 en: at / in

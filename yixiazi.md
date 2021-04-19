@@ -1,5 +1,6 @@
 ---
 cname: yixiazi
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 0
+
 regex: 一下子
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 一下子
+
 pn: yīxiàzi
 
 en: suddenly

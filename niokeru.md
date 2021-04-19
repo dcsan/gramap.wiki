@@ -1,5 +1,6 @@
 ---
 cname: niokeru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: における・おいて
+
 group: at-in-as-for
 
 ja: における・おいて
+
 hg: における・おいて
+
 rm: niokeru
 
 zh: null
+
 pn: undefined
 
 en: at, in, as for

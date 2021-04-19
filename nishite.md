@@ -1,5 +1,6 @@
 ---
 cname: nishite
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: にして
+
 group: only-because-of-that
 
 ja: 〜にして
+
 hg: 〜にして
+
 rm: nishite
 
 zh: null
+
 pn: undefined
 
 en: only; because of that

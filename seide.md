@@ -1,5 +1,6 @@
 ---
 cname: seide
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: せいで
+
 group: due-to
 
 ja: せいで
+
 hg: せいで
+
 rm: seide
 
 zh: null
+
 pn: undefined
 
 en: because of, due to (indicates only negative meaning)

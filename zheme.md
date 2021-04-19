@@ -1,5 +1,6 @@
 ---
 cname: zheme
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - duo-so
 
 lang: zh
+
 level: 2
+
 regex: 这么
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 这么
+
 pn: zhème
 
 en: so very

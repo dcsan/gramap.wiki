@@ -1,5 +1,6 @@
 ---
 cname: yiqie
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: yiqie
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: yiqie
+
 pn: yiqie
 
 en: yiqie

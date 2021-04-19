@@ -1,5 +1,6 @@
 ---
 cname: yao-jiu
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - ruguo-dehua
 
 lang: zh
+
 level: 4
+
 regex: 要.*就.*
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 要...就...
+
 pn: yào...jiù...
 
 en: if...then...

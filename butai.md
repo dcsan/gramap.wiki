@@ -1,5 +1,6 @@
 ---
 cname: butai
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - tai
 
 lang: zh
+
 level: 2
+
 regex: 不太
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 不太
+
 pn: bùtài
 
 en: not very

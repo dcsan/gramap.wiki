@@ -1,5 +1,6 @@
 ---
 cname: sugiru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: すぎる
+
 group: too-too-much-excessively
 
 ja: すぎる
+
 hg: すぎる
+
 rm: sugiru
 
 zh: null
+
 pn: undefined
 
 en: too; too much; excessively

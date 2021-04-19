@@ -1,5 +1,6 @@
 ---
 cname: bing
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 4
+
 regex: 并
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 并
+
 pn: bìng
 
 en: Emphasize a negative

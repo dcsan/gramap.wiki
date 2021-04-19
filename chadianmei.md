@@ -1,5 +1,6 @@
 ---
 cname: chadianmei
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - zai-again
 
 lang: zh
+
 level: 4
+
 regex: 差点 没
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 差点 没
+
 pn: chàdiǎn méi
 
 en: almostdidn't

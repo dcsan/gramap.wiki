@@ -1,5 +1,6 @@
 ---
 cname: rashii
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: らしい
+
 group: seems-like
 
 ja: らしい
+
 hg: らしい
+
 rm: rashii
 
 zh: null
+
 pn: undefined
 
 en: seem, look like, apparently, I heard

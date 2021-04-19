@@ -1,5 +1,6 @@
 ---
 cname: conglaibu
+
 type: gram
 
 tags:
@@ -15,15 +16,21 @@ related:
 - conglai-dou
 
 lang: zh
+
 level: 2
+
 regex: 从来不
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 从来不
+
 pn: conglai bu
 
 en: never

@@ -1,5 +1,6 @@
 ---
 cname: nikawatte
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 名詞が名詞に代わって
+
 group: instead-of
 
 ja: 名詞が名詞に代わって
+
 hg: めいしがめいしにかわって
+
 rm: nikawatte
 
 zh: null
+
 pn: undefined
 
 en: use Nounが instead of Nounに

@@ -1,5 +1,6 @@
 ---
 cname: nakutemosumu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: なくてもすむ
+
 group: dont-have-to
 
 ja: なくてもすむ
+
 hg: なくてもすむ
+
 rm: nakutemosumu
 
 zh: null
+
 pn: undefined
 
 en: don't have to

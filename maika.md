@@ -1,5 +1,6 @@
 ---
 cname: maika
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: まいか
+
 group: will-not-expresses-a-little-uncertainty
 
 ja: まいか
+
 hg: まいか
+
 rm: maika
 
 zh: null
+
 pn: undefined
 
 en: will not [expresses a little uncertainty]

@@ -1,5 +1,6 @@
 ---
 cname: cong-dao
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 从.*到.*
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 从...到...
+
 pn: cóng... dào...
 
 en: from...to...

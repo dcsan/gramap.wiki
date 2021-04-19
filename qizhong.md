@@ -1,5 +1,6 @@
 ---
 cname: qizhong
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 4
+
 regex: 其中
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 其中
+
 pn: qízhōng
 
 en: within it/them

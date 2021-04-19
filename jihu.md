@@ -1,5 +1,6 @@
 ---
 cname: jihu
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 1
+
 regex: 几乎
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 几乎
+
 pn: jīhū
 
 en: nearly / almost

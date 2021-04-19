@@ -1,5 +1,6 @@
 ---
 cname: ruguo-dehua
+
 type: gram
 
 tags:
@@ -14,15 +15,21 @@ related:
 - yaoshi
 
 lang: zh
+
 level: 2
+
 regex: 如果..的话
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 如果..的话
+
 pn: rúguǒ...de huà
 
 en: if ... then

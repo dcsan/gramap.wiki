@@ -1,5 +1,6 @@
 ---
 cname: imakaraomoeba
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: 今から思えば
+
 group: looking-back-on-it-now
 
 ja: 今から思えば
+
 hg: いまからおもえば
+
 rm: imakaraomoeba
 
 zh: null
+
 pn: undefined
 
 en: Looking back on it now

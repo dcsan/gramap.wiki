@@ -1,5 +1,6 @@
 ---
 cname: karasuruto-2
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: からすると
+
 group: from-the-point-of-view
 
 ja: からすると
+
 hg: からすると
+
 rm: karasuruto-2
 
 zh: null
+
 pn: undefined
 
 en: from (the point of view)

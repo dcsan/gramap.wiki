@@ -1,5 +1,6 @@
 ---
 cname: weile
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: weile
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: weile
+
 pn: weile
 
 en: weile

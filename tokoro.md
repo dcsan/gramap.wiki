@@ -1,5 +1,6 @@
 ---
 cname: tokoro
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: ところ
+
 group: place-time-occasion
 
 ja: ところ
+
 hg: ところ
+
 rm: tokoro
 
 zh: null
+
 pn: undefined
 
 en: place, time, occasion

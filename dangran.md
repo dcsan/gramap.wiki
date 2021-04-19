@@ -1,5 +1,6 @@
 ---
 cname: dangran
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 当然
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 当然
+
 pn: dangran
 
 en: of course

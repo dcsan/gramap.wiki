@@ -1,5 +1,6 @@
 ---
 cname: gen-from
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - xiang-from
 
 lang: zh
+
 level: 4
+
 regex: 跟
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 跟
+
 pn: gen
 
 en: From/to

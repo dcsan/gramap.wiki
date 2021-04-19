@@ -1,5 +1,6 @@
 ---
 cname: tte
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: って
+
 group: said-no-matter-what
 
 ja: って
+
 hg: って
+
 rm: tte
 
 zh: null
+
 pn: undefined
 
 en: ...said; no matter what

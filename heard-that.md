@@ -1,5 +1,6 @@
 ---
 cname: heard-that
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: en
+
 level: 2
+
 regex: I heard
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 听说
+
 pn: tingshuo
 
 en: I heard

@@ -1,5 +1,6 @@
 ---
 cname: shikashi
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 4
+
 regex: しかし (然し・併し)
+
 group: but-however
 
 ja: しかし (然し・併し)
+
 hg: しかし
+
 rm: shikashi
 
 zh: null
+
 pn: undefined
 
 en: but / however

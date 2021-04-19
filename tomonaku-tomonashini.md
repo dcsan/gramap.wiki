@@ -1,5 +1,6 @@
 ---
 cname: tomonaku-tomonashini
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: ともなく,.*ともななしに
+
 group: without-really-planning-to
 
 ja: 〜ともなく,〜ともななしに
+
 hg: 〜ともなく,〜ともななしに
+
 rm: tomonaku;tomonashini
 
 zh: null
+
 pn: undefined
 
 en: Without really planning to, - A phrase indicating that the subject does s.t. without paying much attention or that when, where, to whom, etc. s.t. took place is unclear.

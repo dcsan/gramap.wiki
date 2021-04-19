@@ -1,5 +1,6 @@
 ---
 cname: haoburongyi
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 4
+
 regex: 好不容易
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 好不容易
+
 pn: hǎobù róngyì
 
 en: not very easy

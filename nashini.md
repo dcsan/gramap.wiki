@@ -1,5 +1,6 @@
 ---
 cname: nashini
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: なしに
+
 group: without-the-thing
 
 ja: なしに
+
 hg: なしに
+
 rm: nashini
 
 zh: null
+
 pn: undefined
 
 en: without (the thing 'without' is s.t. that should naturally have been there)

@@ -1,5 +1,6 @@
 ---
 cname: mononara
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ものなら
+
 group: if-is-possible-then
 
 ja: 〜ものなら
+
 hg: 〜ものなら
+
 rm: mononara
 
 zh: null
+
 pn: undefined
 
 en: if .. is possible, then...

@@ -1,5 +1,6 @@
 ---
 cname: saseru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: させる
+
 group: make-someone-do
 
 ja: させる
+
 hg: させる
+
 rm: saseru
 
 zh: null
+
 pn: undefined
 
 en: make, let someone do something

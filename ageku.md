@@ -1,5 +1,6 @@
 ---
 cname: ageku
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 挙げ句
+
 group: in-the-end
 
 ja: 挙げ句
+
 hg: あげく
+
 rm: ageku
 
 zh: null
+
 pn: undefined
 
 en: in the end

@@ -1,5 +1,6 @@
 ---
 cname: dou-emphasize
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - duo-excess
 
 lang: zh
+
 level: 2
+
 regex: 都
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 都
+
 pn: dōu
 
 en: to emphasize quantity

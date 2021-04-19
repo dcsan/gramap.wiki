@@ -1,5 +1,6 @@
 ---
 cname: niyotte-2
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: によって
+
 group: depending-on
 
 ja: によって
+
 hg: によって
+
 rm: niyotte-2
 
 zh: null
+
 pn: undefined
 
 en: depending on

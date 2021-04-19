@@ -1,5 +1,6 @@
 ---
 cname: tsuideni
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ついでに
+
 group: while-doing-a-i-had-a-chance-to-do-b-since-doing-a-anyway-do-b
 
 ja: ついでに
+
 hg: ついでに
+
 rm: tsuideni
 
 zh: null
+
 pn: undefined
 
 en: while doing A, I had a chance to do B, since doing A anyway, do B

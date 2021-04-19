@@ -1,5 +1,6 @@
 ---
 cname: sueni
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 末に
+
 group: in-the-end-result
 
 ja: 〜末に
+
 hg: 〜すえに
+
 rm: sueni
 
 zh: null
+
 pn: undefined
 
 en: in the end, result

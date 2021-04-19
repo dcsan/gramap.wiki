@@ -1,5 +1,6 @@
 ---
 cname: le-duration
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - yijing-le
 
 lang: zh
+
 level: 2
+
 regex: 了
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 了
+
 pn: le
 
 en: duration

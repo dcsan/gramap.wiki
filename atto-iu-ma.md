@@ -1,5 +1,6 @@
 ---
 cname: atto-iu-ma
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: あっと言う間
+
 group: before-you-know-it
 
 ja: あっと言う間
+
 hg: あっというま
+
 rm: atto iu ma
 
 zh: null
+
 pn: undefined
 
 en: before you know it

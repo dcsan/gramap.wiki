@@ -1,5 +1,6 @@
 ---
 cname: jishi-ye
+
 type: gram
 
 tags:
@@ -14,15 +15,21 @@ related:
 - ruguo-jiu
 
 lang: zh
+
 level: 4
+
 regex: 即使.*也
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 即使...也
+
 pn: jíshǐ... yě
 
 en: even if...still

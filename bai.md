@@ -1,5 +1,6 @@
 ---
 cname: bai
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 4
+
 regex: 白.*
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 白...
+
 pn: bái
 
 en: in vain/with no effect

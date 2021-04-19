@@ -1,5 +1,6 @@
 ---
 cname: nimokakawarazu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: にもかかわらず
+
 group: despite-though-although-in-spite-of
 
 ja: にもかかわらず
+
 hg: にもかかわらず
+
 rm: nimokakawarazu
 
 zh: null
+
 pn: undefined
 
 en: despite; though; although; in spite of

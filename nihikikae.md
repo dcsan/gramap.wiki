@@ -1,5 +1,6 @@
 ---
 cname: nihikikae
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: にひきかえ
+
 group: in-sharp-contrast-with-compared-to
 
 ja: にひきかえ
+
 hg: にひきかえ
+
 rm: nihikikae
 
 zh: null
+
 pn: undefined
 
 en: in sharp contrast with; compared to

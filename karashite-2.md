@@ -1,5 +1,6 @@
 ---
 cname: karashite-2
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: からして
+
 group: consequently
 
 ja: からして
+
 hg: からして
+
 rm: karashite- 2
 
 zh: null
+
 pn: undefined
 
 en: Since; because; Consequently

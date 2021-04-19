@@ -1,5 +1,6 @@
 ---
 cname: shidai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 次第
+
 group: as-soon-as-depending-on
 
 ja: 次第
+
 hg: しだい
+
 rm: shidai
 
 zh: null
+
 pn: undefined
 
 en: as soon as; depending on

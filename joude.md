@@ -1,5 +1,6 @@
 ---
 cname: joude
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 上で
+
 group: in-on
 
 ja: 上で
+
 hg: じょうで
+
 rm: joude
 
 zh: null
+
 pn: undefined
 
 en: In, On

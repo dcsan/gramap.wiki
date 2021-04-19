@@ -1,5 +1,6 @@
 ---
 cname: mono
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: もの
+
 group: because-should-like-to
 
 ja: 〜もの
+
 hg: 〜もの
+
 rm: mono
 
 zh: null
+
 pn: undefined
 
 en: because, should, like to

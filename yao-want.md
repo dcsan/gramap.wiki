@@ -1,5 +1,6 @@
 ---
 cname: yao-want
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - xiwang
 
 lang: zh
+
 level: 1
+
 regex: 要
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 要
+
 pn: yào
 
 en: want

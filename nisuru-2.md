@@ -1,5 +1,6 @@
 ---
 cname: nisuru-2
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: にする
+
 group: to-decide-on
 
 ja: にする
+
 hg: にする
+
 rm: nisuru-2
 
 zh: null
+
 pn: undefined
 
 en: To decide on, to choose

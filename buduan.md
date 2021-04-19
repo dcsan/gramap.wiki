@@ -1,5 +1,6 @@
 ---
 cname: buduan
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - buting
 
 lang: zh
+
 level: 2
+
 regex: 不断
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 不断
+
 pn: bùduàn
 
 en: continuously

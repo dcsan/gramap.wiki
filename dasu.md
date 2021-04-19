@@ -1,5 +1,6 @@
 ---
 cname: dasu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: 出す
+
 group: begin-to
 
 ja: 〜出す
+
 hg: 〜だす
+
 rm: dasu
 
 zh: null
+
 pn: undefined
 
 en: begin to

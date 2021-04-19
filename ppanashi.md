@@ -1,5 +1,6 @@
 ---
 cname: ppanashi
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: っぱなし (.*っ放し)
+
 group: keep-doing
 
 ja: 〜っぱなし (〜っ放し)
+
 hg: 〜っぱなし
+
 rm: ppanashi
 
 zh: null
+
 pn: undefined
 
 en: Keep -ing / To leave -

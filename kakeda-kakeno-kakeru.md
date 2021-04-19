@@ -1,5 +1,6 @@
 ---
 cname: kakeda-kakeno-kakeru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: かけだ・かけの・かける
+
 group: in-the-middle-of-not-yet-finished-v-ing
 
 ja: かけだ・かけの・かける
+
 hg: かけだ・かけの・かける
+
 rm: kakeda; kakeno; kakeru
 
 zh: null
+
 pn: undefined
 
 en: in the middle of; not yet finished V-ing

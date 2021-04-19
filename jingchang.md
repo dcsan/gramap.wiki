@@ -1,5 +1,6 @@
 ---
 cname: jingchang
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - tongchang
 
 lang: zh
+
 level: 2
+
 regex: 经常
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 经常
+
 pn: jīnɡ chánɡ
 
 en: always

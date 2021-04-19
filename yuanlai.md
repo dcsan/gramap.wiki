@@ -1,5 +1,6 @@
 ---
 cname: yuanlai
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - yuelaiyue
 
 lang: zh
+
 level: 4
+
 regex: 原来
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 原来
+
 pn: yuánlái
 
 en: originally / all along

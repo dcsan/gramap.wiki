@@ -1,5 +1,6 @@
 ---
 cname: futo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: ふと
+
 group: suddenly-by-coincidence
 
 ja: ふと
+
 hg: ふと
+
 rm: futo
 
 zh: null
+
 pn: undefined
 
 en: suddenly, by coincidence

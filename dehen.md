@@ -1,5 +1,6 @@
 ---
 cname: dehen
+
 type: gram
 
 tags:
@@ -14,15 +15,21 @@ related:
 - de-nouns
 
 lang: zh
+
 level: 4
+
 regex: 得很
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 得很
+
 pn: dehěn
 
 en: Adjectival complement

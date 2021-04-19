@@ -1,5 +1,6 @@
 ---
 cname: sukoshi
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 4
+
 regex: 少し
+
 group: a-bit
 
 ja: 少し
+
 hg: すこし
+
 rm: sukoshi
 
 zh: null
+
 pn: undefined
 
 en: a bit

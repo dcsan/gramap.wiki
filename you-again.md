@@ -1,5 +1,6 @@
 ---
 cname: you-again
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - zai-again
 
 lang: zh
+
 level: 1
+
 regex: 又
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 又
+
 pn: yòu
 
 en: again

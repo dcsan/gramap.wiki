@@ -1,5 +1,6 @@
 ---
 cname: womotoni
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: をもとに
+
 group: on-basis-of
 
 ja: をもとに
+
 hg: をもとに
+
 rm: womotoni
 
 zh: null
+
 pn: undefined
 
 en: on basis of

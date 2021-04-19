@@ -1,5 +1,6 @@
 ---
 cname: hoshii
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: が欲しい
+
 group: n-to-want-something-desirative
 
 ja: が欲しい
+
 hg: がほしい
+
 rm: hoshii
 
 zh: null
+
 pn: undefined
 
 en: N, to want something (desirative)

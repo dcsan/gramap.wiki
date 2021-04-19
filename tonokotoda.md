@@ -1,5 +1,6 @@
 ---
 cname: tonokotoda
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: とのこと
+
 group: according-to
 
 ja: とのこと
+
 hg: とのこと
+
 rm: tonokotoda
 
 zh: null
+
 pn: undefined
 
 en: according to

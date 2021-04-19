@@ -1,5 +1,6 @@
 ---
 cname: kanqilai
+
 type: gram
 
 tags:
@@ -14,15 +15,21 @@ related:
 - ting-shuo
 
 lang: zh
+
 level: 2
+
 regex: 看起来
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 看起来
+
 pn: kanqilai
 
 en: it looks like

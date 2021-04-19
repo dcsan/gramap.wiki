@@ -1,5 +1,6 @@
 ---
 cname: kanogotoku
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: かのごとく
+
 group: as-if
 
 ja: かのごとく
+
 hg: かのごとく
+
 rm: kanogotoku
 
 zh: null
+
 pn: undefined
 
 en: as if

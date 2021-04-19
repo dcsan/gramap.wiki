@@ -1,5 +1,6 @@
 ---
 cname: nazenara
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: なぜなら
+
 group: because-a-reason
 
 ja: なぜなら
+
 hg: なぜなら
+
 rm: nazenara
 
 zh: null
+
 pn: undefined
 
 en: because: a reason for or to do (x).

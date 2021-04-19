@@ -1,5 +1,6 @@
 ---
 cname: against-all-odds
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: en
+
 level: 2
+
 regex: overcome all difficulties
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 排除万难
+
 pn: pái chú wàn nán
 
 en: overcome all difficulties

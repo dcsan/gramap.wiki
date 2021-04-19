@@ -1,5 +1,6 @@
 ---
 cname: dai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: だい
+
 group: for-casual-questions
 
 ja: 〜だい
+
 hg: 〜だい
+
 rm: dai
 
 zh: null
+
 pn: undefined
 
 en: ? (for casual questions)

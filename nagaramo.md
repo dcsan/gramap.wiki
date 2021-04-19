@@ -1,5 +1,6 @@
 ---
 cname: nagaramo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: ながらも
+
 group: notwithstanding
 
 ja: ながらも
+
 hg: ながらも
+
 rm: nagaramo
 
 zh: null
+
 pn: undefined
 
 en: Notwithstanding, even while, even though, as she was

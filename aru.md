@@ -1,5 +1,6 @@
 ---
 cname: aru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 4
+
 regex: 有る
+
 group: is
 
 ja: 有る
+
 hg: ある
+
 rm: aru
 
 zh: null
+
 pn: undefined
 
 en: is

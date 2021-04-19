@@ -1,5 +1,6 @@
 ---
 cname: duo-so
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - zheme
 
 lang: zh
+
 level: 2
+
 regex: 多
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 多
+
 pn: duō
 
 en: so

@@ -1,5 +1,6 @@
 ---
 cname: dakarakoso
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: だからこそ
+
 group: especially-because-of
 
 ja: だからこそ
+
 hg: だからこそ
+
 rm: dakarakoso
 
 zh: null
+
 pn: undefined
 
 en: especially because of

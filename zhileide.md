@@ -1,5 +1,6 @@
 ---
 cname: zhileide
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - shenme-de
 
 lang: zh
+
 level: 2
+
 regex: 之类的
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 之类的
+
 pn: zhīlèide
 
 en: stuff like that

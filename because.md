@@ -1,5 +1,6 @@
 ---
 cname: because
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - yinwei
 
 lang: en
+
 level: 2
+
 regex: Because
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 因为
+
 pn: yin̄weì
 
 en: Because

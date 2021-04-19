@@ -1,5 +1,6 @@
 ---
 cname: leyidianer
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - tai
 
 lang: zh
+
 level: 4
+
 regex: 了一点儿
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 了一点儿
+
 pn: le yīdiǎner
 
 en: a bit too

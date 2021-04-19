@@ -1,5 +1,6 @@
 ---
 cname: haishi
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: haishi
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: haishi
+
 pn: haishi
 
 en: haishi

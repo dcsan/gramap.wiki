@@ -1,5 +1,6 @@
 ---
 cname: vaguely
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 4
+
 regex: なんとなく
+
 group: vaguely-somehow
 
 ja: なんとなく
+
 hg: なんとなく
+
 rm: Vaguely
 
 zh: null
+
 pn: undefined
 
 en: Vaguely, somehow

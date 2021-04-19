@@ -1,5 +1,6 @@
 ---
 cname: passive
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: れる・.*られる
+
 group: passive-verb-ending
 
 ja: 〜れる・〜られる
+
 hg: 〜れる・〜られる
+
 rm: passive
 
 zh: null
+
 pn: undefined
 
 en: passive verb ending

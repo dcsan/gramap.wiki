@@ -1,5 +1,6 @@
 ---
 cname: yodianr
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 有点儿
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 有点儿
+
 pn: yodianr
 
 en: a bit

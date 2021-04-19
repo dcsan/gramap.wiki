@@ -1,5 +1,6 @@
 ---
 cname: sick
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: sick
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: sick
+
 pn: sick
 
 en: sick

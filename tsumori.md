@@ -1,5 +1,6 @@
 ---
 cname: tsumori
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 4
+
 regex: つもり (積もり・積り)
+
 group: intention
 
 ja: つもり (積もり・積り)
+
 hg: つもり
+
 rm: tsumori
 
 zh: null
+
 pn: undefined
 
 en: One's intention; conviction; belief

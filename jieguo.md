@@ -1,5 +1,6 @@
 ---
 cname: jieguo
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 3
+
 regex: 结果
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 结果
+
 pn: jieguo
 
 en: as a result

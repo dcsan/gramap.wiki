@@ -1,5 +1,6 @@
 ---
 cname: nichigainai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: に違いない
+
 group: no-mistake-definitely
 
 ja: に違いない
+
 hg: にちがいない
+
 rm: nichigainai
 
 zh: null
+
 pn: undefined
 
 en: no mistake...definitely

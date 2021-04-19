@@ -1,5 +1,6 @@
 ---
 cname: seizei
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: せいぜい (精精)
+
 group: my-utmost-at-most
 
 ja: せいぜい (精精)
+
 hg: せいぜい
+
 rm: seizei
 
 zh: null
+
 pn: undefined
 
 en: my utmost, at most

@@ -1,5 +1,6 @@
 ---
 cname: yiyang
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - haoxiang
 
 lang: zh
+
 level: 2
+
 regex: 一样
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 一样
+
 pn: yīyàng
 
 en: same as

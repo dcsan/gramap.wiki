@@ -1,5 +1,6 @@
 ---
 cname: tossani
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: とっさに
+
 group: to-reflexively-react
 
 ja: とっさに
+
 hg: とっさに
+
 rm: tossani
 
 zh: null
+
 pn: undefined
 
 en: To reflexively react; an unconscious movement.

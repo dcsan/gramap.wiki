@@ -1,5 +1,6 @@
 ---
 cname: meiyou-name
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: 没有那
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 没有那
+
 pn: méiyǒu nàme
 
 en: not as much as ...

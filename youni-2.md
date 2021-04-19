@@ -1,5 +1,6 @@
 ---
 cname: youni-2
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ように
+
 group: became
 
 ja: ように
+
 hg: ように
+
 rm: youni-2
 
 zh: null
+
 pn: undefined
 
 en: became

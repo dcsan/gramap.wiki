@@ -1,5 +1,6 @@
 ---
 cname: niyoruto
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: によると
+
 group: according-to
 
 ja: によると
+
 hg: によると
+
 rm: niyoruto
 
 zh: null
+
 pn: undefined
 
 en: according to

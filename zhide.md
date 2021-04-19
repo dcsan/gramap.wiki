@@ -1,5 +1,6 @@
 ---
 cname: zhide
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 4
+
 regex: 值得
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 值得
+
 pn: zhíde
 
 en: to be worth

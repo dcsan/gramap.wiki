@@ -1,5 +1,6 @@
 ---
 cname: otya-wo-nigosu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: お茶を濁す
+
 group: to-avoid-giving-a-direct-answer
 
 ja: お茶を濁す
+
 hg: おちゃをにごす
+
 rm: otya wo nigosu
 
 zh: null
+
 pn: undefined
 
 en: to avoid giving a direct answer

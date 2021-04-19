@@ -1,5 +1,6 @@
 ---
 cname: dearou
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: であろう
+
 group: i-guess-probably
 
 ja: であろう
+
 hg: であろう
+
 rm: dearou
 
 zh: null
+
 pn: undefined
 
 en: I guess / probably

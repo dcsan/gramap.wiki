@@ -1,5 +1,6 @@
 ---
 cname: naidehairarenai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ないではいられない
+
 group: cannot-help-but-cannot-stop-doing
 
 ja: ないではいられない
+
 hg: ないではいられない
+
 rm: naidehairarenai
 
 zh: null
+
 pn: undefined
 
 en: cannot help but, cannot stop doing

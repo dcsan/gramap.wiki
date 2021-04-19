@@ -1,5 +1,6 @@
 ---
 cname: kakeda
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: かけだ
+
 group: in-the-middle-of-something
 
 ja: かけだ
+
 hg: かけだ
+
 rm: kakeda
 
 zh: null
+
 pn: undefined
 
 en: in the middle of something

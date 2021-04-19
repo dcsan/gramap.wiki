@@ -1,5 +1,6 @@
 ---
 cname: jinguan-free
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - jinguan
 
 lang: zh
+
 level: undefined
+
 regex: 尽管
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 尽管
+
 pn: jǐnguǎn
 
 en: dont hesitate

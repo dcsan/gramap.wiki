@@ -1,5 +1,6 @@
 ---
 cname: nikakawaru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: に関わる
+
 group: brings-about
 
 ja: に関わる
+
 hg: にかかわる
+
 rm: nikakawaru
 
 zh: null
+
 pn: undefined
 
 en: Brings about an effect on; relates to; a matter of

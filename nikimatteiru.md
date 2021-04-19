@@ -1,5 +1,6 @@
 ---
 cname: nikimatteiru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: にきまっている
+
 group: its-been-decided
 
 ja: にきまっている
+
 hg: にきまっている
+
 rm: nikimatteiru
 
 zh: null
+
 pn: undefined
 
 en: (It's been) decided; expected; definitely

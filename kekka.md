@@ -1,5 +1,6 @@
 ---
 cname: kekka
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 結果
+
 group: as-a-result-of
 
 ja: 結果
+
 hg: けっか
+
 rm: kekka
 
 zh: null
+
 pn: undefined
 
 en: as a result of

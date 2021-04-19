@@ -1,5 +1,6 @@
 ---
 cname: sanagara
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: さながら
+
 group: just-like
 
 ja: さながら
+
 hg: さながら
+
 rm: sanagara
 
 zh: null
+
 pn: undefined
 
 en: Just like

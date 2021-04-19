@@ -1,5 +1,6 @@
 ---
 cname: fuu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 風
+
 group: style
 
 ja: 風
+
 hg: ふう
+
 rm: fuu
 
 zh: null
+
 pn: undefined
 
 en: Style

@@ -1,5 +1,6 @@
 ---
 cname: temiru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: て形+みる (て見る)
+
 group: to-try-out
 
 ja: て形+みる (て見る)
+
 hg: てみる
+
 rm: temiru
 
 zh: null
+
 pn: undefined
 
 en: to try (out)

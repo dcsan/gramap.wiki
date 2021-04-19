@@ -1,5 +1,6 @@
 ---
 cname: take-it-easy
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: en
+
 level: 2
+
 regex: relax
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 放松
+
 pn: fàngsōng
 
 en: relax

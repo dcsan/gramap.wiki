@@ -1,5 +1,6 @@
 ---
 cname: kadouka
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: かどうか
+
 group: whether-if
 
 ja: かどうか
+
 hg: かどうか
+
 rm: kadouka
 
 zh: null
+
 pn: undefined
 
 en: whether, if

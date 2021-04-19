@@ -1,5 +1,6 @@
 ---
 cname: dakeatte
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: だけあって
+
 group: because-as-expected
 
 ja: だけあって
+
 hg: だけあって
+
 rm: dakeatte
 
 zh: null
+
 pn: undefined
 
 en: because / as expected

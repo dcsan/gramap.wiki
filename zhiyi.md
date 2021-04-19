@@ -1,5 +1,6 @@
 ---
 cname: zhiyi
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 之一
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 之一
+
 pn: zhīyī
 
 en: one of the...

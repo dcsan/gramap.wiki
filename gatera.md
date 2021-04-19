@@ -1,5 +1,6 @@
 ---
 cname: gatera
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: がてら
+
 group: while-doing
 
 ja: がてら
+
 hg: がてら
+
 rm: gatera
 
 zh: null
+
 pn: undefined
 
 en: while doing something

@@ -1,5 +1,6 @@
 ---
 cname: wakeganai-wakehanai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: わけがない、わけはない
+
 group: no-reason-why
 
 ja: わけがない、わけはない
+
 hg: わけがない、わけはない
+
 rm: wakeganai, wakehanai
 
 zh: null
+
 pn: undefined
 
 en: There is no reason (as to) why 〜; It is impossible (for) 〜; cannot

@@ -1,5 +1,6 @@
 ---
 cname: i-have-been-doing
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: en
+
 level: 3
+
 regex: I have been doing something.
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 我一直在......
+
 pn: wǒ yī zhí zài......
 
 en: I have been doing something.

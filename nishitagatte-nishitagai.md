@@ -1,5 +1,6 @@
 ---
 cname: nishitagatte-nishitagai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: に従って; に従い
+
 group: accordance-with
 
 ja: に従って; に従い
+
 hg: にしたがって; にしたがい
+
 rm: nishitagatte; nishitagai
 
 zh: null
+
 pn: undefined
 
 en: following; in accordance with; as 〜, accordingly; in proportion to

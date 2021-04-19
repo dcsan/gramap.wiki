@@ -1,5 +1,6 @@
 ---
 cname: nitsuke
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: につけ
+
 group: each-time
 
 ja: 〜につけ
+
 hg: 〜につけ
+
 rm: nitsuke
 
 zh: null
+
 pn: undefined
 
 en: each time, whenever, either way

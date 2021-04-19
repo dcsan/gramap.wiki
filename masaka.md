@@ -1,5 +1,6 @@
 ---
 cname: masaka
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: まさか
+
 group: incredible
 
 ja: まさか
+
 hg: まさか
+
 rm: masaka
 
 zh: null
+
 pn: undefined
 
 en: incredible!

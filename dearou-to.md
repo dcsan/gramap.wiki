@@ -1,5 +1,6 @@
 ---
 cname: dearou-to
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: であろうと
+
 group: no-matter-what-how
 
 ja: であろうと
+
 hg: であろうと
+
 rm: dearou to
 
 zh: null
+
 pn: undefined
 
 en: no matter what / how

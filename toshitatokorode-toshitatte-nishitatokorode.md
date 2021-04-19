@@ -1,5 +1,6 @@
 ---
 cname: toshitatokorode-toshitatte-nishitatokorode
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: -としたところで, -としたって, -にしたところで
+
 group: even-if-though
 
 ja: -としたところで, -としたって, -にしたところで
+
 hg: -としたところで, -としたって, -にしたところで
+
 rm: toshitatokorode toshitatte nishitatokorode
 
 zh: null
+
 pn: undefined
 
 en: even if, though

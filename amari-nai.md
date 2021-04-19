@@ -1,5 +1,6 @@
 ---
 cname: amari-nai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: あまり
+
 group: not-very-not-much
 
 ja: あまり
+
 hg: あまり〜ない
+
 rm: amari-nai
 
 zh: null
+
 pn: undefined
 
 en: not very, not much

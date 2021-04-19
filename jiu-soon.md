@@ -1,5 +1,6 @@
 ---
 cname: jiu-soon
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - jiu-just
 
 lang: zh
+
 level: 3
+
 regex: 就
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 就
+
 pn: jiu
 
 en: soon

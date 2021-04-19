@@ -1,5 +1,6 @@
 ---
 cname: koreijyou-ba
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: これ以上.*ば
+
 group: if-any-more-than-this
 
 ja: これ以上〜ば
+
 hg: これいじょう〜ば
+
 rm: koreijyou-ba
 
 zh: null
+
 pn: undefined
 
 en: if - any more than this

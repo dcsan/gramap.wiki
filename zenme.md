@@ -1,5 +1,6 @@
 ---
 cname: zenme
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 1
+
 regex: 怎么
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 怎么
+
 pn: zěnme
 
 en: how

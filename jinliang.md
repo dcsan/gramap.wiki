@@ -1,5 +1,6 @@
 ---
 cname: jinliang
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - zui
 
 lang: zh
+
 level: 4
+
 regex: 尽量
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 尽量
+
 pn: jinliang
 
 en: as ~ as possible

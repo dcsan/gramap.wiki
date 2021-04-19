@@ -1,5 +1,6 @@
 ---
 cname: bei
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - rang-passive
 
 lang: zh
+
 level: 1
+
 regex: 被
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 被
+
 pn: bèi
 
 en: by...

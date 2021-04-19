@@ -1,5 +1,6 @@
 ---
 cname: beki
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: べき
+
 group: should-do
 
 ja: べき
+
 hg: べき
+
 rm: beki
 
 zh: null
+
 pn: undefined
 
 en: should do

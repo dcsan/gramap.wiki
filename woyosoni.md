@@ -1,5 +1,6 @@
 ---
 cname: woyosoni
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: をよそに (を余所に)
+
 group: without-consideration-for-despite-without-thinking
 
 ja: 〜をよそに (を余所に)
+
 hg: 〜をよそに
+
 rm: woyosoni
 
 zh: null
+
 pn: undefined
 
 en: Without consideration for... / Despite... / Without thinking...

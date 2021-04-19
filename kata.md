@@ -1,5 +1,6 @@
 ---
 cname: kata
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: -方
+
 group: way-to-do
 
 ja: -方
+
 hg: -かた
+
 rm: kata
 
 zh: null
+
 pn: undefined
 
 en: way to do

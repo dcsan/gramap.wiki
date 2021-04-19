@@ -1,5 +1,6 @@
 ---
 cname: kototote
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: こととて
+
 group: explains-the-cause
 
 ja: こととて
+
 hg: こととて
+
 rm: kototote
 
 zh: null
+
 pn: undefined
 
 en: because/since - explains the cause or gives a reason for

@@ -1,5 +1,6 @@
 ---
 cname: yao-goingto
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - hui-will
 
 lang: zh
+
 level: 1
+
 regex: 要.*了
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 要...了
+
 pn: yao-le
 
 en: be going to

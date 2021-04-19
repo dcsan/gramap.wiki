@@ -1,5 +1,6 @@
 ---
 cname: tabi-tabi-ni
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: たび、たびに
+
 group: each-time
 
 ja: たび、たびに
+
 hg: たび、たびに
+
 rm: tabi, tabi ni
 
 zh: null
+
 pn: undefined
 
 en: each time, every time whenever

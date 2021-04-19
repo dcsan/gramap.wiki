@@ -1,5 +1,6 @@
 ---
 cname: hou
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - houlai
 
 lang: zh
+
 level: undefined
+
 regex: 后
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 后
+
 pn: hòu
 
 en: after

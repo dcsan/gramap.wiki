@@ -1,5 +1,6 @@
 ---
 cname: wo-kinjienai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: を禁じを得無い
+
 group: cannot-help-feeling
 
 ja: を禁じを得無い
+
 hg: をきんじえない
+
 rm: wo kinjienai
 
 zh: null
+
 pn: undefined
 
 en: can't help feeling

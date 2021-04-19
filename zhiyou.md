@@ -1,5 +1,6 @@
 ---
 cname: zhiyou
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: 只有
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 只有
+
 pn: zhǐyǒu
 
 en: only

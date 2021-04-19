@@ -1,5 +1,6 @@
 ---
 cname: hodo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 程
+
 group: the-more-the-more-as-along-with
 
 ja: 〜程
+
 hg: 〜ほど
+
 rm: hodo
 
 zh: null
+
 pn: undefined
 
 en: the more... the more... as along with

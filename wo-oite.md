@@ -1,5 +1,6 @@
 ---
 cname: wo-oite
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: をおいて (を措いて)
+
 group: leaving-that-aside
 
 ja: 〜をおいて (を措いて)
+
 hg: 〜をおいて
+
 rm: wo oite
 
 zh: null
+
 pn: undefined
 
 en: apart from/leaving aside

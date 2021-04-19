@@ -1,5 +1,6 @@
 ---
 cname: nanode
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: なので
+
 group: since
 
 ja: なので
+
 hg: なので
+
 rm: nanode
 
 zh: null
+
 pn: undefined
 
 en: since

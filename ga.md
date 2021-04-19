@@ -1,5 +1,6 @@
 ---
 cname: ga
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 4
+
 regex: が
+
 group: subject-marker
 
 ja: 〜が
+
 hg: 〜が
+
 rm: ga
 
 zh: null
+
 pn: undefined
 
 en: (subject marker)

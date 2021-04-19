@@ -1,5 +1,6 @@
 ---
 cname: hitori-dakedenaku-hitori-nominarazu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: ひとり.*だけでなく, ひとり.*のみならず
+
 group: not-only-a-but-also-b
 
 ja: ひとり〜だけでなく, ひとり〜のみならず
+
 hg: ひとり〜だけでなく, ひとり〜のみならず
+
 rm: hitori-dakedenaku,hitori-nominarazu
 
 zh: null
+
 pn: undefined
 
 en: not only (A) but also (B)

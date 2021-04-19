@@ -1,5 +1,6 @@
 ---
 cname: than
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - undefined
 
 lang: en
+
 level: 1
+
 regex: than
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 比
+
 pn: bi
 
 en: than

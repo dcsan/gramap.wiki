@@ -1,5 +1,6 @@
 ---
 cname: liang
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - er-number
 
 lang: zh
+
 level: 1
+
 regex: 两
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 两
+
 pn: liǎng
 
 en: two of something/both

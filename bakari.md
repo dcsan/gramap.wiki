@@ -1,5 +1,6 @@
 ---
 cname: bakari
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: ばかり
+
 group: just-nothing-but
 
 ja: ばかり
+
 hg: ばかり
+
 rm: bakari
 
 zh: null
+
 pn: undefined
 
 en: just / nothing but

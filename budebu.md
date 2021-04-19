@@ -1,5 +1,6 @@
 ---
 cname: budebu
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - yingai
 
 lang: zh
+
 level: 3
+
 regex: 不得不
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 不得不
+
 pn: bùdébù
 
 en: no other choice but to

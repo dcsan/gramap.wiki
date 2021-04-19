@@ -1,5 +1,6 @@
 ---
 cname: henshao
+
 type: gram
 
 tags:
@@ -14,15 +15,21 @@ related:
 - ouer
 
 lang: zh
+
 level: 3
+
 regex: 很少
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 很少
+
 pn: hěn shǎo
 
 en: rarely

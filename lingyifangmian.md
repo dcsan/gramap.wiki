@@ -1,5 +1,6 @@
 ---
 cname: lingyifangmian
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: 另一方面
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 另一方面
+
 pn: lìng​yī​fāng​miàn
 
 en: on the one hand

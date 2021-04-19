@@ -1,5 +1,6 @@
 ---
 cname: tokitara
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ときたら
+
 group: when-it-comes-to-neg-sense
 
 ja: ときたら
+
 hg: ときたら
+
 rm: tokitara
 
 zh: null
+
 pn: undefined
 
 en: when it comes to- (neg. sense)

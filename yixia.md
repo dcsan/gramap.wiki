@@ -1,5 +1,6 @@
 ---
 cname: yixia
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 一下
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 一下
+
 pn: yīxià
 
 en: briefly

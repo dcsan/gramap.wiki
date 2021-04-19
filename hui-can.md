@@ -1,5 +1,6 @@
 ---
 cname: hui-can
+
 type: gram
 
 tags:
@@ -14,15 +15,21 @@ related:
 - keyi
 
 lang: zh
+
 level: 2
+
 regex: 会
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 会
+
 pn: hui
 
 en: can

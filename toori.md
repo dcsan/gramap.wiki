@@ -1,5 +1,6 @@
 ---
 cname: toori
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 通り
+
 group: in-that-way
 
 ja: 通り
+
 hg: とおり
+
 rm: toori
 
 zh: null
+
 pn: undefined
 
 en: in that way

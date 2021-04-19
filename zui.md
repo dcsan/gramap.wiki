@@ -1,5 +1,6 @@
 ---
 cname: zui
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - geng
 
 lang: zh
+
 level: 2
+
 regex: 最
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 最
+
 pn: zuì
 
 en: most

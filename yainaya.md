@@ -1,5 +1,6 @@
 ---
 cname: yainaya
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: や否や
+
 group: just-as-soon-as
 
 ja: や否や
+
 hg: やいなや
+
 rm: yainaya
 
 zh: null
+
 pn: undefined
 
 en: just as soon as

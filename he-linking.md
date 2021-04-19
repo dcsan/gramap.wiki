@@ -1,5 +1,6 @@
 ---
 cname: he-linking
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 4
+
 regex: 和
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 和
+
 pn: hé
 
 en: and

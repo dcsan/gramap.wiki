@@ -1,5 +1,6 @@
 ---
 cname: rashite
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: からして
+
 group: starting-from
 
 ja: 〜からして
+
 hg: 〜からして
+
 rm: rashite
 
 zh: null
+
 pn: undefined
 
 en: starting from

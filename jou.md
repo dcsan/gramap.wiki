@@ -1,5 +1,6 @@
 ---
 cname: jou
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 上
+
 group: point-of-view
 
 ja: 上
+
 hg: じょう
+
 rm: jou
 
 zh: null
+
 pn: undefined
 
 en: point of view

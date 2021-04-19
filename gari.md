@@ -1,5 +1,6 @@
 ---
 cname: gari
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: がり
+
 group: vm-tend-to
 
 ja: がり
+
 hg: がり
+
 rm: gari
 
 zh: null
+
 pn: undefined
 
 en: Vm, tend to, sensitive to

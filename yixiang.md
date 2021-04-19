@@ -1,5 +1,6 @@
 ---
 cname: yixiang
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - zicong
 
 lang: zh
+
 level: 4
+
 regex: 一向
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 一向
+
 pn: yīxiàng
 
 en: since the beginning

@@ -1,5 +1,6 @@
 ---
 cname: nakushite
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: なくして
+
 group: if-it-wasnt-for
 
 ja: なくして
+
 hg: なくして
+
 rm: nakushite
 
 zh: null
+
 pn: undefined
 
 en: If it wasn't for...

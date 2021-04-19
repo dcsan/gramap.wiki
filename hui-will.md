@@ -1,5 +1,6 @@
 ---
 cname: hui-will
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - hui-can
 
 lang: zh
+
 level: 1
+
 regex: 会
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 会
+
 pn: hui
 
 en: will

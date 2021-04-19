@@ -1,5 +1,6 @@
 ---
 cname: sekkaku
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: せっかく
+
 group: with-effort
 
 ja: せっかく
+
 hg: せっかく
+
 rm: sekkaku
 
 zh: null
+
 pn: undefined
 
 en: with effort

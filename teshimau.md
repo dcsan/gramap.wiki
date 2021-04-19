@@ -1,5 +1,6 @@
 ---
 cname: teshimau
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: て形+しまう (て仕舞う・て終う・て了う)
+
 group: end-up
 
 ja: て形+しまう (て仕舞う・て終う・て了う)
+
 hg: てしまう
+
 rm: teshimau
 
 zh: null
+
 pn: undefined
 
 en: wind up ____ing, end up ___ing, finish ____ing

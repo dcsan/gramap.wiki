@@ -1,5 +1,6 @@
 ---
 cname: keredomo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 4
+
 regex: けれども
+
 group: but-however
 
 ja: けれども
+
 hg: けれども
+
 rm: keredomo
 
 zh: null
+
 pn: undefined
 
 en: but / however

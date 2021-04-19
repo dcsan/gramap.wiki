@@ -1,5 +1,6 @@
 ---
 cname: nisoutousuru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: に相当する
+
 group: equivalent
 
 ja: に相当する
+
 hg: にそうとうする
+
 rm: nisoutousuru
 
 zh: null
+
 pn: undefined
 
 en: equivalent

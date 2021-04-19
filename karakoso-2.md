@@ -1,5 +1,6 @@
 ---
 cname: karakoso-2
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: からこそ
+
 group: especially-because-non-intuitive-nuance
 
 ja: 〜からこそ
+
 hg: 〜からこそ
+
 rm: karakoso-2
 
 zh: null
+
 pn: undefined
 
 en: especially because (non-intuitive nuance)

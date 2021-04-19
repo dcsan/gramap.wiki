@@ -1,5 +1,6 @@
 ---
 cname: soreni
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: それに
+
 group: moreover-and-what-s-more
 
 ja: それに
+
 hg: それに
+
 rm: soreni
 
 zh: null
+
 pn: undefined
 
 en: moreover, and what's more

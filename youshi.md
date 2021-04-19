@@ -1,5 +1,6 @@
 ---
 cname: youshi
+
 type: gram
 
 tags:
@@ -14,15 +15,21 @@ related:
 - yizhi
 
 lang: zh
+
 level: 3
+
 regex: 有时
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 有时
+
 pn: yǒushí
 
 en: sometimes

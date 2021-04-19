@@ -1,5 +1,6 @@
 ---
 cname: xiang-jiu
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - xiang
 
 lang: zh
+
 level: 2
+
 regex: 想.*就.*
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 想...就...
+
 pn: xiǎng...jiù...
 
 en: to do something as one pleases

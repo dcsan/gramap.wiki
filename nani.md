@@ -1,5 +1,6 @@
 ---
 cname: nani
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 4
+
 regex: 何
+
 group: what
 
 ja: 何
+
 hg: なに
+
 rm: nani
 
 zh: null
+
 pn: undefined
 
 en: What

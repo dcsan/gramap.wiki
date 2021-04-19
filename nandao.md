@@ -1,5 +1,6 @@
 ---
 cname: nandao
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - ma-question
 
 lang: zh
+
 level: 4
+
 regex: 难道
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 难道
+
 pn: nándào
 
 en: Rhetorical questions

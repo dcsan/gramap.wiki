@@ -1,5 +1,6 @@
 ---
 cname: ba-particle
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 吧
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 吧
+
 pn: ba
 
 en: Softening speech

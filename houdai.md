@@ -1,5 +1,6 @@
 ---
 cname: houdai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: 放題
+
 group: all-you-can
 
 ja: 〜放題
+
 hg: 〜ほうだい
+
 rm: houdai
 
 zh: null
+
 pn: undefined
 
 en: all you can

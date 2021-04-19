@@ -1,5 +1,6 @@
 ---
 cname: darake
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: だらけ
+
 group: covered-with
 
 ja: だらけ
+
 hg: だらけ
+
 rm: darake
 
 zh: null
+
 pn: undefined
 
 en: covered with

@@ -1,5 +1,6 @@
 ---
 cname: jizhe
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 3
+
 regex: 急着
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 急着
+
 pn: jizhe
 
 en: Do in a hurry

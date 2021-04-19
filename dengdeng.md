@@ -1,5 +1,6 @@
 ---
 cname: dengdeng
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 1
+
 regex: 等等
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 等等
+
 pn: děng děng
 
 en: etc.

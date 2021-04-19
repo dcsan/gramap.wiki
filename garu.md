@@ -1,5 +1,6 @@
 ---
 cname: garu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: がる
+
 group: so-seems-like
 
 ja: がる
+
 hg: がる
+
 rm: garu
 
 zh: null
+
 pn: undefined
 
 en: Ab -seems (of somebody else's emotions & desires)

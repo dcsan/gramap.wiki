@@ -1,5 +1,6 @@
 ---
 cname: zao-jiu
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - yijing-le
 
 lang: zh
+
 level: 2
+
 regex: 早就
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 早就
+
 pn: zao-jiu
 
 en: Already

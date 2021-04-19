@@ -1,5 +1,6 @@
 ---
 cname: niyotte
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: によって
+
 group: according-to
 
 ja: によって
+
 hg: によって
+
 rm: niyotte
 
 zh: null
+
 pn: undefined
 
 en: by; according to; due to; owing to; due to

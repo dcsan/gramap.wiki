@@ -1,5 +1,6 @@
 ---
 cname: jinguan
+
 type: gram
 
 tags:
@@ -12,21 +13,26 @@ related:
 - suiran-danshi
 
 lang: zh
+
 level: 4
+
 regex: 尽管
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 尽管
+
 pn: jǐnguǎn
 
 en: even though
 
 ---
-
 # 尽管 / jǐnguǎn / even though
 even though
 

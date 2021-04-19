@@ -1,5 +1,6 @@
 ---
 cname: mashite-hazuganai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: まして.*はずがない
+
 group: it-is-even-more-unlikely-that
 
 ja: まして〜はずがない
+
 hg: まして〜はずがない
+
 rm: mashite - hazuganai
 
 zh: null
+
 pn: undefined
 
 en: it is even more unlikely that 〜

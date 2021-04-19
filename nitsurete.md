@@ -1,5 +1,6 @@
 ---
 cname: nitsurete
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: につれて
+
 group: in-proportion-to
 
 ja: につれて
+
 hg: につれて
+
 rm: nitsurete
 
 zh: null
+
 pn: undefined
 
 en: as; in proportion to; with

@@ -1,5 +1,6 @@
 ---
 cname: tekuru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: て形+くる (て来る)
+
 group: vte-go-do-something-and-return
 
 ja: て形+くる (て来る)
+
 hg: てくる
+
 rm: tekuru
 
 zh: null
+
 pn: undefined
 
 en: Vte go, do something, and return

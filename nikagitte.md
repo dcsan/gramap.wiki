@@ -1,5 +1,6 @@
 ---
 cname: nikagitte
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: に限って
+
 group: especially
 
 ja: に限って
+
 hg: にかぎって
+
 rm: nikagitte
 
 zh: null
+
 pn: undefined
 
 en: of all the ... / especially / only / just

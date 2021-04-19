@@ -1,5 +1,6 @@
 ---
 cname: koso
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: こそ
+
 group: especially
 
 ja: 〜こそ
+
 hg: 〜こそ
+
 rm: koso
 
 zh: null
+
 pn: undefined
 
 en: this, especially (emphasis),very

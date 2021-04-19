@@ -1,5 +1,6 @@
 ---
 cname: nihitoshii
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: に等しい
+
 group: equivalent-to
 
 ja: に等しい
+
 hg: にひとしい
+
 rm: nihitoshii
 
 zh: null
+
 pn: undefined
 
 en: equivalent to

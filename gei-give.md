@@ -1,5 +1,6 @@
 ---
 cname: gei-give
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - gei-for
 
 lang: zh
+
 level: 2
+
 regex: 给
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 给
+
 pn: gěi
 
 en: give

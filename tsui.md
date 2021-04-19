@@ -1,5 +1,6 @@
 ---
 cname: tsui
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: つい
+
 group: without-thinking
 
 ja: つい
+
 hg: つい
+
 rm: tsui
 
 zh: null
+
 pn: undefined
 
 en: without thinking, despite myself

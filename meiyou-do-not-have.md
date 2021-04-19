@@ -1,5 +1,6 @@
 ---
 cname: meiyou-do-not-have
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - ma-question
 
 lang: zh
+
 level: 1
+
 regex: 没有
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 没有
+
 pn: méi yǒu
 
 en: do not have

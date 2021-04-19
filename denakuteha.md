@@ -1,5 +1,6 @@
 ---
 cname: denakuteha
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: でなくては
+
 group: if-not-then-noone
 
 ja: でなくては
+
 hg: でなくては
+
 rm: denakuteha
 
 zh: null
+
 pn: undefined
 
 en: if not.. then noone

@@ -1,5 +1,6 @@
 ---
 cname: ouer
+
 type: gram
 
 tags:
@@ -14,15 +15,21 @@ related:
 - youshi
 
 lang: zh
+
 level: 3
+
 regex: 偶尔
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 偶尔
+
 pn: ǒuěr
 
 en: occasionally

@@ -1,5 +1,6 @@
 ---
 cname: arieru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: あり得る
+
 group: is-possible
 
 ja: あり得る
+
 hg: ありえる
+
 rm: arieru
 
 zh: null
+
 pn: undefined
 
 en: is possible

@@ -1,5 +1,6 @@
 ---
 cname: ikanimo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: いかにも
+
 group: seems-but-is-not-indeed
 
 ja: いかにも
+
 hg: いかにも
+
 rm: ikanimo
 
 zh: null
+
 pn: undefined
 
 en: seems (but is not); indeed

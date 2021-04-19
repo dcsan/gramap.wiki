@@ -1,5 +1,6 @@
 ---
 cname: shenmede
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - dengdeng
 
 lang: zh
+
 level: 3
+
 regex: 什么的
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 什么的
+
 pn: shénme de
 
 en: etc.

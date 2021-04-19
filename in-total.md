@@ -1,5 +1,6 @@
 ---
 cname: in-total
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: en
+
 level: 2
+
 regex: altogether
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 一共
+
 pn: yi gong
 
 en: altogether

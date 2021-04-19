@@ -1,5 +1,6 @@
 ---
 cname: ke
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 4
+
 regex: 可
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 可
+
 pn: kě
 
 en: Emphatic adverb

@@ -1,5 +1,6 @@
 ---
 cname: womonotomosezuni
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: をものともせずに
+
 group: in-the-face-of-in-defiance-of-in-spite-of
 
 ja: 〜をものともせずに
+
 hg: 〜をものともせずに
+
 rm: womonotomosezuni
 
 zh: null
+
 pn: undefined
 
 en: In the face of, in defiance of, in spite of

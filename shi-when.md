@@ -1,5 +1,6 @@
 ---
 cname: shi-when
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - yibian-yibian
 
 lang: zh
+
 level: 2
+
 regex: 时
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: ...时
+
 pn: ...shí
 
 en: when/while

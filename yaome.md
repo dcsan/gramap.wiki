@@ -1,5 +1,6 @@
 ---
 cname: yaome
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 1
+
 regex: 要么
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 要么
+
 pn: yàome
 
 en: either...or...

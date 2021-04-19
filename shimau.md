@@ -1,5 +1,6 @@
 ---
 cname: shimau
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: しまう (仕舞う・終う・了う)
+
 group: vte-definitely-completely-often-to-ones-regret-do-v
 
 ja: しまう (仕舞う・終う・了う)
+
 hg: しまう
+
 rm: shimau
 
 zh: null
+
 pn: undefined
 
 en: Vte, (Definitely, completely [often to ones regret] do V)

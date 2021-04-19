@@ -1,5 +1,6 @@
 ---
 cname: verb-stem-tai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 4
+
 regex: たい
+
 group: i-want-to-verb
 
 ja: 〜たい
+
 hg: 〜たい
+
 rm: verb stem + tai
 
 zh: null
+
 pn: undefined
 
 en: I want to (verb)

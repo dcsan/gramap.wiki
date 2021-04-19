@@ -1,5 +1,6 @@
 ---
 cname: katawara
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: かたわら (傍ら)
+
 group: not-only-but-also
 
 ja: 〜かたわら (傍ら)
+
 hg: 〜かたわら
+
 rm: katawara
 
 zh: null
+
 pn: undefined
 
 en: not only, ...also (This expression is only used in writing)

@@ -1,5 +1,6 @@
 ---
 cname: shoukai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: 紹介
+
 group: tutorial
 
 ja: 紹介
+
 hg: しょうかい
+
 rm: shoukai
 
 zh: null
+
 pn: undefined
 
 en: tutorial

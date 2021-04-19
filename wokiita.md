@@ -1,5 +1,6 @@
 ---
 cname: wokiita
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: を聞いた
+
 group: i-heard
 
 ja: を聞いた
+
 hg: をきいた
+
 rm: wokiita
 
 zh: null
+
 pn: undefined
 
 en: I heard

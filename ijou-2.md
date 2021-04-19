@@ -1,5 +1,6 @@
 ---
 cname: ijou-2
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 以上
+
 group: exceeding-above
 
 ja: 以上
+
 hg: いじょう
+
 rm: ijou-2
 
 zh: null
+
 pn: undefined
 
 en: exceeding, above

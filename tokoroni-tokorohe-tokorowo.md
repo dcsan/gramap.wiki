@@ -1,5 +1,6 @@
 ---
 cname: tokoroni-tokorohe-tokorowo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ところに、ところへ、ところを
+
 group: just-when
 
 ja: ところに、ところへ、ところを
+
 hg: ところに、ところへ、ところを
+
 rm: tokoroni, tokorohe, tokorowo
 
 zh: null
+
 pn: undefined
 
 en: (Just) when

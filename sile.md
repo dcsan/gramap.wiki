@@ -1,5 +1,6 @@
 ---
 cname: sile
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - jile
 
 lang: zh
+
 level: 2
+
 regex: 死了
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 死了
+
 pn: sǐle
 
 en: ~ to death

@@ -1,5 +1,6 @@
 ---
 cname: toomou
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: 意向形と思う
+
 group: i-think-i-will-do
 
 ja: 意向形と思う
+
 hg: （しよう）とおもう
+
 rm: toomou
 
 zh: null
+
 pn: undefined
 
 en: I think I will (do)

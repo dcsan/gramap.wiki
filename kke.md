@@ -1,5 +1,6 @@
 ---
 cname: kke
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: っけ
+
 group: like
 
 ja: 〜っけ
+
 hg: 〜っけ
+
 rm: kke
 
 zh: null
+
 pn: undefined
 
 en: -?, like か

@@ -1,5 +1,6 @@
 ---
 cname: kurai-wanai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: くらい.*はない
+
 group: the-utmost
 
 ja: くらい〜はない
+
 hg: くらい〜はない
+
 rm: kurai.....wanai
 
 zh: null
+
 pn: undefined
 
 en: A is the most B thing. There is not a more B thing than A is.

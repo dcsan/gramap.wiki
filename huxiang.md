@@ -1,5 +1,6 @@
 ---
 cname: huxiang
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 3
+
 regex: 互相
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 互相
+
 pn: huxiang
 
 en: each other

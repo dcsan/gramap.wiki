@@ -1,5 +1,6 @@
 ---
 cname: yijing-le
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - le-duration
 
 lang: zh
+
 level: 2
+
 regex: 已经⋯⋯了
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 已经⋯⋯了
+
 pn: yǐjīng⋯⋯ le
 
 en: already

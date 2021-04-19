@@ -1,5 +1,6 @@
 ---
 cname: wo-kagiri-ni
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: を限りに
+
 group: some-continuing-activity-will-end
 
 ja: 〜を限りに
+
 hg: をかぎりに
+
 rm: wo kagiri ni
 
 zh: null
+
 pn: undefined
 
 en: with 〜, some continuing activity will end (or a prohibition on an activity will start)

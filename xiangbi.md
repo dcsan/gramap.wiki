@@ -1,5 +1,6 @@
 ---
 cname: xiangbi
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: xiangbi
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: xiangbi
+
 pn: xiangbi
 
 en: xiangbi

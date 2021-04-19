@@ -1,5 +1,6 @@
 ---
 cname: au
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: 合う
+
 group: together
 
 ja: 合う
+
 hg: あう
+
 rm: au
 
 zh: null
+
 pn: undefined
 
 en: together

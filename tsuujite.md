@@ -1,5 +1,6 @@
 ---
 cname: tsuujite
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 通じて
+
 group: through
 
 ja: 通じて
+
 hg: つうじて
+
 rm: tsuujite
 
 zh: null
+
 pn: undefined
 
 en: through, by

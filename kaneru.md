@@ -1,5 +1,6 @@
 ---
 cname: kaneru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 兼ねる
+
 group: hesitate-to
 
 ja: 兼ねる
+
 hg: かねる
+
 rm: kaneru
 
 zh: null
+
 pn: undefined
 
 en: hesitate to, cannot, hard to do

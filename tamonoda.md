@@ -1,5 +1,6 @@
 ---
 cname: tamonoda
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: たものだ
+
 group: used-to
 
 ja: たものだ
+
 hg: たものだ
+
 rm: tamonoda
 
 zh: null
+
 pn: undefined
 
 en: used to

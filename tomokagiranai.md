@@ -1,5 +1,6 @@
 ---
 cname: tomokagiranai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: とも限らない
+
 group: theres-a-chance-it-could-be
 
 ja: とも限らない
+
 hg: ともかぎらない
+
 rm: tomokagiranai
 
 zh: null
+
 pn: undefined
 
 en: there's a chance that, it could be that

@@ -1,5 +1,6 @@
 ---
 cname: self-introductions
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: 自我介绍
+
 group: undefined
 
 ja: 自己紹介
+
 hg: undefined
+
 rm: undefined
 
 zh: 自我介绍
+
 pn: zìwǒ jièshào
 
 en: self-introductions

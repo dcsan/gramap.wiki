@@ -1,5 +1,6 @@
 ---
 cname: semete
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: せめて
+
 group: at-least-at-most-a-small-thing
 
 ja: せめて
+
 hg: せめて
+
 rm: semete
 
 zh: null
+
 pn: undefined
 
 en: at least, at most a small thing

@@ -1,5 +1,6 @@
 ---
 cname: xiwang
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - yao-want
 
 lang: zh
+
 level: undefined
+
 regex: 希望
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 希望
+
 pn: xīwàng
 
 en: hope / wish

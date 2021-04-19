@@ -1,5 +1,6 @@
 ---
 cname: monodakara
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ものだから
+
 group: therefore-unavoidable
 
 ja: 〜ものだから
+
 hg: 〜ものだから
+
 rm: monodakara
 
 zh: null
+
 pn: undefined
 
 en: so, therefore (explaining something unavoidable)

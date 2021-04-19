@@ -1,5 +1,6 @@
 ---
 cname: mitai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: みたい
+
 group: looks-like
 
 ja: みたい
+
 hg: みたい
+
 rm: mitai
 
 zh: null
+
 pn: undefined
 
 en: looks like

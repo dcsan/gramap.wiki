@@ -1,5 +1,6 @@
 ---
 cname: what-really-want
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: en
+
 level: 3
+
 regex: what I really want is.*
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 真正想要
+
 pn: zhēnzhèng xiǎngyào
 
 en: what I really want is...

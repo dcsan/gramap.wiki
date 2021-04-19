@@ -1,5 +1,6 @@
 ---
 cname: oku
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: おく
+
 group: to-do-it-in-advance
 
 ja: おく
+
 hg: おく
+
 rm: oku
 
 zh: null
+
 pn: undefined
 
 en: to do it in advance OR to leave it in the current state expecting a later change

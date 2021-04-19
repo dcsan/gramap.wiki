@@ -1,5 +1,6 @@
 ---
 cname: tame
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: 為
+
 group: in-order-to-because-of-for
 
 ja: 為
+
 hg: ため
+
 rm: tame
 
 zh: null
+
 pn: undefined
 
 en: In order to, because of, for

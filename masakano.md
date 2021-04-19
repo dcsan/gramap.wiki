@@ -1,5 +1,6 @@
 ---
 cname: masakano
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: まさかの.*
+
 group: if-unexpectedly-there-is-anything
 
 ja: まさかの〜
+
 hg: まさかの〜
+
 rm: masakano
 
 zh: null
+
 pn: undefined
 
 en: If unexpectedly there is anything , 〜

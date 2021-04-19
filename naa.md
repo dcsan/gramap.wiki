@@ -1,5 +1,6 @@
 ---
 cname: naa
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: なあ、な.*、な
+
 group: adds-emphasis-ending
 
 ja: なあ、な〜、な
+
 hg: なあ、な〜、な
+
 rm: naa
 
 zh: null
+
 pn: undefined
 
 en: Adds emphasis - sentence ending particle; Emphasizes personal desires

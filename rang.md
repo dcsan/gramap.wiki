@@ -1,5 +1,6 @@
 ---
 cname: rang
+
 type: gram
 
 tags:
@@ -15,15 +16,21 @@ related:
 - gei-for
 
 lang: zh
+
 level: 3
+
 regex: 让
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 让
+
 pn: rang
 
 en: let

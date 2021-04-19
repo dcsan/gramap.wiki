@@ -1,5 +1,6 @@
 ---
 cname: gatai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: がたい
+
 group: vm-difficult-to
 
 ja: がたい
+
 hg: がたい
+
 rm: gatai
 
 zh: null
+
 pn: undefined
 
 en: Vm, - difficult to

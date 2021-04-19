@@ -1,5 +1,6 @@
 ---
 cname: kininaru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: 気になる
+
 group: worried-about
 
 ja: 気になる
+
 hg: きになる
+
 rm: kininaru
 
 zh: null
+
 pn: undefined
 
 en: thinking about, concerned about, worried about

@@ -1,5 +1,6 @@
 ---
 cname: naikotohanai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ないことは(も)ない
+
 group: it-isn-t-the-case-that-not-it-is-not-that-not
 
 ja: ないことは(も)ない
+
 hg: ないことは(も)ない
+
 rm: naikotohanai
 
 zh: null
+
 pn: undefined
 
 en: it isn't the case that 〜 not 〜; it is not that 〜 not 〜

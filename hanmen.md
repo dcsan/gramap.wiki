@@ -1,5 +1,6 @@
 ---
 cname: hanmen
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 反面
+
 group: on-the-other-hand
 
 ja: 〜反面
+
 hg: 〜はんめん
+
 rm: hanmen
 
 zh: null
+
 pn: undefined
 
 en: on the other hand

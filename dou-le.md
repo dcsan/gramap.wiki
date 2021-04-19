@@ -1,5 +1,6 @@
 ---
 cname: dou-le
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - haishi
 
 lang: zh
+
 level: 2
+
 regex: 都.*了
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 都...了
+
 pn: dōu... le
 
 en: already

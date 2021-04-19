@@ -1,5 +1,6 @@
 ---
 cname: ruguo-jiu
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - ruguo-dehua
 
 lang: zh
+
 level: 2
+
 regex: 如果⋯就
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 如果⋯就
+
 pn: rúguǒ...jiù
 
 en: if.... then ....

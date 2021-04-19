@@ -1,5 +1,6 @@
 ---
 cname: geng
+
 type: gram
 
 tags:
@@ -14,15 +15,21 @@ related:
 - xiangbi-geng
 
 lang: zh
+
 level: 2
+
 regex: 更
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 更
+
 pn: gèng
 
 en: even more

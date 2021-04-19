@@ -1,5 +1,6 @@
 ---
 cname: as-far-as
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - undefined
 
 lang: en
+
 level: 2
+
 regex: about something
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 至于
+
 pn: zhiyu
 
 en: about something

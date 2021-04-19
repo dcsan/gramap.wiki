@@ -1,5 +1,6 @@
 ---
 cname: tari-suru-form
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: たり する form
+
 group: doing-things-like-v-ing
 
 ja: たり する form
+
 hg: V stem+たり
+
 rm: tari suru form
 
 zh: null
+
 pn: undefined
 
 en: doing things like V+ing

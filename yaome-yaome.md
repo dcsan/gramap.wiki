@@ -1,5 +1,6 @@
 ---
 cname: yaome-yaome
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - haishi-or
 
 lang: zh
+
 level: 2
+
 regex: 要么.*要么.*
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 要么...要么...
+
 pn: yàome...yàome...
 
 en: either... or...

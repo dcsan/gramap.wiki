@@ -1,5 +1,6 @@
 ---
 cname: should-not-have
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: en
+
 level: 3
+
 regex: shouldn`t have.*
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 本不应该...
+
 pn: běn bù yīnggāi...
 
 en: shouldn`t have...

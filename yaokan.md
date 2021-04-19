@@ -1,5 +1,6 @@
 ---
 cname: yaokan
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 要看
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 要看
+
 pn: yàokàn
 
 en: depends on

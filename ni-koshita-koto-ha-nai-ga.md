@@ -1,5 +1,6 @@
 ---
 cname: ni-koshita-koto-ha-nai-ga
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: に越したことは無いが
+
 group: you-can-never-have-too-much
 
 ja: 〜に越したことは無いが
+
 hg: 〜にこしたことはないが
+
 rm: ni koshita koto ha nai ga
 
 zh: null
+
 pn: undefined
 
 en: Normally Its better to (You can never have too much)

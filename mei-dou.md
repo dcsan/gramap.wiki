@@ -1,5 +1,6 @@
 ---
 cname: mei-dou
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - yi-jiu
 
 lang: zh
+
 level: 2
+
 regex: 每.*都.*
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 每...都...
+
 pn: měi... dōu...
 
 en: every time

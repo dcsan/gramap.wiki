@@ -1,5 +1,6 @@
 ---
 cname: kigasuru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 気がする
+
 group: to-realize
 
 ja: 気がする
+
 hg: きがする
+
 rm: kigasuru
 
 zh: null
+
 pn: undefined
 
 en: to feel, realize

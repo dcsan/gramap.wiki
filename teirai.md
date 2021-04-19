@@ -1,5 +1,6 @@
 ---
 cname: teirai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: て以来
+
 group: ever-since
 
 ja: て以来
+
 hg: ていらい
+
 rm: teirai
 
 zh: null
+
 pn: undefined
 
 en: since; ever since; from here on

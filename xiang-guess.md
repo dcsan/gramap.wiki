@@ -1,5 +1,6 @@
 ---
 cname: xiang-guess
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: xiang-guess
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: xiang-guess
+
 pn: xiang-guess
 
 en: xiang-guess

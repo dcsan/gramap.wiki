@@ -1,5 +1,6 @@
 ---
 cname: kara-nikakete
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: から.*にかけて
+
 group: from-until
 
 ja: から〜にかけて
+
 hg: から〜にかけて
+
 rm: kara-nikakete
 
 zh: null
+
 pn: undefined
 
 en: from ... until

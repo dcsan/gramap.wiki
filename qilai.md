@@ -1,5 +1,6 @@
 ---
 cname: qilai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: qilai
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: qilai
+
 pn: qilai
 
 en: qilai

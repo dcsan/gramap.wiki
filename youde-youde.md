@@ -1,5 +1,6 @@
 ---
 cname: youde-youde
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 1
+
 regex: 有的.*有的.*
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 有的...有的...
+
 pn: yǒude...yǒude...
 
 en: some...some...

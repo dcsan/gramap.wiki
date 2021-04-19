@@ -1,5 +1,6 @@
 ---
 cname: younakigasuru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ような気がする
+
 group: it-s-like-it-could-be
 
 ja: ような気がする
+
 hg: ようなきがする
+
 rm: younakigasuru
 
 zh: null
+
 pn: undefined
 
 en: It's like it could be...

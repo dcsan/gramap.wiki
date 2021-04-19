@@ -1,5 +1,6 @@
 ---
 cname: quake
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: quake
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: quake
+
 pn: quake
 
 en: quake

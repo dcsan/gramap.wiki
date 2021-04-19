@@ -1,5 +1,6 @@
 ---
 cname: sobireru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: そびれる
+
 group: fail-to
 
 ja: 〜そびれる
+
 hg: 〜そびれる
+
 rm: sobireru
 
 zh: null
+
 pn: undefined
 
 en: Fail to -

@@ -1,5 +1,6 @@
 ---
 cname: sobakara
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: そばから, 傍から
+
 group: as-soon-as-right-after
 
 ja: そばから, 傍から
+
 hg: そばから
+
 rm: sobakara
 
 zh: null
+
 pn: undefined
 
 en: as soon as, right after

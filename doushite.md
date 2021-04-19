@@ -1,5 +1,6 @@
 ---
 cname: doushite
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 4
+
 regex: どうして
+
 group: why-what-for
 
 ja: どうして
+
 hg: どうして
+
 rm: doushite
 
 zh: null
+
 pn: undefined
 
 en: why / what for

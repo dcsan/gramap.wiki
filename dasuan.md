@@ -1,5 +1,6 @@
 ---
 cname: dasuan
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - jueding
 
 lang: zh
+
 level: 3
+
 regex: 打算
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 打算
+
 pn: dasuan
 
 en: plan to

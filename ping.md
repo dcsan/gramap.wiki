@@ -1,5 +1,6 @@
 ---
 cname: ping
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 4
+
 regex: 凭
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 凭
+
 pn: píng
 
 en: on the basis of

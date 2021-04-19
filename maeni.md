@@ -1,5 +1,6 @@
 ---
 cname: maeni
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: 前に
+
 group: before-action
 
 ja: 前に
+
 hg: まえに
+
 rm: maeni
 
 zh: null
+
 pn: undefined
 
 en: before [action]

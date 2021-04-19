@@ -1,5 +1,6 @@
 ---
 cname: karashite
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: からして
+
 group: judging-from
 
 ja: からして
+
 hg: からして
+
 rm: karashite
 
 zh: null
+
 pn: undefined
 
 en: (1)Even; (2)Given, (Judging) From/By

@@ -1,5 +1,6 @@
 ---
 cname: imasara-tatokorode
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: 今さら.*たところで
+
 group: it-s-already-too-late-it-s-no-use-doing-s-t-now
 
 ja: 今さら〜たところで
+
 hg: いまさら〜たところで
+
 rm: imasara-tatokorode
 
 zh: null
+
 pn: undefined
 
 en: it's already too late, It's no use doing s.t. now

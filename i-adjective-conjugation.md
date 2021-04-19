@@ -1,5 +1,6 @@
 ---
 cname: i-adjective-conjugation
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 4
+
 regex: い形容詞変化
+
 group: how-to-conjugate-regular-adjectives-ending-in-i
 
 ja: い形容詞変化
+
 hg: いけいようしへんか
+
 rm: I-adjective Conjugation
 
 zh: null
+
 pn: undefined
 
 en: How to conjugate regular adjectives ending in 'i'.

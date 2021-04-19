@@ -1,5 +1,6 @@
 ---
 cname: jiushi-ye
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - suiran-danshi
 
 lang: zh
+
 level: 4
+
 regex: 就是.*也
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 就是...也
+
 pn: jiùshì...yě
 
 en: even if...

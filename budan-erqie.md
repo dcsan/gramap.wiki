@@ -1,5 +1,6 @@
 ---
 cname: budan-erqie
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: 不但.*而且
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 不但……而且
+
 pn: bù​dàn……ér​qiě
 
 en: not only but also

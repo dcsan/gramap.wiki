@@ -1,5 +1,6 @@
 ---
 cname: jiu
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 4
+
 regex: 就.*
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 就...
+
 pn: jiù
 
 en: Expressing indifference

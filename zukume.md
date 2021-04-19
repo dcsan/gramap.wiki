@@ -1,5 +1,6 @@
 ---
 cname: zukume
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: 尽くめ
+
 group: full-of-a-lot-of
 
 ja: 〜尽くめ
+
 hg: 〜ずくめ
+
 rm: zukume
 
 zh: null
+
 pn: undefined
 
 en: Full of / A lot of

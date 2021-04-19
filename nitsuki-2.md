@@ -1,5 +1,6 @@
 ---
 cname: nitsuki-2
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: につき
+
 group: due-to
 
 ja: 〜につき
+
 hg: 〜につき
+
 rm: nitsuki-2
 
 zh: null
+
 pn: undefined
 
 en: due to

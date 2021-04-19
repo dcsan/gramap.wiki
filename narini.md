@@ -1,5 +1,6 @@
 ---
 cname: narini
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: なりに
+
 group: in-one-s-own-way-one-s-own-style
 
 ja: なりに
+
 hg: なりに
+
 rm: narini
 
 zh: null
+
 pn: undefined
 
 en: in one's own way, one's own style

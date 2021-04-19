@@ -1,5 +1,6 @@
 ---
 cname: bule
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 不.*了
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 不...了
+
 pn: bù...le
 
 en: not anymore/no longer

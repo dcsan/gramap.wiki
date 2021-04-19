@@ -1,5 +1,6 @@
 ---
 cname: shifou
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: 是否
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 是否
+
 pn: shì​fǒu
 
 en: Whether or not

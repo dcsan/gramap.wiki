@@ -1,5 +1,6 @@
 ---
 cname: hitotsutottemo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: ひとつとっても
+
 group: for-example
 
 ja: ひとつとっても
+
 hg: ひとつとっても
+
 rm: hitotsutottemo
 
 zh: null
+
 pn: undefined
 
 en: One example being, for example

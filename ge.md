@@ -1,5 +1,6 @@
 ---
 cname: ge
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 1
+
 regex: 个
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 个
+
 pn: gè
 
 en: measure word

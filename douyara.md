@@ -1,5 +1,6 @@
 ---
 cname: douyara
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: どうやら
+
 group: it-seems-apparently-somehow
 
 ja: どうやら
+
 hg: どうやら
+
 rm: douyara
 
 zh: null
+
 pn: undefined
 
 en: it seems, apparently, somehow

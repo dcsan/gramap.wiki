@@ -1,5 +1,6 @@
 ---
 cname: son-keigo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 尊敬語
+
 group: respect
 
 ja: 尊敬語
+
 hg: そんけいご
+
 rm: son keigo
 
 zh: null
+
 pn: undefined
 
 en: respect

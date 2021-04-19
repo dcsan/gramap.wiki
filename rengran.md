@@ -1,5 +1,6 @@
 ---
 cname: rengran
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - hai-still
 
 lang: zh
+
 level: undefined
+
 regex: rengran
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 仍然
+
 pn: réngrán
 
 en: still

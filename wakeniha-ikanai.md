@@ -1,5 +1,6 @@
 ---
 cname: wakeniha-ikanai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: わけには いかない
+
 group: cannot-have-no-other-choice-but
 
 ja: わけには いかない
+
 hg: わけには いかない
+
 rm: wakeniha ikanai
 
 zh: null
+
 pn: undefined
 
 en: cannot; have no other choice but

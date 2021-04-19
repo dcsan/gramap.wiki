@@ -1,5 +1,6 @@
 ---
 cname: muki
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 向き
+
 group: for-facing-toward-aimed-at
 
 ja: 向き
+
 hg: むき
+
 rm: muki
 
 zh: null
+
 pn: undefined
 
 en: for, facing, toward, aimed at

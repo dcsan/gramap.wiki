@@ -1,5 +1,6 @@
 ---
 cname: superlatives
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: superlatives
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: superlatives
+
 pn: superlatives
 
 en: superlatives

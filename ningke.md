@@ -1,5 +1,6 @@
 ---
 cname: ningke
+
 type: gram
 
 tags:
@@ -14,15 +15,21 @@ related:
 - geng
 
 lang: zh
+
 level: 4
+
 regex: 宁可
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 宁可
+
 pn: nìngkě
 
 en: would rather

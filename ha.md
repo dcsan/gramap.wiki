@@ -1,5 +1,6 @@
 ---
 cname: ha
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 4
+
 regex: は
+
 group: topic-marker-also-shown-as-wa
 
 ja: 〜は
+
 hg: 〜は
+
 rm: ha
 
 zh: null
+
 pn: undefined
 
 en: topic marker' (also shown as 'wa')

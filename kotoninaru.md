@@ -1,5 +1,6 @@
 ---
 cname: kotoninaru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ことになる
+
 group: to-be-decided
 
 ja: ことになる
+
 hg: ことになる
+
 rm: kotoninaru
 
 zh: null
+
 pn: undefined
 
 en: To be decided, to be arranged

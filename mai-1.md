@@ -1,5 +1,6 @@
 ---
 cname: mai-1
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: まい
+
 group: wont-do-something
 
 ja: 〜まい
+
 hg: 〜まい
+
 rm: mai-1
 
 zh: null
+
 pn: undefined
 
 en: won't (do something)

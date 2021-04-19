@@ -1,5 +1,6 @@
 ---
 cname: yinwei
+
 type: gram
 
 tags:
@@ -16,15 +17,21 @@ related:
 - zhiyao-jiu
 
 lang: zh
+
 level: 1
+
 regex: 因为
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 因为
+
 pn: yīnwèi
 
 en: because

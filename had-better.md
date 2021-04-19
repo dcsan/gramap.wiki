@@ -1,5 +1,6 @@
 ---
 cname: had-better
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: en
+
 level: 2
+
 regex: make a suggestion
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 好像
+
 pn: haoxiang
 
 en: make a suggestion

@@ -1,5 +1,6 @@
 ---
 cname: ting
+
 type: gram
 
 tags:
@@ -14,15 +15,21 @@ related:
 - chabuduo
 
 lang: zh
+
 level: 2
+
 regex: 挺
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 挺
+
 pn: tǐng
 
 en: quite

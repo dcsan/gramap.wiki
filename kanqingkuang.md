@@ -1,5 +1,6 @@
 ---
 cname: kanqingkuang
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 3
+
 regex: 看情况
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 看情况
+
 pn: kanqingkuang
 
 en: depends on the situation

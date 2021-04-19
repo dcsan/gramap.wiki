@@ -1,5 +1,6 @@
 ---
 cname: seiippai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: 精一杯
+
 group: as-hard-as-possible
 
 ja: 精一杯
+
 hg: せいいっぱい
+
 rm: seiippai
 
 zh: null
+
 pn: undefined
 
 en: as hard as possible

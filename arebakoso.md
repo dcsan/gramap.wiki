@@ -1,5 +1,6 @@
 ---
 cname: arebakoso
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: あればこそ
+
 group: particularly-thanks-to
 
 ja: あればこそ
+
 hg: あればこそ
+
 rm: arebakoso
 
 zh: null
+
 pn: undefined
 
 en: particularly thanks to

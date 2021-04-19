@@ -1,5 +1,6 @@
 ---
 cname: gancui
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - jiu-just
 
 lang: zh
+
 level: 4
+
 regex: 干脆
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 干脆
+
 pn: gāncuì
 
 en: just

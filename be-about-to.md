@@ -1,5 +1,6 @@
 ---
 cname: be-about-to
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: en
+
 level: 1
+
 regex: be going to
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 将要
+
 pn: jiāng yào
 
 en: be going to

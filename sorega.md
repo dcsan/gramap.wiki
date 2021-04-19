@@ -1,5 +1,6 @@
 ---
 cname: sorega
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 其れが
+
 group: despite-that
 
 ja: 其れが
+
 hg: それが
+
 rm: sorega
 
 zh: null
+
 pn: undefined
 
 en: Despite that

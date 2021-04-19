@@ -1,5 +1,6 @@
 ---
 cname: niitatte
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: に至って
+
 group: very-very-much-greatly-extremely
 
 ja: に至って
+
 hg: に至って
+
 rm: niitatte
 
 zh: null
+
 pn: undefined
 
 en: very; very much; greatly; extremely.

@@ -1,5 +1,6 @@
 ---
 cname: nimotozuite
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: に基づいて
+
 group: based-up-on
 
 ja: に基づいて
+
 hg: にもとづいて
+
 rm: nimotozuite
 
 zh: null
+
 pn: undefined
 
 en: based (up)on

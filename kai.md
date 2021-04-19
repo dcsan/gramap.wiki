@@ -1,5 +1,6 @@
 ---
 cname: kai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: かい。
+
 group: questioning
 
 ja: かい。
+
 hg: かい。
+
 rm: kai.
 
 zh: null
+
 pn: undefined
 
 en: (A type of question mark)

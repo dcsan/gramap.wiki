@@ -1,5 +1,6 @@
 ---
 cname: bekida
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: べきだ
+
 group: outght-to
 
 ja: べきだ
+
 hg: べきだ
+
 rm: bekida
 
 zh: null
+
 pn: undefined
 
 en: outght to

@@ -1,5 +1,6 @@
 ---
 cname: wa
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: わ
+
 group: adds-emphasis-female
 
 ja: 〜わ
+
 hg: 〜わ
+
 rm: wa
 
 zh: null
+
 pn: undefined
 
 en: (adds emphasis) [female]

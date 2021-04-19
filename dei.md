@@ -1,5 +1,6 @@
 ---
 cname: dei
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - yingai
 
 lang: zh
+
 level: 2
+
 regex: 得
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 得
+
 pn: děi
 
 en: need to

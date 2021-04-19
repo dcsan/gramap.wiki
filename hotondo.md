@@ -1,5 +1,6 @@
 ---
 cname: hotondo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: ほとんど (殆・殆ど)
+
 group: hardly
 
 ja: ほとんど (殆・殆ど)
+
 hg: ほとんど
+
 rm: hotondo
 
 zh: null
+
 pn: undefined
 
 en: hardly

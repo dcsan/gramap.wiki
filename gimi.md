@@ -1,5 +1,6 @@
 ---
 cname: gimi
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 気味
+
 group: vm-n-slight-tendency-toward
 
 ja: 気味
+
 hg: ぎみ
+
 rm: gimi
 
 zh: null
+
 pn: undefined
 
 en: Vm、N slight tendency toward, seems like, feels so..

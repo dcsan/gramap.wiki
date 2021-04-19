@@ -1,5 +1,6 @@
 ---
 cname: weishenme
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - ne-question
 
 lang: zh
+
 level: 1
+
 regex: 为什么
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 为什么
+
 pn: wèishénme
 
 en: why

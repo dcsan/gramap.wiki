@@ -1,5 +1,6 @@
 ---
 cname: shi-de
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 是.*的
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 是...的
+
 pn: shì...de
 
 en: emphasize fact

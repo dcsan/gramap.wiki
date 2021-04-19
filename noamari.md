@@ -1,5 +1,6 @@
 ---
 cname: noamari
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: の余り
+
 group: because-of-too-much
 
 ja: の余り
+
 hg: のあまり
+
 rm: noamari
 
 zh: null
+
 pn: undefined
 
 en: because of too much

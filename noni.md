@@ -1,5 +1,6 @@
 ---
 cname: noni
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: のに
+
 group: despite
 
 ja: のに
+
 hg: のに
+
 rm: noni
 
 zh: null
+
 pn: undefined
 
 en: despite

@@ -1,5 +1,6 @@
 ---
 cname: nitomonatte
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: に伴って
+
 group: in-proportion-to
 
 ja: に伴って
+
 hg: にともなって
+
 rm: nitomonatte
 
 zh: null
+
 pn: undefined
 
 en: as; in proportion to; with

@@ -1,5 +1,6 @@
 ---
 cname: kanete
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: 兼ねて
+
 group: combine-with
 
 ja: 兼ねて
+
 hg: かねて
+
 rm: kanete
 
 zh: null
+
 pn: undefined
 
 en: combine with

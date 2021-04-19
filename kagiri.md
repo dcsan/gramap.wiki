@@ -1,5 +1,6 @@
 ---
 cname: kagiri
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 限り
+
 group: as-far-as-as-long-as-until-unless
 
 ja: 限り
+
 hg: かぎり
+
 rm: kagiri
 
 zh: null
+
 pn: undefined
 
 en: as far as, as long as, until, unless

@@ -1,5 +1,6 @@
 ---
 cname: ikan
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - nimotodsuite
 
 lang: ja
+
 level: 1
+
 regex: いかん|如何
+
 group: based-on
 
 ja: 如何
+
 hg: いかん
+
 rm: ikan
 
 zh: null
+
 pn: undefined
 
 en: based on

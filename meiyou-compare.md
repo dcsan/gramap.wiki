@@ -1,5 +1,6 @@
 ---
 cname: meiyou-compare
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 3
+
 regex: 没有
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 没有
+
 pn: meiyou
 
 en: compare

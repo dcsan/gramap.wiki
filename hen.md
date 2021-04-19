@@ -1,5 +1,6 @@
 ---
 cname: hen
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - shi
 
 lang: zh
+
 level: 1
+
 regex: 很
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 很
+
 pn: hěn
 
 en: very

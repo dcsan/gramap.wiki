@@ -1,5 +1,6 @@
 ---
 cname: guji
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 3
+
 regex: 估计
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 估计
+
 pn: guji
 
 en: guess

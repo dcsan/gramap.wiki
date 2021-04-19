@@ -1,5 +1,6 @@
 ---
 cname: tohakagiranai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: とは限らない
+
 group: not-necessarily
 
 ja: とは限らない
+
 hg: とはかぎらない
+
 rm: tohakagiranai
 
 zh: null
+
 pn: undefined
 
 en: not always, not necessarily

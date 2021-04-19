@@ -1,5 +1,6 @@
 ---
 cname: kiraigaaru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: きらいがある
+
 group: tendency-to
 
 ja: きらいがある
+
 hg: きらいがある
+
 rm: kiraigaaru
 
 zh: null
+
 pn: undefined
 
 en: there is a tendency for - to happen (and it is somewhat bad and/or a cause for concern)

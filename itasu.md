@@ -1,5 +1,6 @@
 ---
 cname: itasu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: 致す
+
 group: to-do-humble
 
 ja: 致す
+
 hg: いたす
+
 rm: itasu
 
 zh: null
+
 pn: undefined
 
 en: to do (humble)

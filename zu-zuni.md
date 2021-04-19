@@ -1,5 +1,6 @@
 ---
 cname: zu-zuni
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ず
+
 group: without-doing
 
 ja: 〜ず
+
 hg: 〜ず
+
 rm: zu, zuni
 
 zh: null
+
 pn: undefined
 
 en: Without (doing)

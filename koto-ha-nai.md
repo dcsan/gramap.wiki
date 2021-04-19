@@ -1,5 +1,6 @@
 ---
 cname: koto-ha-nai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ことはない
+
 group: no-need-to
 
 ja: ことはない
+
 hg: ことはない
+
 rm: koto ha nai
 
 zh: null
+
 pn: undefined
 
 en: no need to

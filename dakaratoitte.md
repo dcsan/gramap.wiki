@@ -1,5 +1,6 @@
 ---
 cname: dakaratoitte
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: だからといって
+
 group: but-it-doesnt-mean-that
 
 ja: だからといって
+
 hg: だからといって
+
 rm: dakaratoitte
 
 zh: null
+
 pn: undefined
 
 en: but it doesn't mean that

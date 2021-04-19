@@ -1,5 +1,6 @@
 ---
 cname: kanaikanouchini
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: か.*ないかのうちに
+
 group: no-sooner-than
 
 ja: か〜ないかのうちに
+
 hg: か〜ないかのうちに
+
 rm: kanaikanouchini
 
 zh: null
+
 pn: undefined
 
 en: No sooner than; just as, at that instant

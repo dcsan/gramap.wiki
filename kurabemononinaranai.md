@@ -1,5 +1,6 @@
 ---
 cname: kurabemononinaranai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 比べものにならない
+
 group: no-point-comparing
 
 ja: 比べものにならない
+
 hg: くらべものにならない
+
 rm: kurabemononinaranai
 
 zh: null
+
 pn: undefined
 
 en: there is no point comparing....

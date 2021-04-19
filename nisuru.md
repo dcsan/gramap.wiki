@@ -1,5 +1,6 @@
 ---
 cname: nisuru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: にする
+
 group: to-make
 
 ja: にする
+
 hg: にする
+
 rm: nisuru
 
 zh: null
+
 pn: undefined
 
 en: to make.

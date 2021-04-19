@@ -1,5 +1,6 @@
 ---
 cname: mamire
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: まみれ (塗れ）
+
 group: covered-in
 
 ja: まみれ (塗れ）
+
 hg: まにれ
+
 rm: mamire
 
 zh: null
+
 pn: undefined
 
 en: covered in st (名詞＋に＋まみれる); (名詞＋まみれ)

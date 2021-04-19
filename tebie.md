@@ -1,5 +1,6 @@
 ---
 cname: tebie
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 3
+
 regex: 特别
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 特别
+
 pn: tebie
 
 en: especially

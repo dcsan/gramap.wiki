@@ -1,5 +1,6 @@
 ---
 cname: eru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 得る
+
 group: to-obtain
 
 ja: 得る
+
 hg: える
+
 rm: eru
 
 zh: null
+
 pn: undefined
 
 en: to get, to win, to be possible

@@ -1,5 +1,6 @@
 ---
 cname: kotoninatteiru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ことになっている
+
 group: been-decided-that
 
 ja: ことになっている
+
 hg: ことになっている
+
 rm: kotoninatteiru
 
 zh: null
+
 pn: undefined
 
 en: became a rule; been decided that; expected to; supposed to

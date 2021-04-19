@@ -1,5 +1,6 @@
 ---
 cname: ka-2
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: か
+
 group: whether-the-question-of-sub-sentence-question
 
 ja: 〜か
+
 hg: 〜か
+
 rm: ka-2
 
 zh: null
+
 pn: undefined
 
 en: whether, the question of (sub sentence question)

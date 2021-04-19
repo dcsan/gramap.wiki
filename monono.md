@@ -1,5 +1,6 @@
 ---
 cname: monono
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ものの
+
 group: although
 
 ja: 〜ものの
+
 hg: 〜ものの
+
 rm: monono
 
 zh: null
+
 pn: undefined
 
 en: although

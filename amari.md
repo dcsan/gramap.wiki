@@ -1,5 +1,6 @@
 ---
 cname: amari
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 余り
+
 group: not-much-too-much
 
 ja: 余り
+
 hg: あまり
+
 rm: amari
 
 zh: null
+
 pn: undefined
 
 en: not much, too much

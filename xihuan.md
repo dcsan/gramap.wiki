@@ -1,5 +1,6 @@
 ---
 cname: xihuan
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - xiang
 
 lang: zh
+
 level: 1
+
 regex: 喜欢
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 喜欢
+
 pn: xĭhuan
 
 en: like

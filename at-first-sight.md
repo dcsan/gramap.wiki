@@ -1,5 +1,6 @@
 ---
 cname: at-first-sight
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: en
+
 level: 2
+
 regex: instantly
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 一看之下
+
 pn: yīkànzhīxià
 
 en: instantly

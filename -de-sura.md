@@ -1,5 +1,6 @@
 ---
 cname: -de-sura
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - sae-sureba
 
 lang: ja
+
 level: 1
+
 regex: すら
+
 group: just-even-if
 
 ja: 〜（で）すら
+
 hg: 〜（で）すら
+
 rm: (de)sura
 
 zh: null
+
 pn: undefined
 
 en: just / even if

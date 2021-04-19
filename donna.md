@@ -1,5 +1,6 @@
 ---
 cname: donna
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: どんな
+
 group: whatever-whoever-etc
 
 ja: どんな
+
 hg: どんな
+
 rm: donna
 
 zh: null
+
 pn: undefined
 
 en: Whatever; whoever, etc.

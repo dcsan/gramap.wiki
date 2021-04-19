@@ -1,5 +1,6 @@
 ---
 cname: name
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - zheme
 
 lang: zh
+
 level: 1
+
 regex: 那么
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 那么
+
 pn: nàme
 
 en: so...

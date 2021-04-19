@@ -1,5 +1,6 @@
 ---
 cname: nihokanaranai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: にほかならない
+
 group: nothing-but-merely-none-other-than
 
 ja: にほかならない
+
 hg: にほかならない
+
 rm: nihokanaranai
 
 zh: null
+
 pn: undefined
 
 en: nothing but; merely; none other than

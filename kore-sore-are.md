@@ -1,5 +1,6 @@
 ---
 cname: kore-sore-are
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 4
+
 regex: これ・それ・あれ
+
 group: this-that-those
 
 ja: これ・それ・あれ
+
 hg: これ・それ・あれ
+
 rm: kore, sore, are
 
 zh: null
+
 pn: undefined
 
 en: this, that, the other

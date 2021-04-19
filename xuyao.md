@@ -1,5 +1,6 @@
 ---
 cname: xuyao
+
 type: gram
 
 tags:
@@ -14,15 +15,21 @@ related:
 - dei
 
 lang: zh
+
 level: 1
+
 regex: 需要
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 需要
+
 pn: xuyao
 
 en: must / need

@@ -1,5 +1,6 @@
 ---
 cname: zhishi
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: zhishi
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: zhishi
+
 pn: zhishi
 
 en: zhishi

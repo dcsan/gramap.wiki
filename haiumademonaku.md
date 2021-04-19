@@ -1,5 +1,6 @@
 ---
 cname: haiumademonaku
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: は言うまでもなく
+
 group: goes-without-saying-not-to-mention
 
 ja: は言うまでもなく
+
 hg: はいうまでもなく
+
 rm: haiumademonaku
 
 zh: null
+
 pn: undefined
 
 en: goes without saying/not to mention

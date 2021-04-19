@@ -1,5 +1,6 @@
 ---
 cname: niwatatte
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: にわたって
+
 group: over-span-ning
 
 ja: にわたって
+
 hg: にわたって
+
 rm: niwatatte
 
 zh: null
+
 pn: undefined
 
 en: over; span(ning)

@@ -1,5 +1,6 @@
 ---
 cname: dani
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: だに
+
 group: even-just
 
 ja: 〜だに
+
 hg: 〜だに
+
 rm: dani
 
 zh: null
+
 pn: undefined
 
 en: even / just

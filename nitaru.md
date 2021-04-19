@@ -1,5 +1,6 @@
 ---
 cname: nitaru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: に足る
+
 group: is-plenty-has-value
 
 ja: 〜に足る
+
 hg: 〜にたる
+
 rm: nitaru
 
 zh: null
+
 pn: undefined
 
 en: is plenty; has value

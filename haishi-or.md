@@ -1,5 +1,6 @@
 ---
 cname: haishi-or
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - huozhe
 
 lang: zh
+
 level: 1
+
 regex: 还是
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 还是
+
 pn: háishì
 
 en: or

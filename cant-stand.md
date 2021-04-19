@@ -1,5 +1,6 @@
 ---
 cname: cant-stand
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - i-hate
 
 lang: en
+
 level: 1
+
 regex: can`t bear.*
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 无法忍受
+
 pn: wúfǎ rěnshòu
 
 en: can`t bear...

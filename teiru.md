@@ -1,5 +1,6 @@
 ---
 cname: teiru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: て形+いる (て居る)
+
 group: continuous
 
 ja: て形+いる (て居る)
+
 hg: 〜ている
+
 rm: teiru
 
 zh: null
+
 pn: undefined
 
 en: Vte (Continuing states, experience, repetative events)/ doing currently

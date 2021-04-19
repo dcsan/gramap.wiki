@@ -1,5 +1,6 @@
 ---
 cname: nitsuki
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: につき
+
 group: a-per-each
 
 ja: につき
+
 hg: につき
+
 rm: nitsuki
 
 zh: null
+
 pn: undefined
 
 en: a, per, each

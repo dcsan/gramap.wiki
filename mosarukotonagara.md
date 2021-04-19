@@ -1,5 +1,6 @@
 ---
 cname: mosarukotonagara
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: もさることながら (も然る事乍ら)
+
 group: is-such-but-____-is-also
 
 ja: もさることながら (も然る事乍ら)
+
 hg: もさることながら
+
 rm: mosarukotonagara
 
 zh: null
+
 pn: undefined
 
 en: is (such) but (____) is also

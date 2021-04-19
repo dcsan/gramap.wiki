@@ -1,5 +1,6 @@
 ---
 cname: zhidao
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 3
+
 regex: 直到
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 直到
+
 pn: zhídào
 
 en: until

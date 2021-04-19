@@ -1,5 +1,6 @@
 ---
 cname: karatoitte
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: からといって
+
 group: just-because
 
 ja: からといって
+
 hg: からといって
+
 rm: karatoitte
 
 zh: null
+
 pn: undefined
 
 en: just because

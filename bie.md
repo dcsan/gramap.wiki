@@ -1,5 +1,6 @@
 ---
 cname: bie
+
 type: gram
 
 tags:
@@ -15,15 +16,21 @@ related:
 - bu
 
 lang: zh
+
 level: 2
+
 regex: 别
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 别
+
 pn: bié
 
 en: do not

@@ -1,5 +1,6 @@
 ---
 cname: you-too
+
 type: gram
 
 tags:
@@ -14,15 +15,21 @@ related:
 - you-but
 
 lang: zh
+
 level: 1
+
 regex: 又
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 又
+
 pn: yòu
 
 en: too

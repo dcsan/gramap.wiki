@@ -1,5 +1,6 @@
 ---
 cname: morau
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: 貰う
+
 group: have-someone-do-something-for-you
 
 ja: 貰う
+
 hg: もらう
+
 rm: morau
 
 zh: null
+
 pn: undefined
 
 en: have someone do something for you

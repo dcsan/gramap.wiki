@@ -1,5 +1,6 @@
 ---
 cname: bixu
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - dei
 
 lang: zh
+
 level: 2
+
 regex: 必须
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 必须
+
 pn: bìxū
 
 en: should

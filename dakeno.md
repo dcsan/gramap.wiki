@@ -1,5 +1,6 @@
 ---
 cname: dakeno
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: だけの
+
 group: as-much-as
 
 ja: 〜だけの
+
 hg: 〜だけの
+
 rm: dakeno
 
 zh: null
+
 pn: undefined
 
 en: as much as

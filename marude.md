@@ -1,5 +1,6 @@
 ---
 cname: marude
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 丸で
+
 group: as-if-practically
 
 ja: 丸で
+
 hg: まるで
+
 rm: marude
 
 zh: null
+
 pn: undefined
 
 en: as if, practically

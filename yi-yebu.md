@@ -1,5 +1,6 @@
 ---
 cname: yi-yebu
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 一.*也不
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 一...也不
+
 pn: yī...yěbù
 
 en: not even one

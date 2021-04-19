@@ -1,5 +1,6 @@
 ---
 cname: kiri2
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: きり
+
 group: once-and-for-all
 
 ja: きり
+
 hg: きり
+
 rm: kiri2
 
 zh: null
+
 pn: undefined
 
 en: just, for good, once and for all (keeps on same state)

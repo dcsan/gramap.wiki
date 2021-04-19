@@ -1,5 +1,6 @@
 ---
 cname: i-do-not-care
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 我不在乎
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 我不在乎
+
 pn: wǒ bù zàihū
 
 en: I don`t care...

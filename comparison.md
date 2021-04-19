@@ -1,5 +1,6 @@
 ---
 cname: comparison
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: en
+
 level: 3
+
 regex: genghao
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 更好
+
 pn: better
 
 en: genghao

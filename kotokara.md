@@ -1,5 +1,6 @@
 ---
 cname: kotokara
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ことから
+
 group: because-of
 
 ja: 〜ことから
+
 hg: 〜ことから
+
 rm: kotokara
 
 zh: null
+
 pn: undefined
 
 en: because

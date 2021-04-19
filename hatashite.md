@@ -1,5 +1,6 @@
 ---
 cname: hatashite
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: 果たして
+
 group: really-as-was-expected
 
 ja: 果たして
+
 hg: はたして
+
 rm: hatashite
 
 zh: null
+
 pn: undefined
 
 en: really, as was expected

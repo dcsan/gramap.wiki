@@ -1,5 +1,6 @@
 ---
 cname: dou-even
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 4
+
 regex: 都
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 都
+
 pn: dōu
 
 en: even

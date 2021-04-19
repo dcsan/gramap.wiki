@@ -1,5 +1,6 @@
 ---
 cname: ti
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - gei-for
 
 lang: zh
+
 level: 3
+
 regex: 替
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 替
+
 pn: tì
 
 en: instead of

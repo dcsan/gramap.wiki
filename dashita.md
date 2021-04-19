@@ -1,5 +1,6 @@
 ---
 cname: dashita
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 4
+
 regex: だした
+
 group: verb-began-to
 
 ja: だした
+
 hg: だした
+
 rm: dashita
 
 zh: null
+
 pn: undefined
 
 en: verb - began to

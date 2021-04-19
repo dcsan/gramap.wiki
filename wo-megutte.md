@@ -1,5 +1,6 @@
 ---
 cname: wo-megutte
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: をめぐって
+
 group: in-connection-with
 
 ja: 〜をめぐって
+
 hg: 〜をめぐって
+
 rm: wo megutte
 
 zh: null
+
 pn: undefined
 
 en: surrounding, concerning, about [/ focusing on / in connection with]

@@ -1,5 +1,6 @@
 ---
 cname: okagede
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: おかげで
+
 group: thanks-to
 
 ja: おかげで
+
 hg: おかげで
+
 rm: okagede
 
 zh: null
+
 pn: undefined
 
 en: thanks to

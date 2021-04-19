@@ -1,5 +1,6 @@
 ---
 cname: naide
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 4
+
 regex: ないで
+
 group: without
 
 ja: ないで
+
 hg: ないで
+
 rm: naide
 
 zh: null
+
 pn: undefined
 
 en: without

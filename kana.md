@@ -1,5 +1,6 @@
 ---
 cname: kana
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: かな
+
 group: I-wonder
 
 ja: 〜かな
+
 hg: 〜かな
+
 rm: kana
 
 zh: null
+
 pn: undefined
 
 en: I wonder..

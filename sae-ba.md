@@ -1,5 +1,6 @@
 ---
 cname: sae-ba
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: さえ.*ば
+
 group: if-just-if-only
 
 ja: 〜さえ〜ば
+
 hg: 〜さえ〜ば
+
 rm: sae-ba
 
 zh: null
+
 pn: undefined
 
 en: If - just If - only

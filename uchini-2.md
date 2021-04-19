@@ -1,5 +1,6 @@
 ---
 cname: uchini-2
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: うちに
+
 group: while-still-ok
 
 ja: うちに
+
 hg: うちに
+
 rm: uchini-2
 
 zh: null
+
 pn: undefined
 
 en: before ... (something bad happens); while ... still (being OK), while (state still continue) and before the state is finished

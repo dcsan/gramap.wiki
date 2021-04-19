@@ -1,5 +1,6 @@
 ---
 cname: ikanaru-demo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: いかなる.*でも|如何なる.*でも
+
 group: whatever
 
 ja: 如何なる〜でも
+
 hg: いかなる〜でも
+
 rm: ikanaru-demo
 
 zh: null
+
 pn: undefined
 
 en: whatever -

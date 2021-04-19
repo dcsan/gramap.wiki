@@ -1,5 +1,6 @@
 ---
 cname: karaiuto
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: からいうと
+
 group: from-the-standpoint-of
 
 ja: からいうと
+
 hg: からいうと
+
 rm: karaiuto
 
 zh: null
+
 pn: undefined
 
 en: from the standpoint of

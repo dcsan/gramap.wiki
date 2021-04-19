@@ -1,5 +1,6 @@
 ---
 cname: lingwai
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 另外
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 另外
+
 pn: lìng wài
 
 en: in addition/the other

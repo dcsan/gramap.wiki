@@ -1,5 +1,6 @@
 ---
 cname: zheyang
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 这样
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 这样
+
 pn: zhèyàng
 
 en: in this way

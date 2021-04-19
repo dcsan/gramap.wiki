@@ -1,5 +1,6 @@
 ---
 cname: tsutsuaru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: つつある
+
 group: vm-middle-of-doing-continues-to
 
 ja: つつある
+
 hg: つつある
+
 rm: tsutsuaru
 
 zh: null
+
 pn: undefined
 
 en: Vm, middle of doing...､continues to

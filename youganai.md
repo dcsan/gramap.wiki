@@ -1,5 +1,6 @@
 ---
 cname: youganai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ようがない
+
 group: no-way-to
 
 ja: 〜ようがない
+
 hg: 〜ようがない
+
 rm: youganai
 
 zh: null
+
 pn: undefined
 
 en: no way to

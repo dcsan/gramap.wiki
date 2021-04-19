@@ -1,5 +1,6 @@
 ---
 cname: haishi-should
+
 type: gram
 
 tags:
@@ -14,15 +15,21 @@ related:
 - bixu
 
 lang: zh
+
 level: 2
+
 regex: 还是.*吧
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 还是...吧
+
 pn: háishì...ba
 
 en: had better

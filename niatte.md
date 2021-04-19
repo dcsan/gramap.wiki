@@ -1,5 +1,6 @@
 ---
 cname: niatte
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: にあって
+
 group: due-to
 
 ja: にあって
+
 hg: にあって
+
 rm: niatte
 
 zh: null
+
 pn: undefined
 
 en: being in/due to/suited to

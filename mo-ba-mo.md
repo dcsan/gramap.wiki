@@ -1,5 +1,6 @@
 ---
 cname: mo-ba-mo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: も.*ば.*も
+
 group: not-only-but-also
 
 ja: も〜ば〜も
+
 hg: も〜ば〜も
+
 rm: mo-ba-mo
 
 zh: null
+
 pn: undefined
 
 en: not only, but also

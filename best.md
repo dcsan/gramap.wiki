@@ -1,5 +1,6 @@
 ---
 cname: best
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - zui
 
 lang: en
+
 level: 1
+
 regex: best
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 最好
+
 pn: zuihao
 
 en: best

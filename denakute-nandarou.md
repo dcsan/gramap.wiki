@@ -1,5 +1,6 @@
 ---
 cname: denakute-nandarou
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: でなくてなんだろう
+
 group: if-thats-not-i-dont-know-what-is
 
 ja: 〜でなくてなんだろう
+
 hg: 〜でなくてなんだろう
+
 rm: denakute-nandarou
 
 zh: null
+
 pn: undefined
 
 en: If thats not ... I don't know what is

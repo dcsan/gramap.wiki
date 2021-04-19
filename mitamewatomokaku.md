@@ -1,5 +1,6 @@
 ---
 cname: mitamewatomokaku
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 見た目はともかく
+
 group: whether-it-he-she-is-or-not
 
 ja: 見た目はともかく
+
 hg: みためはともかく
+
 rm: mitamewatomokaku
 
 zh: null
+
 pn: undefined
 
 en: Whether (it/he/she-) is---or not,

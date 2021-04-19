@@ -1,5 +1,6 @@
 ---
 cname: kotonaku
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 事無く
+
 group: without
 
 ja: 事無く
+
 hg: ことなく
+
 rm: kotonaku
 
 zh: null
+
 pn: undefined
 
 en: without

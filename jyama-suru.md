@@ -1,5 +1,6 @@
 ---
 cname: jyama-suru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 邪魔する
+
 group: interrupt
 
 ja: 邪魔する
+
 hg: じゃまする
+
 rm: jyama suru
 
 zh: null
+
 pn: undefined
 
 en: interrupt

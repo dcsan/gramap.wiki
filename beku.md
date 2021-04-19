@@ -1,5 +1,6 @@
 ---
 cname: beku
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: べく
+
 group: in-order-to
 
 ja: 〜べく
+
 hg: 〜べく
+
 rm: beku
 
 zh: null
+
 pn: undefined
 
 en: in order to

@@ -1,5 +1,6 @@
 ---
 cname: tatokoro
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: た形ところ
+
 group: just-as-i-d-right-at-the-moment-when-i-d
 
 ja: た形ところ
+
 hg: たところ
+
 rm: tatokoro
 
 zh: null
+
 pn: undefined
 
 en: just as I'd, right at the moment when I'd

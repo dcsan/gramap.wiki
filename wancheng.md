@@ -1,5 +1,6 @@
 ---
 cname: wancheng
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: wancheng
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: wancheng
+
 pn: wancheng
 
 en: wancheng

@@ -1,5 +1,6 @@
 ---
 cname: seinisuru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: せいにする
+
 group: put-blame-on
 
 ja: せいにする
+
 hg: せいにする
+
 rm: seinisuru
 
 zh: null
+
 pn: undefined
 
 en: Put blame on

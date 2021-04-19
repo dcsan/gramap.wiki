@@ -1,5 +1,6 @@
 ---
 cname: zhengzai
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - zhe
 
 lang: zh
+
 level: 2
+
 regex: 正在
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 正在
+
 pn: zhèngzài
 
 en: ongoing

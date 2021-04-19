@@ -1,5 +1,6 @@
 ---
 cname: toiwanbakarini
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: と言わんばかりに
+
 group: as-if-to-say
 
 ja: と言わんばかりに
+
 hg: といわんばかりに
+
 rm: toiwanbakarini
 
 zh: null
+
 pn: undefined
 
 en: as if to say

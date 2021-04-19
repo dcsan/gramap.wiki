@@ -1,5 +1,6 @@
 ---
 cname: kaketa
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: かけた
+
 group: started-but-not-finished
 
 ja: かけた
+
 hg: かけた
+
 rm: kaketa
 
 zh: null
+
 pn: undefined
 
 en: started but not finished

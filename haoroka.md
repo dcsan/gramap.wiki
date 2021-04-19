@@ -1,5 +1,6 @@
 ---
 cname: haoroka
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: は愚か・.*は疎か
+
 group: let-alone-b
 
 ja: 〜は愚か・〜は疎か
+
 hg: 〜はおろか
+
 rm: haoroka
 
 zh: null
+
 pn: undefined
 
 en: let alone B; not to mention; of course A but also B;

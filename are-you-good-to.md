@@ -1,5 +1,6 @@
 ---
 cname: are-you-good-to
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: en
+
 level: 2
+
 regex: are you able to.*?
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 你可以...?
+
 pn: undefined
 
 en: are you able to...?

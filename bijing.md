@@ -1,5 +1,6 @@
 ---
 cname: bijing
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 4
+
 regex: 毕竟
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 毕竟
+
 pn: bìjìng
 
 en: after all

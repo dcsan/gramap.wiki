@@ -1,5 +1,6 @@
 ---
 cname: kawarini
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: かわりに
+
 group: in-place-of-instead-of
 
 ja: かわりに
+
 hg: かわりに
+
 rm: kawarini
 
 zh: null
+
 pn: undefined
 
 en: in place of; instead of

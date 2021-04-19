@@ -1,5 +1,6 @@
 ---
 cname: nuki
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 抜き
+
 group: without
 
 ja: 抜き
+
 hg: ぬき
+
 rm: nuki
 
 zh: null
+
 pn: undefined
 
 en: without

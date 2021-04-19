@@ -1,5 +1,6 @@
 ---
 cname: worth-while
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 3
+
 regex: 值得
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 值得
+
 pn: zhí dé
 
 en: worthwhile

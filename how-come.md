@@ -1,5 +1,6 @@
 ---
 cname: how-come
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: en
+
 level: 1
+
 regex: how is that?
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 怎么会
+
 pn: zěn me huì
 
 en: how is that?

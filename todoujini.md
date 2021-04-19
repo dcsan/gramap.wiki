@@ -1,5 +1,6 @@
 ---
 cname: todoujini
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: と同時に
+
 group: and-at-the-same-time
 
 ja: と同時に
+
 hg: とどうじに
+
 rm: todoujini
 
 zh: null
+
 pn: undefined
 
 en: and at the same time

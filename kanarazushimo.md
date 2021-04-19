@@ -1,5 +1,6 @@
 ---
 cname: kanarazushimo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 必ずしも
+
 group: not-necessarily
 
 ja: 必ずしも
+
 hg: かならずしも
+
 rm: kanarazushimo
 
 zh: null
+
 pn: undefined
 
 en: not necessarily

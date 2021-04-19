@@ -1,5 +1,6 @@
 ---
 cname: imada-ni
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: 未だに
+
 group: still-yet
 
 ja: 未だに
+
 hg: いまだに
+
 rm: Imada ni
 
 zh: null
+
 pn: undefined
 
 en: Still, yet

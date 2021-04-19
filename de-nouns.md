@@ -1,5 +1,6 @@
 ---
 cname: de-nouns
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - de-adj
 
 lang: zh
+
 level: 2
+
 regex: 的
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 的
+
 pn: de
 
 en: de-noun

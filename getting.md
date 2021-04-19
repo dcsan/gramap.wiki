@@ -1,5 +1,6 @@
 ---
 cname: getting
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: en
+
 level: 2
+
 regex: more and more
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 越来越
+
 pn: yue lai yue
 
 en: more and more

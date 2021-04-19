@@ -1,5 +1,6 @@
 ---
 cname: iru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 4
+
 regex: 居る
+
 group: is-animate
 
 ja: 居る
+
 hg: いる
+
 rm: iru
 
 zh: null
+
 pn: undefined
 
 en: Is (animate)

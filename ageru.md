@@ -1,5 +1,6 @@
 ---
 cname: ageru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: 上げる
+
 group: do-for-someone-else
 
 ja: 上げる
+
 hg: あげる
+
 rm: ageru
 
 zh: null
+
 pn: undefined
 
 en: do for someone else

@@ -1,5 +1,6 @@
 ---
 cname: no-2
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: の
+
 group: verb-into-a-noun-phrase
 
 ja: 〜の
+
 hg: 〜の
+
 rm: no-2
 
 zh: null
+
 pn: undefined
 
 en: Turn a phrase ending in a verb into a 'noun phrase'

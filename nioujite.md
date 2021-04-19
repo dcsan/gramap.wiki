@@ -1,5 +1,6 @@
 ---
 cname: nioujite
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: に応じて、に応じた
+
 group: in-accordance-with
 
 ja: に応じて、に応じた
+
 hg: におうじて
+
 rm: nioujite
 
 zh: null
+
 pn: undefined
 
 en: commensurate with, accordance with, depending on

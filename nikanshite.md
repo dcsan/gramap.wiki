@@ -1,5 +1,6 @@
 ---
 cname: nikanshite
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: に関して
+
 group: with-regard-to
 
 ja: に関して
+
 hg: にかんして
+
 rm: nikanshite
 
 zh: null
+
 pn: undefined
 
 en: concerning; with regard to; about; on

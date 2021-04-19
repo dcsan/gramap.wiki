@@ -1,5 +1,6 @@
 ---
 cname: zuni
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: ずに
+
 group: without
 
 ja: ずに
+
 hg: ずに
+
 rm: zuni
 
 zh: null
+
 pn: undefined
 
 en: without

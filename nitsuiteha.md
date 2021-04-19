@@ -1,5 +1,6 @@
 ---
 cname: nitsuiteha
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: については
+
 group: concerning
 
 ja: については
+
 hg: については
+
 rm: nitsuiteha
 
 zh: null
+
 pn: undefined
 
 en: As for - concerning -

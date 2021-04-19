@@ -1,5 +1,6 @@
 ---
 cname: gen-yiyang
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 3
+
 regex: 跟 一样
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 跟 一样
+
 pn: gen yiyang
 
 en: same as

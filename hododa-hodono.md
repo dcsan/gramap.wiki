@@ -1,5 +1,6 @@
 ---
 cname: hododa-hodono
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ほどだ; ほどの
+
 group: almost-to-the-point-of
 
 ja: ほどだ; ほどの
+
 hg: ほどだ; ほどの
+
 rm: hododa; hodono
 
 zh: null
+
 pn: undefined
 
 en: almost/nearly; to the point of; like that; such as that

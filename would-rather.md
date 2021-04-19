@@ -1,5 +1,6 @@
 ---
 cname: would-rather
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: en
+
 level: 3
+
 regex: I would rather.*
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 更喜欢
+
 pn: gèng xǐhuān
 
 en: I would rather...

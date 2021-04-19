@@ -1,5 +1,6 @@
 ---
 cname: then
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: en
+
 level: 2
+
 regex: to soften a suggestion
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 吧
+
 pn: ba
 
 en: to soften a suggestion

@@ -1,5 +1,6 @@
 ---
 cname: tsurete-nitsure
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: つれて、につれ
+
 group: more-more
 
 ja: つれて、につれ
+
 hg: つれて、につれ
+
 rm: tsurete, nitsure
 
 zh: null
+
 pn: undefined
 
 en: more....more

@@ -1,5 +1,6 @@
 ---
 cname: nikatakunai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: に難くない
+
 group: not-hard-to
 
 ja: 〜に難くない
+
 hg: 〜にかたくない
+
 rm: nikatakunai
 
 zh: null
+
 pn: undefined
 
 en: not hard to ...(negative thing)

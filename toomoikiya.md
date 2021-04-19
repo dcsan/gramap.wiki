@@ -1,5 +1,6 @@
 ---
 cname: toomoikiya
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: と思いきや
+
 group: contrary-to-my-expectations
 
 ja: と思いきや
+
 hg: ともいきや
+
 rm: toomoikiya
 
 zh: null
+
 pn: undefined
 
 en: contrary to my expectations, I expected -but

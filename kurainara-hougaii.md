@@ -1,5 +1,6 @@
 ---
 cname: kurainara-hougaii
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: くらいなら.*.*ほうがいい
+
 group: much-rather
 
 ja: くらいなら〜〜ほうがいい
+
 hg: くらいなら〜〜ほうがいい
+
 rm: kurainara-hougaii
 
 zh: null
+
 pn: undefined
 
 en: Show a strong feeling of opposition.

@@ -1,5 +1,6 @@
 ---
 cname: tenaranai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: てならない
+
 group: cannot-help-ing-unbearably-irresistibly
 
 ja: てならない
+
 hg: てならない
+
 rm: tenaranai
 
 zh: null
+
 pn: undefined
 
 en: Cannot help -ing; Unbearably; Irresistibly

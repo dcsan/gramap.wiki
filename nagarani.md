@@ -1,5 +1,6 @@
 ---
 cname: nagarani
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: ながらに
+
 group: continuous-same
 
 ja: ながらに
+
 hg: ながらに
+
 rm: nagarani
 
 zh: null
+
 pn: undefined
 
 en: since (A) started, it has been continuously in the same state

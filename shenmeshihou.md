@@ -1,5 +1,6 @@
 ---
 cname: shenmeshihou
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - deshihou
 
 lang: zh
+
 level: 1
+
 regex: 什么时候
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 什么时候
+
 pn: shénme shíhou
 
 en: when

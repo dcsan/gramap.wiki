@@ -1,5 +1,6 @@
 ---
 cname: tatoe-temo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: たとえ
+
 group: even-if
 
 ja: たとえ
+
 hg: たとえ-ても
+
 rm: tatoe-temo
 
 zh: null
+
 pn: undefined
 
 en: even if

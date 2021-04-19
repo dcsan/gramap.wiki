@@ -1,5 +1,6 @@
 ---
 cname: ppoi
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: っぽい
+
 group: like
 
 ja: っぽい
+
 hg: っぽい
+
 rm: ppoi
 
 zh: null
+
 pn: undefined
 
 en: -like

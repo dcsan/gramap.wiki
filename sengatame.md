@@ -1,5 +1,6 @@
 ---
 cname: sengatame
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: せんがため
+
 group: in-order-to-do
 
 ja: せんがため
+
 hg: せんがため
+
 rm: sengatame
 
 zh: null
+
 pn: undefined
 
 en: In order to do

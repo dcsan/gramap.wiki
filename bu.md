@@ -1,5 +1,6 @@
 ---
 cname: bu
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - 
 
 lang: zh
+
 level: 1
+
 regex: 是不是
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 是不是
+
 pn: shi bùshi
 
 en: yes or not

@@ -1,5 +1,6 @@
 ---
 cname: karaniha
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: からには
+
 group: so-long-as
 
 ja: からには
+
 hg: からには
+
 rm: karaniha
 
 zh: null
+
 pn: undefined
 
 en: so long as, since

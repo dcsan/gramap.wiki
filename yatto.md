@@ -1,5 +1,6 @@
 ---
 cname: yatto
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: やっと
+
 group: finally
 
 ja: やっと
+
 hg: やっと
+
 rm: yatto
 
 zh: null
+
 pn: undefined
 
 en: finally

@@ -1,5 +1,6 @@
 ---
 cname: hakadoru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: はかどる (捗る)
+
 group: make-progress
 
 ja: はかどる (捗る)
+
 hg: はかどる
+
 rm: hakadoru
 
 zh: null
+
 pn: undefined
 
 en: Make progress

@@ -1,5 +1,6 @@
 ---
 cname: nari
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: なり
+
 group: as-soon-as
 
 ja: なり
+
 hg: なり
+
 rm: nari
 
 zh: null
+
 pn: undefined
 
 en: As soon as

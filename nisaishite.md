@@ -1,5 +1,6 @@
 ---
 cname: nisaishite
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: に際して
+
 group: when-on-the-occasion-of-at-the-time-of-in-upon-doing-something
 
 ja: に際して
+
 hg: にさいして
+
 rm: nisaishite
 
 zh: null
+
 pn: undefined
 
 en: when; on the occasion of; at (the time of); in; upon (doing something)

@@ -1,5 +1,6 @@
 ---
 cname: dian
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - nian-yue-ri
 
 lang: zh
+
 level: 1
+
 regex: 点
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 点
+
 pn: diăn
 
 en: o'clock

@@ -1,5 +1,6 @@
 ---
 cname: zhen
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - zui
 
 lang: zh
+
 level: 2
+
 regex: 真
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 真
+
 pn: zhen
 
 en: very

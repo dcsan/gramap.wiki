@@ -1,5 +1,6 @@
 ---
 cname: kiwamaru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 極まる
+
 group: the-height-of
 
 ja: 〜極まる
+
 hg: 〜きわまる
+
 rm: kiwamaru
 
 zh: null
+
 pn: undefined
 
 en: Extremely; The height of…; Knows no bounds. Always has a negative meaning.

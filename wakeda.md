@@ -1,5 +1,6 @@
 ---
 cname: wakeda
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: わけだ
+
 group: of-course
 
 ja: 〜わけだ
+
 hg: 〜わけだ
+
 rm: wakeda
 
 zh: null
+
 pn: undefined
 
 en: of course, expected result

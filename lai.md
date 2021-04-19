@@ -1,5 +1,6 @@
 ---
 cname: lai
+
 type: gram
 
 tags:
@@ -14,15 +15,21 @@ related:
 - yinwei-suoyi
 
 lang: zh
+
 level: 3
+
 regex: 来
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 来
+
 pn: lái
 
 en: in order to

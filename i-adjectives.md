@@ -1,5 +1,6 @@
 ---
 cname: i-adjectives
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 4
+
 regex: 大きい
+
 group: using-adjectives
 
 ja: 大きい
+
 hg: おおきい
+
 rm: i-adjectives
 
 zh: null
+
 pn: undefined
 
 en: using adjectives

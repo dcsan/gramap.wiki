@@ -1,5 +1,6 @@
 ---
 cname: suoyoude-dou
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - dou-both
 
 lang: zh
+
 level: 2
+
 regex: 所有的.*都
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 所有的……都
+
 pn: suǒyǒude...dōu...
 
 en: all

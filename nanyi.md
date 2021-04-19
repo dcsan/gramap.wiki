@@ -1,5 +1,6 @@
 ---
 cname: nanyi
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: nanyi
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: nanyi
+
 pn: nanyi
 
 en: nanyi

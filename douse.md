@@ -1,5 +1,6 @@
 ---
 cname: douse
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: どうせ
+
 group: after-all-eventually-at-best
 
 ja: どうせ
+
 hg: どうせ
+
 rm: douse
 
 zh: null
+
 pn: undefined
 
 en: after all; eventually; at best

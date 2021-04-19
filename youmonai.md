@@ -1,5 +1,6 @@
 ---
 cname: youmonai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ようもない
+
 group: theres-no-way
 
 ja: ようもない
+
 hg: ようもない
+
 rm: youmonai
 
 zh: null
+
 pn: undefined
 
 en: there's no way

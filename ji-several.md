@@ -1,5 +1,6 @@
 ---
 cname: ji-several
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 几
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 几
+
 pn: jǐ
 
 en: several

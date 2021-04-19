@@ -1,5 +1,6 @@
 ---
 cname: yori
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: より
+
 group: rather-than
 
 ja: より
+
 hg: より
+
 rm: yori
 
 zh: null
+
 pn: undefined
 
 en: than, rather than

@@ -1,5 +1,6 @@
 ---
 cname: shikanai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: しかない
+
 group: no-alternative-no-option-but-to
 
 ja: 〜しかない
+
 hg: 〜しかない
+
 rm: shikanai
 
 zh: null
+
 pn: undefined
 
 en: no alternative, no option but to...

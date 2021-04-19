@@ -1,5 +1,6 @@
 ---
 cname: hatomokaku
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: はともかく
+
 group: leaving-a-aside-a
 
 ja: はともかく
+
 hg: はともかく
+
 rm: hatomokaku
 
 zh: null
+
 pn: undefined
 
 en: leaving A aside, A is good, but B is another thing

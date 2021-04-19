@@ -1,5 +1,6 @@
 ---
 cname: youyu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: 由于
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 由于
+
 pn: yóuyú
 
 en: youyu

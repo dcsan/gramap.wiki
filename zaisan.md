@@ -1,5 +1,6 @@
 ---
 cname: zaisan
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - zaiyebu
 
 lang: zh
+
 level: 4
+
 regex: 再三
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 再三
+
 pn: zàisān
 
 en: repeatedly

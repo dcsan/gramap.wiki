@@ -1,5 +1,6 @@
 ---
 cname: monowo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: ものを
+
 group: but-but
 
 ja: ものを
+
 hg: ものを
+
 rm: monowo
 
 zh: null
+
 pn: undefined
 
 en: But...! / But If (you) had just... / But (I) could have...

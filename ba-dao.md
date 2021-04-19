@@ -1,5 +1,6 @@
 ---
 cname: ba-dao
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 4
+
 regex: 把-到
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 把-到
+
 pn: ba-dao
 
 en: place item

@@ -1,5 +1,6 @@
 ---
 cname: hazu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: 筈
+
 group: likely-that
 
 ja: 筈
+
 hg: はず
+
 rm: hazu
 
 zh: null
+
 pn: undefined
 
 en: believe that it is so; expect that it is so; it is supposed to be so

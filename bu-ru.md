@@ -1,5 +1,6 @@
 ---
 cname: bu-ru
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 4
+
 regex: 不如
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 不如
+
 pn: bùrú
 
 en: might as well

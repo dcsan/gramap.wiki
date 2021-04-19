@@ -1,5 +1,6 @@
 ---
 cname: tech
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: tech
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: tech
+
 pn: tech
 
 en: tech

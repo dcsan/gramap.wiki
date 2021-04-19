@@ -1,5 +1,6 @@
 ---
 cname: kuseni
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: くせに
+
 group: although-despite
 
 ja: くせに
+
 hg: くせに
+
 rm: kuseni
 
 zh: null
+
 pn: undefined
 
 en: although, despite

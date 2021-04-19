@@ -1,5 +1,6 @@
 ---
 cname: nitaeru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: にたえる
+
 group: has-value-it-is-worth-doing
 
 ja: 〜にたえる
+
 hg: 〜にたえる
+
 rm: nitaeru
 
 zh: null
+
 pn: undefined
 
 en: has value; it is worth doing

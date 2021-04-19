@@ -1,5 +1,6 @@
 ---
 cname: ji-ye
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 3
+
 regex: 既.*也
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 既…也
+
 pn: ji...ye
 
 en: n/either A n/or B

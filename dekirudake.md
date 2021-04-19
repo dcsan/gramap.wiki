@@ -1,5 +1,6 @@
 ---
 cname: dekirudake
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: できるだけ
+
 group: as-soon-early-as-possible
 
 ja: できるだけ
+
 hg: できるだけ
+
 rm: dekirudake
 
 zh: null
+
 pn: undefined
 
 en: as soon/early as possible

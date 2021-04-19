@@ -1,5 +1,6 @@
 ---
 cname: tehairarenai-tebakarihairarenai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: てはいられない・.*てばかりはいられない
+
 group: cant-be-doing
 
 ja: 〜てはいられない・〜てばかりはいられない
+
 hg: 〜てはいられない・〜てばかりはいられない
+
 rm: tehairarenai / tebakarihairarenai
 
 zh: null
+
 pn: undefined
 
 en: can't / can't afford 〜(doing something)

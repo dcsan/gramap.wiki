@@ -1,5 +1,6 @@
 ---
 cname: nikakawarazu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: かかわらず
+
 group: regardless-of
 
 ja: かかわらず
+
 hg: かかわらず
+
 rm: nikakawarazu
 
 zh: null
+
 pn: undefined
 
 en: Regardless of

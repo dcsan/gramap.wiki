@@ -1,5 +1,6 @@
 ---
 cname: tsutsu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: つつ
+
 group: vm-ing
 
 ja: つつ
+
 hg: つつ
+
 rm: tsutsu
 
 zh: null
+
 pn: undefined
 
 en: Vm, -ing

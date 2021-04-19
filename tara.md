@@ -1,5 +1,6 @@
 ---
 cname: tara
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: たら
+
 group: if-when-verb-form
 
 ja: たら
+
 hg: たら
+
 rm: tara
 
 zh: null
+
 pn: undefined
 
 en: if, when (verb form)

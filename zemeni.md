@@ -1,5 +1,6 @@
 ---
 cname: zemeni
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: 攻めに
+
 group: overwhelmingly
 
 ja: 攻めに
+
 hg: ぜめに
+
 rm: zemeni
 
 zh: null
+
 pn: undefined
 
 en: Overwhelmingly

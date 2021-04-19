@@ -1,5 +1,6 @@
 ---
 cname: darou
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: だろう
+
 group: is-would-be-probably-is-isn-t-it
 
 ja: だろう
+
 hg: だろう
+
 rm: darou
 
 zh: null
+
 pn: undefined
 
 en: is, would be, probably is; isn't it?

@@ -1,5 +1,6 @@
 ---
 cname: jianzhi
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 4
+
 regex: 简直
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 简直
+
 pn: jiǎnzhí
 
 en: simply

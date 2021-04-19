@@ -1,5 +1,6 @@
 ---
 cname: sai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 際
+
 group: when
 
 ja: 〜際
+
 hg: 〜さい
+
 rm: sai
 
 zh: null
+
 pn: undefined
 
 en: when

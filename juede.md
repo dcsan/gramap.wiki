@@ -1,5 +1,6 @@
 ---
 cname: juede
+
 type: gram
 
 tags:
@@ -15,15 +16,21 @@ related:
 - kanqilai
 
 lang: zh
+
 level: 3
+
 regex: 觉得
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 觉得
+
 pn: juéde
 
 en: think / feel

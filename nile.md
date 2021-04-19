@@ -1,5 +1,6 @@
 ---
 cname: nile
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - dou-all
 
 lang: zh
+
 level: 3
+
 regex: 腻了
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 腻了
+
 pn: nile
 
 en: tired of doing

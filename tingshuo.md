@@ -1,5 +1,6 @@
 ---
 cname: tingshuo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: 听说
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 听说
+
 pn: tīng​shuō
 
 en: it is said

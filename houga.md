@@ -1,5 +1,6 @@
 ---
 cname: houga
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: 方が
+
 group: be-better-to-do
 
 ja: 方が
+
 hg: ほうが
+
 rm: houga
 
 zh: null
+
 pn: undefined
 
 en: (often it'd be better to do __) Such-and-such an option is something

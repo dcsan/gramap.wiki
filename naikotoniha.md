@@ -1,5 +1,6 @@
 ---
 cname: naikotoniha
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ないことには
+
 group: if-it-s-not-unless
 
 ja: ないことには
+
 hg: ないことには
+
 rm: naikotoniha
 
 zh: null
+
 pn: undefined
 
 en: if (it's) not; unless

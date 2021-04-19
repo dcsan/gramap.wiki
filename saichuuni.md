@@ -1,5 +1,6 @@
 ---
 cname: saichuuni
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 最中に
+
 group: right-in-the-middle-of
 
 ja: 最中に
+
 hg: さいちゅうに
+
 rm: saichuuni
 
 zh: null
+
 pn: undefined
 
 en: right in the middle of

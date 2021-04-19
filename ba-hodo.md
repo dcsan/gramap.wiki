@@ -1,5 +1,6 @@
 ---
 cname: ba-hodo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 条件形.*ほど
+
 group: the-more-a-the-more-b
 
 ja: 条件形〜ほど
+
 hg: ば〜ほど
+
 rm: ba-hodo
 
 zh: null
+
 pn: undefined
 
 en: the more A the more B

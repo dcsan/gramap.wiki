@@ -1,5 +1,6 @@
 ---
 cname: be-used-to
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: en
+
 level: 3
+
 regex: be accustomed to
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 习惯于
+
 pn: xí guàn yú
 
 en: be accustomed to

@@ -1,5 +1,6 @@
 ---
 cname: to
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: と
+
 group: after-you-do
 
 ja: 〜と
+
 hg: 〜と
+
 rm: to
 
 zh: null
+
 pn: undefined
 
 en: (on when) doing, if

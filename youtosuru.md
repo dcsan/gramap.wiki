@@ -1,5 +1,6 @@
 ---
 cname: youtosuru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: ようとする
+
 group: try-to-do-something
 
 ja: 〜ようとする
+
 hg: 〜ようとする
+
 rm: youtosuru
 
 zh: null
+
 pn: undefined
 
 en: Try to do something, but the nuance is that it was unsuccessful.

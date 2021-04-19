@@ -1,5 +1,6 @@
 ---
 cname: womotte1
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: をもって (を以て)
+
 group: at-time-momen
 
 ja: 〜をもって (を以て)
+
 hg: 〜をもって
+
 rm: womotte1
 
 zh: null
+
 pn: undefined
 
 en: at (time / momen)

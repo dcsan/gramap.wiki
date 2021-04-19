@@ -1,5 +1,6 @@
 ---
 cname: so-that
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - undefined
 
 lang: en
+
 level: 1
+
 regex: to describe something
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 太...以至于...
+
 pn: tai...yizhiyu...
 
 en: to describe something

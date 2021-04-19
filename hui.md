@@ -1,5 +1,6 @@
 ---
 cname: hui
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: huì
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: huì
+
 pn: huì
 
 en: hui

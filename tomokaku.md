@@ -1,5 +1,6 @@
 ---
 cname: tomokaku
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 兎も角
+
 group: anyway
 
 ja: 兎も角
+
 hg: ともかく
+
 rm: tomokaku
 
 zh: null
+
 pn: undefined
 
 en: anyhow; anyway; somehow or other; generally speaking; in any case

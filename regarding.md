@@ -1,5 +1,6 @@
 ---
 cname: regarding
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: 关于
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 关于
+
 pn: guān​yú
 
 en: regarding

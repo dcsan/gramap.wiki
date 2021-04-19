@@ -1,5 +1,6 @@
 ---
 cname: koto-ni-suru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: ことにする
+
 group: i-you-he-she-we-they-has-have-decided-that
 
 ja: ことにする
+
 hg: ことになる
+
 rm: koto ni suru
 
 zh: null
+
 pn: undefined
 
 en: (I/you/he/she/we/they) has/have decided that...

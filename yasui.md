@@ -1,5 +1,6 @@
 ---
 cname: yasui
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: やすい
+
 group: easy-to-v
 
 ja: やすい
+
 hg: やすい
+
 rm: yasui
 
 zh: null
+
 pn: undefined
 
 en: easy to V

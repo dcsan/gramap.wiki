@@ -1,5 +1,6 @@
 ---
 cname: nioite
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: に於いて
+
 group: at-on-in-this-case
 
 ja: に於いて
+
 hg: において
+
 rm: nioite
 
 zh: null
+
 pn: undefined
 
 en: at/on/in this case

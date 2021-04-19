@@ -1,5 +1,6 @@
 ---
 cname: kiru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 切る
+
 group: verb-totally
 
 ja: 切る
+
 hg: きる
+
 rm: kiru
 
 zh: null
+
 pn: undefined
 
 en: verb-totally

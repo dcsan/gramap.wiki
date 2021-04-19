@@ -1,5 +1,6 @@
 ---
 cname: xiaqu
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - yizhi
 
 lang: zh
+
 level: 2
+
 regex: 下去
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 下去
+
 pn: xiàqù
 
 en: continuing / carrying on

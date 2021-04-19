@@ -1,5 +1,6 @@
 ---
 cname: tokoro-da
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: ところ(だ) (所だ・処だ)
+
 group: i-am-about-to-i-was-about-to
 
 ja: 〜ところ(だ) (所だ・処だ)
+
 hg: 〜ところ(だ)
+
 rm: tokoro (da)
 
 zh: null
+
 pn: undefined
 
 en: I am about to / I was about to

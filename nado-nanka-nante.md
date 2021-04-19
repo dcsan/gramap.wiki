@@ -1,5 +1,6 @@
 ---
 cname: nado-nanka-nante
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: など; なんか; なんて
+
 group: and-so-on
 
 ja: など; なんか; なんて
+
 hg: など; なんか; なんて
+
 rm: nado; nanka; nante
 
 zh: null
+
 pn: undefined
 
 en: and so on; and the like; for example; things like 〜

@@ -1,5 +1,6 @@
 ---
 cname: duokui
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 多亏
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 多亏
+
 pn: duōkuī
 
 en: thanks to

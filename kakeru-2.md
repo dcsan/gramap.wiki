@@ -1,5 +1,6 @@
 ---
 cname: kakeru-2
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 掛ける ２
+
 group: at-to
 
 ja: 掛ける ２
+
 hg: かける ２
+
 rm: kakeru 2
 
 zh: null
+
 pn: undefined
 
 en: AT〜; TO〜

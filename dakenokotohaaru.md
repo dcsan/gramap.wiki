@@ -1,5 +1,6 @@
 ---
 cname: dakenokotohaaru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: だけのことはある
+
 group: is-surely-because
 
 ja: だけのことはある
+
 hg: だけのことはある
+
 rm: dakenokotohaaru
 
 zh: null
+
 pn: undefined
 
 en: is surely because

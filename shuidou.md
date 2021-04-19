@@ -1,5 +1,6 @@
 ---
 cname: shuidou
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 谁都
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 谁都
+
 pn: shuídōu
 
 en: everyone

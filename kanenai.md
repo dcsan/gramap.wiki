@@ -1,5 +1,6 @@
 ---
 cname: kanenai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: かねない
+
 group: vm-capable-of-a-bad-thing
 
 ja: かねない
+
 hg: かねない
+
 rm: kanenai
 
 zh: null
+
 pn: undefined
 
 en: Vm, capable of (a bad thing)

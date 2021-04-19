@@ -1,5 +1,6 @@
 ---
 cname: ruhe
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - zenme
 
 lang: zh
+
 level: 3
+
 regex: 如何
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 如何
+
 pn: rúhé
 
 en: how

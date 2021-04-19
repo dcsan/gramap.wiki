@@ -1,5 +1,6 @@
 ---
 cname: ne
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - haishi-or
 
 lang: zh
+
 level: 4
+
 regex: 呢
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 呢
+
 pn: nē
 
 en: Softening the tone of questions

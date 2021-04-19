@@ -1,5 +1,6 @@
 ---
 cname: ippoudeha
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 一方では
+
 group: on-the-one-hand
 
 ja: 一方では
+
 hg: いっぽうでは
+
 rm: ippoudeha
 
 zh: null
+
 pn: undefined
 
 en: on the one hand . . . [can also mean 'on the other hand']

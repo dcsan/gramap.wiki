@@ -1,5 +1,6 @@
 ---
 cname: mademonai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: までもない
+
 group: no-need-to
 
 ja: までもない
+
 hg: までもない
+
 rm: mademonai
 
 zh: null
+
 pn: undefined
 
 en: No need to

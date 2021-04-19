@@ -1,5 +1,6 @@
 ---
 cname: ye
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 1
+
 regex: 也
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 也
+
 pn: yě
 
 en: too / also

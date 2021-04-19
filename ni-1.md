@@ -1,5 +1,6 @@
 ---
 cname: ni-1
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 4
+
 regex: に
+
 group: at-in
 
 ja: 〜に
+
 hg: 〜に
+
 rm: ni-1
 
 zh: null
+
 pn: undefined
 
 en: at / in

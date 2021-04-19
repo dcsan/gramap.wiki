@@ -1,5 +1,6 @@
 ---
 cname: itadakimasu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 頂きます
+
 group: to-receive
 
 ja: 頂きます
+
 hg: いただきます
+
 rm: itadakimasu
 
 zh: null
+
 pn: undefined
 
 en: to receive

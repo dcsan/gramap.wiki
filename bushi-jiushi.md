@@ -1,5 +1,6 @@
 ---
 cname: bushi-jiushi
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 不是.*,就是.*
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 不是...,就是...
+
 pn: búshì..., jiùshì...
 
 en: it's not A it's B

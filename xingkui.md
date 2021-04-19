@@ -1,5 +1,6 @@
 ---
 cname: xingkui
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 3
+
 regex: 幸亏
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 幸亏
+
 pn: xingkui
 
 en: luckily

@@ -1,5 +1,6 @@
 ---
 cname: nara
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: なら
+
 group: if
 
 ja: なら
+
 hg: なら
+
 rm: nara
 
 zh: null
+
 pn: undefined
 
 en: if

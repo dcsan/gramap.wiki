@@ -1,5 +1,6 @@
 ---
 cname: ni-ataranai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: に あたらない
+
 group: no-need-to-do-st
 
 ja: に あたらない
+
 hg: に あたらない
+
 rm: ni ataranai
 
 zh: null
+
 pn: undefined
 
 en: no need to do st

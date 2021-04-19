@@ -1,5 +1,6 @@
 ---
 cname: nian-yue-ri
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 1
+
 regex: 年+月+日
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 年+月+日
+
 pn: nián+yuè+rì
 
 en: year+month+day

@@ -1,5 +1,6 @@
 ---
 cname: nitaenai1
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: にたえない
+
 group: cannot-stand-cannot-do-no-value-to
 
 ja: 〜にたえない
+
 hg: 〜にたえない
+
 rm: nitaenai1
 
 zh: null
+
 pn: undefined
 
 en: cannot stand; cannot do; no value to

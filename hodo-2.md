@@ -1,5 +1,6 @@
 ---
 cname: hodo-2
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: ほど-2
+
 group: to-the-extent-of
 
 ja: ほど-2
+
 hg: ほど-2
+
 rm: hodo-2
 
 zh: null
+
 pn: undefined
 
 en: to the extent of; to the extent that -; (not as) - as - ; about [REL. bakari; kurai]

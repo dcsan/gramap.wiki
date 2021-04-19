@@ -1,5 +1,6 @@
 ---
 cname: buyao
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - bie
 
 lang: zh
+
 level: 1
+
 regex: 不要
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 不要
+
 pn: bùyào
 
 en: don`t

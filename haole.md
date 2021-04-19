@@ -1,5 +1,6 @@
 ---
 cname: haole
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 好了
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 好了
+
 pn: hǎole
 
 en: complete

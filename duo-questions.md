@@ -1,5 +1,6 @@
 ---
 cname: duo-questions
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - duo-degree
 
 lang: zh
+
 level: 2
+
 regex: 多？
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 多？
+
 pn: duo
 
 en: how-questions

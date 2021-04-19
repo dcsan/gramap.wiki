@@ -1,5 +1,6 @@
 ---
 cname: uchini
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: うちに
+
 group: while-during-as
 
 ja: うちに
+
 hg: うちに
+
 rm: uchini
 
 zh: null
+
 pn: undefined
 
 en: while; during; as

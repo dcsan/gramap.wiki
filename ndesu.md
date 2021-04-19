@@ -1,5 +1,6 @@
 ---
 cname: ndesu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: んです
+
 group: explain-causes-reasons-grounds
 
 ja: 〜んです
+
 hg: 〜んです
+
 rm: ndesu
 
 zh: null
+
 pn: undefined
 
 en: explain causes, reasons, grounds

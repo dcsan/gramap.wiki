@@ -1,5 +1,6 @@
 ---
 cname: oh-yes
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: en
+
 level: 2
+
 regex: to recall a piece of information
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 想起来了
+
 pn: undefined
 
 en: to recall a piece of information

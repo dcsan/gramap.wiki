@@ -1,5 +1,6 @@
 ---
 cname: haoxiang
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - kanqilai
 
 lang: zh
+
 level: 3
+
 regex: 好像
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 好像
+
 pn: haoxiang
 
 en: it seems

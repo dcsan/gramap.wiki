@@ -1,5 +1,6 @@
 ---
 cname: suoyi
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - yinwei-suoyi
 
 lang: zh
+
 level: 1
+
 regex: 所以
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 所以
+
 pn: suoyi
 
 en: therefore

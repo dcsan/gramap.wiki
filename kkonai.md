@@ -1,5 +1,6 @@
 ---
 cname: kkonai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: っこない
+
 group: vpm-impossible-to
 
 ja: っこない
+
 hg: っこない
+
 rm: kkonai
 
 zh: null
+
 pn: undefined
 
 en: Vpm, impossible to

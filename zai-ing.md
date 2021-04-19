@@ -1,5 +1,6 @@
 ---
 cname: zai-ing
+
 type: gram
 
 tags:
@@ -15,15 +16,21 @@ related:
 - xian-zai
 
 lang: zh
+
 level: 2
+
 regex: 在
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 在
+
 pn: zài
 
 en: continuous action

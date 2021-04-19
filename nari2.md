@@ -1,5 +1,6 @@
 ---
 cname: nari2
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: なり
+
 group: expresses-continuing-state
 
 ja: なり
+
 hg: なり
+
 rm: nari2
 
 zh: null
+
 pn: undefined
 
 en: expresses continuing state

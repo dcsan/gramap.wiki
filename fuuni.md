@@ -1,5 +1,6 @@
 ---
 cname: fuuni
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: という風に
+
 group: in-that-way
 
 ja: という風に
+
 hg: というふうに
+
 rm: fuuni
 
 zh: null
+
 pn: undefined
 
 en: in that way

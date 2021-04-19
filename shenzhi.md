@@ -1,5 +1,6 @@
 ---
 cname: shenzhi
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 4
+
 regex: 甚至
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 甚至
+
 pn: shènzhì
 
 en: even

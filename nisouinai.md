@@ -1,5 +1,6 @@
 ---
 cname: nisouinai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: に相違ない
+
 group: without-a-doubt
 
 ja: に相違ない
+
 hg: にそういない
+
 rm: nisouinai
 
 zh: null
+
 pn: undefined
 
 en: Nobody argues; definitely; without a doubt

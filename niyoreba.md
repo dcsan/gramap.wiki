@@ -1,5 +1,6 @@
 ---
 cname: niyoreba
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: によれば
+
 group: according-to
 
 ja: によれば
+
 hg: によれば
+
 rm: niyoreba
 
 zh: null
+
 pn: undefined
 
 en: According to

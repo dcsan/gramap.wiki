@@ -1,5 +1,6 @@
 ---
 cname: nanoni
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: なのに
+
 group: but-although-contrast-surprising
 
 ja: 〜なのに
+
 hg: 〜なのに
+
 rm: nanoni
 
 zh: null
+
 pn: undefined
 
 en: but, although (contrast, surprising)

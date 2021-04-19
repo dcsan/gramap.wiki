@@ -1,5 +1,6 @@
 ---
 cname: kongpa
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 恐怕
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 恐怕
+
 pn: kǒngpà
 
 en: I'm afraid that

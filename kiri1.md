@@ -1,5 +1,6 @@
 ---
 cname: kiri1
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: きり
+
 group: just-only
 
 ja: きり
+
 hg: 
+
 rm: kiri1
 
 zh: null
+
 pn: undefined
 
 en: just, only

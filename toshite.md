@@ -1,5 +1,6 @@
 ---
 cname: toshite
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: として
+
 group: as-in-the-capacity-of
 
 ja: として
+
 hg: として
+
 rm: toshite
 
 zh: null
+
 pn: undefined
 
 en: as; in the capacity of

@@ -1,5 +1,6 @@
 ---
 cname: yamuwoenai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: やむをえない (已むを得無い)
+
 group: nothing-else-for-it-but
 
 ja: やむをえない (已むを得無い)
+
 hg: やむをえない
+
 rm: yamuwoenai
 
 zh: null
+
 pn: undefined
 
 en: no other way to do something しかたがない

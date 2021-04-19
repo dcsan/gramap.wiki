@@ -1,5 +1,6 @@
 ---
 cname: tongchang
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - yizhi
 
 lang: zh
+
 level: 3
+
 regex: 通常
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 通常
+
 pn: tōnɡchánɡ
 
 en: usually

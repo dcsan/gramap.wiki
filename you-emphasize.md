@@ -1,5 +1,6 @@
 ---
 cname: you-emphasize
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 4
+
 regex: 由
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 由
+
 pn: yóu
 
 en: by

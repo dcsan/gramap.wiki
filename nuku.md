@@ -1,5 +1,6 @@
 ---
 cname: nuku
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ぬく
+
 group: completely-until-the-end
 
 ja: ぬく
+
 hg: ぬく
+
 rm: nuku
 
 zh: null
+
 pn: undefined
 
 en: completely; until the end

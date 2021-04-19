@@ -1,5 +1,6 @@
 ---
 cname: sorede
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: それで
+
 group: and-then
 
 ja: それで
+
 hg: それで
+
 rm: sorede
 
 zh: null
+
 pn: undefined
 
 en: and then, after that; Due to that

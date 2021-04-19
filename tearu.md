@@ -1,5 +1,6 @@
 ---
 cname: tearu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: て形+ある (て在る・て有る)
+
 group: vte-something-has-been-purposely-put-into-a-state
 
 ja: て形+ある (て在る・て有る)
+
 hg: 〜てある
+
 rm: tearu
 
 zh: null
+
 pn: undefined
 
 en: Vte something has been purposely put into a state

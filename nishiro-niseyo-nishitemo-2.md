@@ -1,5 +1,6 @@
 ---
 cname: nishiro-niseyo-nishitemo-2
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: にしろ; にせ(も)よ; にしても
+
 group: it-doesn-t-matter-which-it-doesn-t-matter-whether
 
 ja: にしろ; にせ(も)よ; にしても
+
 hg: にしろ; にせ(も)よ; にしても
+
 rm: nishiro,niseyo,nishitemo-2
 
 zh: null
+
 pn: undefined
 
 en: It doesn’t matter which; It doesn’t matter whether.

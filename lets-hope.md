@@ -1,5 +1,6 @@
 ---
 cname: lets-hope
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: en
+
 level: 3
+
 regex: let`s hope that.*
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 让我们期待
+
 pn: rang women qīdài
 
 en: let`s hope that...

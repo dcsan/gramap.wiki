@@ -1,5 +1,6 @@
 ---
 cname: v-de
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: v-de
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: v-de
+
 pn: v-de
 
 en: v-de

@@ -1,5 +1,6 @@
 ---
 cname: kigatsuita
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: 気が付いた
+
 group: i-realized
 
 ja: 気が付いた
+
 hg: きがついた
+
 rm: kigatsuita
 
 zh: null
+
 pn: undefined
 
 en: I realized

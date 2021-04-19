@@ -1,5 +1,6 @@
 ---
 cname: kanousei
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: 可能性
+
 group: existence-of-possibility
 
 ja: 可能性
+
 hg: かのうせい
+
 rm: kanousei
 
 zh: null
+
 pn: undefined
 
 en: Existence of possibility

@@ -1,5 +1,6 @@
 ---
 cname: amari-2
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: あまり
+
 group: not-really
 
 ja: あまり
+
 hg: あまり
+
 rm: amari-2
 
 zh: null
+
 pn: undefined
 
 en: not really

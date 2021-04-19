@@ -1,5 +1,6 @@
 ---
 cname: jiu-emphasize
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - jiu-just
 
 lang: zh
+
 level: 2
+
 regex: 就
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 就
+
 pn: jiù
 
 en: such... (emphasize)

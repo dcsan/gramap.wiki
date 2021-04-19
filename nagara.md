@@ -1,5 +1,6 @@
 ---
 cname: nagara
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ながら
+
 group: vm-despite-while-although
 
 ja: ながら
+
 hg: ながら
+
 rm: nagara
 
 zh: null
+
 pn: undefined
 
 en: Vm, despite while, although

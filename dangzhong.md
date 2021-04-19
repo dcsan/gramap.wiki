@@ -1,5 +1,6 @@
 ---
 cname: dangzhong
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 4
+
 regex: 当中
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 当中
+
 pn: dāngzhōng
 
 en: among/of

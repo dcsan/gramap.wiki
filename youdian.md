@@ -1,5 +1,6 @@
 ---
 cname: youdian
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 2
+
 regex: 有点
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 有点
+
 pn: yǒudiǎn
 
 en: a little too

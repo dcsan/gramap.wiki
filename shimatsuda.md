@@ -1,5 +1,6 @@
 ---
 cname: shimatsuda
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: 始末だ
+
 group: unfortunately-it-has-become
 
 ja: 始末だ
+
 hg: しまつだ
+
 rm: shimatsuda
 
 zh: null
+
 pn: undefined
 
 en: Unfortunately, (it has become -)

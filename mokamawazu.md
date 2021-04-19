@@ -1,5 +1,6 @@
 ---
 cname: mokamawazu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: もかまわず
+
 group: dont-mind-dont-care-about
 
 ja: 〜もかまわず
+
 hg: 〜もかまわず
+
 rm: mokamawazu
 
 zh: null
+
 pn: undefined
 
 en: dont mind, dont care about

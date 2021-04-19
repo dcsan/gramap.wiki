@@ -1,5 +1,6 @@
 ---
 cname: ne-question
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - ma-question
 
 lang: zh
+
 level: 1
+
 regex: 呢
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 呢
+
 pn: ne
 
 en: modal particle

@@ -1,5 +1,6 @@
 ---
 cname: dokoroka
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: どころか
+
 group: far-from-a
 
 ja: どころか
+
 hg: どころか
+
 rm: dokoroka
 
 zh: null
+
 pn: undefined
 
 en: far from A, in fact B; not just; even

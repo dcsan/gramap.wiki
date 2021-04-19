@@ -1,5 +1,6 @@
 ---
 cname: xiguan-le
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: 习惯了
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 习惯了
+
 pn: xí​guàn le
 
 en: used to

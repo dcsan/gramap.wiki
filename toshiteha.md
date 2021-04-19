@@ -1,5 +1,6 @@
 ---
 cname: toshiteha
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: としては
+
 group: for
 
 ja: としては
+
 hg: としては
+
 rm: toshiteha
 
 zh: null
+
 pn: undefined
 
 en: for

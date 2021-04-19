@@ -1,5 +1,6 @@
 ---
 cname: xiang-want-to
+
 type: gram
 
 tags:
@@ -14,15 +15,21 @@ related:
 - xiang-jiu
 
 lang: zh
+
 level: 2
+
 regex: 想
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 想
+
 pn: xiǎng
 
 en: would like to

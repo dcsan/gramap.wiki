@@ -1,5 +1,6 @@
 ---
 cname: toka
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: とか
+
 group: it-seems-that-i-heard-that
 
 ja: とか
+
 hg: とか
+
 rm: toka
 
 zh: null
+
 pn: undefined
 
 en: It seems that; I heard that

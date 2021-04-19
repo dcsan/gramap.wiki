@@ -1,5 +1,6 @@
 ---
 cname: xianglai
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - conglai-dou
 
 lang: zh
+
 level: 5
+
 regex: 向来
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 向来
+
 pn: xiànglái
 
 en: previously / usually

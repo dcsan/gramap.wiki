@@ -1,5 +1,6 @@
 ---
 cname: nominarazu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: のみならず
+
 group: not-only-but-also
 
 ja: のみならず
+
 hg: のみならず
+
 rm: nominarazu
 
 zh: null
+
 pn: undefined
 
 en: not only, but also...

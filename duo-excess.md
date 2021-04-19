@@ -1,5 +1,6 @@
 ---
 cname: duo-excess
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - duo-more
 
 lang: zh
+
 level: 2
+
 regex: 多
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 多
+
 pn: duō
 
 en: in excess

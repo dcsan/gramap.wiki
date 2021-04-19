@@ -1,5 +1,6 @@
 ---
 cname: ippouda
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 一方だ
+
 group: increasing-tendency
 
 ja: 一方だ
+
 hg: いっぽうだ
+
 rm: ippouda
 
 zh: null
+
 pn: undefined
 
 en: increasing tendency

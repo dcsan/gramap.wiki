@@ -1,5 +1,6 @@
 ---
 cname: yomoya
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: よもや
+
 group: surely-not
 
 ja: よもや
+
 hg: よもや
+
 rm: yomoya
 
 zh: null
+
 pn: undefined
 
 en: surely not

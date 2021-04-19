@@ -1,5 +1,6 @@
 ---
 cname: hamochiron
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: はもちろん
+
 group: not-to-mention-not-only-but-also
 
 ja: はもちろん
+
 hg: はもちろん
+
 rm: hamochiron
 
 zh: null
+
 pn: undefined
 
 en: not to mention; not only, but also;

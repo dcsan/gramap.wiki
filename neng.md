@@ -1,5 +1,6 @@
 ---
 cname: neng
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - keyi
 
 lang: zh
+
 level: 1
+
 regex: 能
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 能
+
 pn: néng
 
 en: can

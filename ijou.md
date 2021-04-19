@@ -1,5 +1,6 @@
 ---
 cname: ijou
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 以上
+
 group: as-long-as
 
 ja: 以上
+
 hg: いじょう
+
 rm: ijou
 
 zh: null
+
 pn: undefined
 
 en: Vru, since; now that; once; as long as

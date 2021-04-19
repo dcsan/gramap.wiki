@@ -1,5 +1,6 @@
 ---
 cname: shenme-rhetorical
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 4
+
 regex: 什么
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: ...什么
+
 pn: ...shénme
 
 en: rhetorical question

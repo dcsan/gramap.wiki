@@ -1,5 +1,6 @@
 ---
 cname: koto-ga-aru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ことがある
+
 group: there-are-times-when
 
 ja: ことがある
+
 hg: ことがある
+
 rm: koto ga aru
 
 zh: null
+
 pn: undefined
 
 en: There are times when

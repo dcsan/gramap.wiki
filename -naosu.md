@@ -1,5 +1,6 @@
 ---
 cname: -naosu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: 直す
+
 group: to-do-over
 
 ja: 〜直す
+
 hg: -なおす
+
 rm: ~naosu
 
 zh: null
+
 pn: undefined
 
 en: to do something again, hoping to improve it

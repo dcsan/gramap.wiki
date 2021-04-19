@@ -1,5 +1,6 @@
 ---
 cname: nakucha
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: なくちゃ
+
 group: must-have-to
 
 ja: なくちゃ
+
 hg: なくちゃ
+
 rm: nakucha
 
 zh: null
+
 pn: undefined
 
 en: Must;Have to

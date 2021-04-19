@@ -1,5 +1,6 @@
 ---
 cname: uede
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 上で
+
 group: upon-after
 
 ja: 上で
+
 hg: うえで
+
 rm: uede
 
 zh: null
+
 pn: undefined
 
 en: upon, after

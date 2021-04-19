@@ -1,5 +1,6 @@
 ---
 cname: xingqi
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 1
+
 regex: 星期
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 星期
+
 pn: xīngqī
 
 en: week

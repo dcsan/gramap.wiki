@@ -1,5 +1,6 @@
 ---
 cname: atteno
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: あっての
+
 group: thanks-to
 
 ja: あっての
+
 hg: あっての
+
 rm: atteno
 
 zh: null
+
 pn: undefined
 
 en: Thanks to

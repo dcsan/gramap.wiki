@@ -1,5 +1,6 @@
 ---
 cname: demo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 4
+
 regex: でも
+
 group: but
 
 ja: でも
+
 hg: でも
+
 rm: demo
 
 zh: null
+
 pn: undefined
 
 en: but

@@ -1,5 +1,6 @@
 ---
 cname: zhiyao-jiu
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - yinwei
 
 lang: zh
+
 level: 3
+
 regex: 只要.*就
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 只要...就
+
 pn: zhǐyào...jiù
 
 en: as long as... then....

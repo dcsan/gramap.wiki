@@ -1,5 +1,6 @@
 ---
 cname: xian-zai
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - ranhou
 
 lang: zh
+
 level: 2
+
 regex: 先.*再.*
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 先...再...
+
 pn: xiān...zài...
 
 en: first...then...

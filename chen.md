@@ -1,5 +1,6 @@
 ---
 cname: chen
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: zh
+
 level: 4
+
 regex: 趁
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 趁
+
 pn: chèn
 
 en: while

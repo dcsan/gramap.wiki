@@ -1,5 +1,6 @@
 ---
 cname: zunihairarenai
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: ずにはいられない
+
 group: cannot-help
 
 ja: 〜ずにはいられない
+
 hg: 〜ずにはいられない
+
 rm: zunihairarenai
 
 zh: null
+
 pn: undefined
 
 en: cannot help

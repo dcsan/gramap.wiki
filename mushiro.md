@@ -1,5 +1,6 @@
 ---
 cname: mushiro
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: むしろ
+
 group: rather
 
 ja: むしろ
+
 hg: むしろ
+
 rm: mushiro
 
 zh: null
+
 pn: undefined
 
 en: rather

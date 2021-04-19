@@ -1,5 +1,6 @@
 ---
 cname: already
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - yijing-le
 
 lang: zh
+
 level: 0
+
 regex: 已经
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 已经
+
 pn: yijing
 
 en: already

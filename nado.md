@@ -1,5 +1,6 @@
 ---
 cname: nado
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 3
+
 regex: など
+
 group: and-etc
 
 ja: 〜など
+
 hg: 〜など
+
 rm: nado
 
 zh: null
+
 pn: undefined
 
 en: and etc.

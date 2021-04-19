@@ -1,5 +1,6 @@
 ---
 cname: guoran
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - dangran
 
 lang: zh
+
 level: 4
+
 regex: 果然
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 果然
+
 pn: guoran
 
 en: as expected

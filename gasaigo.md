@@ -1,5 +1,6 @@
 ---
 cname: gasaigo
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: が最後
+
 group: ends-up
 
 ja: 〜が最後
+
 hg: 〜がさいご
+
 rm: gasaigo
 
 zh: null
+
 pn: undefined
 
 en: ending up

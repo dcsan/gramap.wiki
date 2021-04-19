@@ -1,5 +1,6 @@
 ---
 cname: tosuru
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: とする
+
 group: assuming
 
 ja: とする
+
 hg: とする
+
 rm: tosuru
 
 zh: null
+
 pn: undefined
 
 en: assume, regard X as - , suppose

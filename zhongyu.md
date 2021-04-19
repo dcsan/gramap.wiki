@@ -1,5 +1,6 @@
 ---
 cname: zhongyu
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: 终于
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 终于
+
 pn: zhōng yú
 
 en: finally

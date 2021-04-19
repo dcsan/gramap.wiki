@@ -1,5 +1,6 @@
 ---
 cname: keshi
+
 type: gram
 
 tags:
@@ -13,15 +14,21 @@ related:
 - suiran-danshi
 
 lang: zh
+
 level: 1
+
 regex: 可是
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 可是
+
 pn: kěshì
 
 en: but

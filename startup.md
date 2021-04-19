@@ -1,5 +1,6 @@
 ---
 cname: startup
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: zh
+
 level: undefined
+
 regex: startup
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: startup
+
 pn: startup
 
 en: startup

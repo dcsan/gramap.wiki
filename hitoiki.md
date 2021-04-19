@@ -1,5 +1,6 @@
 ---
 cname: hitoiki
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: 一息
+
 group: a-short-period-of-time
 
 ja: 一息
+
 hg: ひといき
+
 rm: hitoiki
 
 zh: null
+
 pn: undefined
 
 en: a short period of time

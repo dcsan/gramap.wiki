@@ -1,5 +1,6 @@
 ---
 cname: as
+
 type: gram
 
 tags:
@@ -12,15 +13,21 @@ related:
 - 
 
 lang: en
+
 level: 2
+
 regex: simultaneously, at the same time
+
 group: undefined
 
 ja: undefined
+
 hg: undefined
+
 rm: undefined
 
 zh: 一边
+
 pn: yi bian
 
 en: simultaneously, at the same time

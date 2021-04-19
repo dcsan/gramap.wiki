@@ -1,5 +1,6 @@
 ---
 cname: womegutte
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 2
+
 regex: をめぐって
+
 group: regarding
 
 ja: をめぐって
+
 hg: をめぐって
+
 rm: womegutte
 
 zh: null
+
 pn: undefined
 
 en: regarding

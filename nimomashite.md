@@ -1,5 +1,6 @@
 ---
 cname: nimomashite
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: にもまして
+
 group: above-everything
 
 ja: にもまして
+
 hg: にもまして
+
 rm: nimomashite
 
 zh: null
+
 pn: undefined
 
 en: above everything; more than before

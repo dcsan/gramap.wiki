@@ -1,5 +1,6 @@
 ---
 cname: sorekkiri
+
 type: gram
 
 tags:
@@ -11,15 +12,21 @@ related:
 - undefined
 
 lang: ja
+
 level: 1
+
 regex: それっきり
+
 group: since-since-then
 
 ja: それっきり
+
 hg: それっきり
+
 rm: sorekkiri
 
 zh: null
+
 pn: undefined
 
 en: Since, since then

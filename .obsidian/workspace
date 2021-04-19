@@ -1,0 +1,138 @@
+{
+  "main": {
+    "id": "305d7fdd87c92bf1",
+    "type": "split",
+    "children": [
+      {
+        "id": "bebb4b74ce0bfc24",
+        "type": "leaf",
+        "active": true,
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "de-adv.md",
+            "mode": "preview"
+          }
+        },
+        "group": "3ac948d5d072db18"
+      },
+      {
+        "id": "f6f5cc856016c582",
+        "type": "leaf",
+        "state": {
+          "type": "localgraph",
+          "state": {
+            "file": "de-adv.md",
+            "options": {
+              "collapse-filter": false,
+              "search": "",
+              "localJumps": 1,
+              "localBacklinks": true,
+              "localForelinks": true,
+              "localInterlinks": false,
+              "showTags": true,
+              "showAttachments": false,
+              "hideUnresolved": false,
+              "collapse-color-groups": false,
+              "colorGroups": [],
+              "collapse-display": true,
+              "showArrow": false,
+              "textFadeMultiplier": 0,
+              "nodeSizeMultiplier": 1,
+              "lineSizeMultiplier": 1,
+              "collapse-forces": true,
+              "centerStrength": 0.518713248970312,
+              "repelStrength": 10,
+              "linkStrength": 1,
+              "linkDistance": 250,
+              "scale": 1,
+              "close": false
+            }
+          }
+        },
+        "group": "3ac948d5d072db18"
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "51eb9ff9b006a770",
+    "type": "split",
+    "children": [
+      {
+        "id": "357854e14b691d6f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "407a447d90ee5a54",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          },
+          {
+            "id": "678de9b12c546b73",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#hsk4",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "c2881cd99f7f922c",
+    "type": "split",
+    "children": [
+      {
+        "id": "bf11cac13ad9cdd7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "672c16028f221168",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "de-adv.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "lastOpenFiles": [
+    "de-adv.md",
+    "de-nouns.md",
+    "dehen.md",
+    "daodi.md",
+    "jiushi-ye.md",
+    "suiran-danshi.md",
+    "jinguan.md",
+    "suiran.md",
+    "jishi-ye.md",
+    "haoburongyi.md"
+  ]
+}
